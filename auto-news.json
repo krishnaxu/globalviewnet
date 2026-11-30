@@ -1,6 +1,1106 @@
 {
-  "generated_at": "2026-11-30T08:18:48.388Z",
+  "generated_at": "2026-11-30T22:31:48.891Z",
   "items": [
+    {
+      "id": "february-s-steam-next-fest-is-canceled-as-val-c9c73bfea33d",
+      "language": "en",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "excerpt": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "date": "2026-11-30T22:19:21.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface-500x366.png"
+    },
+    {
+      "id": "china-s-new-export-rules-may-block-us-access--b45ad0d96d1b",
+      "language": "en",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "excerpt": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "date": "2026-11-30T22:07:30.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-500x500.jpg"
+    },
+    {
+      "id": "estonia-s-border-shutdown-with-russia-poses-d-f0576d29dffc",
+      "language": "en",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "excerpt": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "date": "2026-11-30T22:03:24.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+    },
+    {
+      "id": "u-s-warns-new-chinese-rules-pose-heightened-r-5b00da1c64f3",
+      "language": "en",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "excerpt": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+      "date": "2026-11-30T22:02:52.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "image": ""
+    },
+    {
+      "id": "law-firm-that-beat-trump-s-liberation-day-tar-5a32e287682a",
+      "language": "en",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "excerpt": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "date": "2026-11-30T22:00:35.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "image": ""
+    },
+    {
+      "id": "apple-launches-its-first-red-products-in-thre-6db22c0ed12a",
+      "language": "en",
+      "title": "Apple launches its first (RED) products in three years",
+      "excerpt": "(RED) Apple products return for World AIDS day.",
+      "date": "2026-11-30T21:27:12.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-500x500.jpg"
+    },
+    {
+      "id": "openai-echoes-anthropic-s-call-to-pace-ai-min-d8378069e669",
+      "language": "en",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "date": "2026-11-30T21:17:40.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "image": ""
+    },
+    {
+      "id": "anthropic-climbs-above-100-for-first-time-sin-4a35f27c9fcb",
+      "language": "en",
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "excerpt": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+      "date": "2026-11-30T21:16:20.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "image": ""
+    },
+    {
+      "id": "democrats-slam-house-intelligence-panel-leade-ca234d8849a7",
+      "language": "en",
+      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "excerpt": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+      "date": "2026-11-30T21:11:33.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "image": ""
+    },
+    {
+      "id": "nvidia-is-reportedly-considering-sweeping-cha-7f69fe29e046",
+      "language": "en",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "excerpt": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "date": "2026-11-30T20:59:55.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "image": ""
+    },
+    {
+      "id": "netflix-taps-seasoned-wbd-execs-for-new-film--08996b1b66d3",
+      "language": "en",
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "excerpt": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "date": "2026-11-30T20:58:36.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "image": ""
+    },
+    {
+      "id": "black-friday-sales-point-to-a-strong-holiday--c3f91d213caa",
+      "language": "en",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "excerpt": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
+      "date": "2026-11-30T20:53:28.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "image": ""
+    },
+    {
+      "id": "rihanna-speaks-about-terrifying-drive-by-shoo-b6ef1a714dc9",
+      "language": "en",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "excerpt": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "date": "2026-11-30T20:25:07.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+    },
+    {
+      "id": "amazon-takes-another-shot-at-productivity-sof-3fc96c6e4bc9",
+      "language": "en",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "date": "2026-11-30T20:13:36.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg"
+    },
+    {
+      "id": "u-s-crude-oil-posts-biggest-monthly-loss-sinc-6e991ca24d82",
+      "language": "en",
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "excerpt": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+      "date": "2026-11-30T20:13:09.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "image": ""
+    },
+    {
+      "id": "openai-s-latest-model-cracked-a-historical-my-0036f12a16a4",
+      "language": "en",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "excerpt": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "date": "2026-11-30T20:09:28.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "image": ""
+    },
+    {
+      "id": "saudi-energy-minister-says-opec-is-not-breaki-4ec8742af9a3",
+      "language": "en",
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "excerpt": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+      "date": "2026-11-30T19:55:38.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "image": ""
+    },
+    {
+      "id": "trump-fcc-chair-shrugs-off-abc-s-court-win-vo-7ec4b8140c2d",
+      "language": "en",
+      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+      "excerpt": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+      "date": "2026-11-30T19:38:05.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-500x500-1766003291.jpg"
+    },
+    {
+      "id": "lebanon-arrests-syrian-ex-general-wanted-in-c-707f68e8f347",
+      "language": "en",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "excerpt": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "date": "2026-11-30T19:37:09.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "id": "what-spain-s-election-means-for-europe-4fc12a77f8d1",
+      "language": "en",
+      "title": "What Spain's election means for Europe",
+      "excerpt": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "date": "2026-11-30T19:23:04.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "id": "automattic-s-troubles-continue-with-more-layo-e41beb780ceb",
+      "language": "en",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "excerpt": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "date": "2026-11-30T19:14:57.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "image": ""
+    },
+    {
+      "id": "new-israeli-government-is-opportunity-for-res-7643c67b0895",
+      "language": "en",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "excerpt": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "date": "2026-11-30T18:41:40.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
+    },
+    {
+      "id": "nvidia-pressured-to-release-trump-transcript--34e9c5ea11bb",
+      "language": "en",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "excerpt": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+      "date": "2026-11-30T18:28:09.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-500x500.jpg"
+    },
+    {
+      "id": "obamacare-subsidies-could-return-in-2027-as-d-2f2e252541ff",
+      "language": "en",
+      "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+      "excerpt": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
+      "date": "2026-11-30T18:26:38.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+      "image": ""
+    },
+    {
+      "id": "the-star-wars-starfighter-teaser-is-finally-h-8bbb45059d6c",
+      "language": "en",
+      "title": "The Star Wars: Starfighter teaser is finally here",
+      "excerpt": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+      "date": "2026-11-30T18:18:28.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-500x500.jpg"
+    },
+    {
+      "id": "google-announces-expansion-of-sms-verificatio-6ff7b9f457cb",
+      "language": "en",
+      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "excerpt": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+      "date": "2026-11-30T17:39:34.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-500x500.jpg"
+    },
+    {
+      "id": "mike-khouw-costco-has-returned-more-than-700--725e4d95a37a",
+      "language": "en",
+      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "excerpt": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+      "date": "2026-11-30T17:37:30.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "image": ""
+    },
+    {
+      "id": "uk-says-cyberattack-on-pensions-department-wa-582ad68324cd",
+      "language": "en",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "excerpt": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "date": "2026-11-30T17:28:24.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "image": ""
+    },
+    {
+      "id": "anthropic-delays-ai-model-training-to-address-86a440ff4107",
+      "language": "en",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "excerpt": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "date": "2026-11-30T17:22:08.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-500x500.jpg"
+    },
+    {
+      "id": "amazon-unveils-ai-powered-word-processor-spre-0250c0be63a3",
+      "language": "en",
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "excerpt": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+      "date": "2026-11-30T17:16:12.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "image": ""
+    },
+    {
+      "id": "ex-president-duterte-pleads-not-guilty-as-his-981cddc0c3af",
+      "language": "en",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "excerpt": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "date": "2026-11-30T17:12:42.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "don-t-make-yourself-indispensable-at-work-say-fcfa64492d98",
+      "language": "en",
+      "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
+      "excerpt": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable — and unpromotable — and how to escape the trap and get ahead.",
+      "date": "2026-11-30T17:05:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
+      "image": ""
+    },
+    {
+      "id": "new-ai-driven-chemistry-discovery-points-the--b991b765853a",
+      "language": "en",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "date": "2026-11-30T17:00:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "image": ""
+    },
+    {
+      "id": "google-backtracks-on-controversial-ai-trainin-60eb46be189f",
+      "language": "en",
+      "title": "Google backtracks on controversial AI training policy",
+      "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "date": "2026-11-30T16:44:41.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "image": ""
+    },
+    {
+      "id": "f1-in-qatar-you-can-tell-this-track-was-made--366854a8fa4a",
+      "language": "en",
+      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+      "excerpt": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
+      "date": "2026-11-30T16:31:39.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-500x500.jpg"
+    },
+    {
+      "id": "nvidia-tightens-chip-controls-with-new-hires--54c0abd8cb00",
+      "language": "en",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "date": "2026-11-30T16:15:45.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "image": ""
+    },
+    {
+      "id": "i-love-my-kindle-i-hate-amazon-can-i-switch-t-8f1d6f33f788",
+      "language": "en",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "excerpt": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "date": "2026-11-30T16:05:58.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "image": ""
+    },
+    {
+      "id": "anthropic-delays-its-next-ai-model-as-amodei--03f5a2031dd5",
+      "language": "en",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "excerpt": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "date": "2026-11-30T15:59:45.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "image": ""
+    },
+    {
+      "id": "most-adults-would-rather-quit-social-media-th-9004017e03c3",
+      "language": "en",
+      "title": "Most adults would rather quit social media than comply with digital ID age checks",
+      "excerpt": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.",
+      "date": "2026-11-30T15:57:46.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "image": ""
+    },
+    {
+      "id": "spain-s-right-wing-seeks-coalition-as-pm-resi-df94b34a4f57",
+      "language": "en",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "excerpt": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "date": "2026-11-30T15:46:43.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "taiwan-s-gigabyte-says-nvidia-servers-reporte-8c4623b15ddf",
+      "language": "en",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "excerpt": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "date": "2026-11-30T15:45:19.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "image": ""
+    },
+    {
+      "id": "court-rejects-sarkozy-appeal-in-libya-campaig-5705bfa9dfb6",
+      "language": "en",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "excerpt": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "date": "2026-11-30T15:42:06.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg"
+    },
+    {
+      "id": "spain-s-likely-new-leader-looks-to-his-right--835dad635482",
+      "language": "en",
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "excerpt": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "date": "2026-11-30T15:36:37.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cca/live/5c27db10-ecce-11f1-9bde-a990e3a760d4.jpg"
+    },
+    {
+      "id": "apple-music-s-replay-2026-launches-alongside--044e5b54463d",
+      "language": "en",
+      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "excerpt": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+      "date": "2026-11-30T15:30:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "image": ""
+    },
+    {
+      "id": "发展新质生产力地方实践-研用一体-湖北育才与兴业双向奔赴-2ce11d522327",
+      "language": "zh",
+      "title": "发展新质生产力地方实践 | 研用一体，湖北育才与兴业双向奔赴",
+      "excerpt": "光谷腹地，灯影如织。依托突出的科教人才优势，荆楚大地上实验室与生产线同频，人才与产业相向而行，在追光之路上，新质生产力加速成势。",
+      "date": "2026-11-30T15:25:37.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "http://www.chinanews.com.cn/cj/shipin/2026/11-30/news1076436.shtml",
+      "image": ""
+    },
+    {
+      "id": "杜特尔特在国际刑事法院出庭-对全部指控表示不认罪-47f91422b1a7",
+      "language": "zh",
+      "title": "杜特尔特在国际刑事法院出庭 对全部指控表示不认罪",
+      "excerpt": "中新社马尼拉11月30日电 菲律宾前总统杜特尔特11月30日在荷兰海牙国际刑事法院出庭，对检方提出的3项所谓“反人类罪”指控表示“不认罪”。这标志着杜特尔特案正式进入审判阶段。审判预计将持续数月，可能延续至2027年。",
+      "date": "2026-11-30T15:21:31.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740350.shtml",
+      "image": ""
+    },
+    {
+      "id": "坏回暖-来了-最强厄尔尼诺如何影响今冬-47887d3403a7",
+      "language": "zh",
+      "title": "“坏回暖”来了 最强厄尔尼诺如何影响今冬？",
+      "excerpt": "即将进入12月，按理说天气应该越来越冷，不过这两天，全国不少地区迎来气温大回暖。比如石家庄，今天15时，当地最高气温超过24℃，打破了当地11月下旬历史最高气温纪录。预计未来一周，我国大江南北的气温普遍处于较常年同期偏高的状态，而南方多地也将挑战12月最暖纪录。",
+      "date": "2026-11-30T15:19:19.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740349.shtml",
+      "image": ""
+    },
+    {
+      "id": "国际刑警组织第94届全体大会在港开幕-共商全球警务合作-202402a27feb",
+      "language": "zh",
+      "title": "国际刑警组织第94届全体大会在港开幕 共商全球警务合作",
+      "excerpt": "中新社香港11月30日电 (记者 邱兆翔)国际刑警组织第94届全体大会30日在香港开幕。为期4天的大会汇聚来自国际刑警组织约160个成员的约740名代表。这是中国第三次承办国际刑警组织全体大会，也是大会首次在香港特区举办。",
+      "date": "2026-11-30T15:08:52.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740348.shtml",
+      "image": ""
+    },
+    {
+      "id": "香港各界祝贺黎家盈凯旋-榜样力量激发青少年航天热忱-da457ec54876",
+      "language": "zh",
+      "title": "香港各界祝贺黎家盈凯旋：榜样力量激发青少年航天热忱",
+      "excerpt": "中新社香港11月30日电 (记者 赵静怡)来自香港的航天员黎家盈30日随神舟二十三号载人飞船返回舱平安回到地球。香港各界对此高度关注，纷纷祝贺黎家盈凯旋，认为这会给香港青少年带来榜样力量，激发他们对航天科技的热忱。",
+      "date": "2026-11-30T15:06:26.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740347.shtml",
+      "image": ""
+    },
+    {
+      "id": "apple-strikes-deals-with-news-publishers-to-m-fa8f94516a7e",
+      "language": "en",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "excerpt": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "date": "2026-11-30T15:05:53.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "image": ""
+    },
+    {
+      "id": "the-workplace-benefits-gen-z-values-more-than-315481d7cf69",
+      "language": "en",
+      "title": "The workplace benefits Gen Z values more than older generations—'Pretty soon, they're going to be the managers in the room'",
+      "excerpt": "Gen Zers make up 24% of the workforce, and they want their employers to provide free food and flexible hours.",
+      "date": "2026-11-30T15:00:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/11/30/gen-z-workplace-benefits-free-food-flexibility-mentorship.html",
+      "image": ""
+    },
+    {
+      "id": "专家学者齐聚安徽蚌埠-研讨淮河文明与大禹文化-488c0eadaf7c",
+      "language": "zh",
+      "title": "专家学者齐聚安徽蚌埠 研讨淮河文明与大禹文化",
+      "excerpt": "中新网蚌埠11月30日电 (记者 赵强)淮河文明与大禹文化研讨会30日在安徽财经大学举行，中国社会科学院等机构的专家学者围绕淮河文明溯源、大禹文化时代价值展开研讨。",
+      "date": "2026-11-30T14:59:46.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cul/2026/11-30/10740344.shtml",
+      "image": ""
+    },
+    {
+      "id": "从-追着垃圾跑-到-管住垃圾生-广西柳州全链条治理建筑垃圾-顽疾-c0db50a1645b",
+      "language": "zh",
+      "title": "从“追着垃圾跑”到“管住垃圾生” 广西柳州全链条治理建筑垃圾“顽疾”",
+      "excerpt": "中新网柳州11月30日电 (林馨)“今年以来，我们实现了从‘追着垃圾跑’到‘管住垃圾生’，从‘人海巡查’到‘智慧监管’的变化，全链条治理建筑垃圾‘顽疾’。”广西柳州市柳北区综合行政执法局执法人员吴宗润日前表示。",
+      "date": "2026-11-30T14:58:44.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740340.shtml",
+      "image": ""
+    },
+    {
+      "id": "哈尔滨市南岗区-冰雪季打卡百年-黄房子-看老建筑-活起来-61a8b6faf516",
+      "language": "zh",
+      "title": "哈尔滨市南岗区：冰雪季打卡百年“黄房子” 看老建筑“活起来”",
+      "excerpt": "中新网哈尔滨11月30日电(记者 刘锡菊)“紧扣以文铸魂、以旅提质、以商赋能的思路，持续推动百年历史街区品质升级、人气升温、消费增效。”30日，在哈尔滨市人民政府新闻办公室主办的“约会哈尔滨 冰雪暖世界”2026—2027年哈尔滨冰雪季系列新闻发布会(第三场)上，哈尔滨市南岗区副区长宁飞飞表示，该区在冰雪季期间，商文旅融合方面有三大创新举措，让花园街历史文化街区在冰雪季持续释放消费活力。",
+      "date": "2026-11-30T14:58:08.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740343.shtml",
+      "image": ""
+    },
+    {
+      "id": "江西法治发展报告-2026-发布-展示全面依法治省成就-7fd72f9f56f8",
+      "language": "zh",
+      "title": "《江西法治发展报告（2026）》发布 展示全面依法治省成就",
+      "excerpt": "中新网南昌11月30日电 (记者 吴鹏泉)《江西法治发展报告(2026)》发布会30日在南昌举行。该书以2025年江西法治建设实践为蓝本，借助实证研究手段，系统记录、全面总结、集中展示2025年度江西推进全面依法治省进程中的重要成就和特色亮点。",
+      "date": "2026-11-30T14:57:32.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/11-30/10740341.shtml",
+      "image": ""
+    },
+    {
+      "id": "第五届中国研究生-双碳-创新与创意大赛落幕-a17b55a9aa6b",
+      "language": "zh",
+      "title": "第五届中国研究生“双碳”创新与创意大赛落幕",
+      "excerpt": "中新网西安11月30日电 (记者 阿琳娜)第五届中国研究生“双碳”创新与创意大赛全国总决赛27日至29日在西安举行。自启动以来，大赛得到全国高校及科研院所的广泛关注和积极响应，共吸引来自全国387家研究生培养单位的5628支队伍踊跃报名，提交有效作品5107件，参赛规模再创历史新高。经初赛严格评审，共有来自全国各地的363支优秀团队、800余名参赛师生齐聚全国总决赛现场展开角逐。",
+      "date": "2026-11-30T14:55:56.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740338.shtml",
+      "image": ""
+    },
+    {
+      "id": "纸质短剧-进校园-是玩具-还是非法出版物-797b0fcaf511",
+      "language": "zh",
+      "title": "“纸质短剧”进校园 是玩具，还是非法出版物？",
+      "excerpt": "一沓能折叠成手机大小、总共半米多长的硬卡纸，里面印着爆款AI短剧的核心剧情，一页一个反转，从头翻到尾就是一个完整的短剧故事。最近，这样的所谓“纸质短剧”在一些中小学校园流行。这些乍看很像小人书或口袋漫画的小册子，它们到底是玩具还是印刷出版物？审核把关又该如何明确边界？大多以“重生”“逆袭”“霸总”等为剧情的短剧，从手机屏幕流向纸面、进入校园，又会给孩子带来哪些影响？",
+      "date": "2026-11-30T14:53:11.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740345.shtml",
+      "image": ""
+    },
+    {
+      "id": "四川首部蜀道保护省级法规出台-开创线性文化遗产法治保护新范式-3bf8e79dd757",
+      "language": "zh",
+      "title": "四川首部蜀道保护省级法规出台 开创线性文化遗产法治保护新范式",
+      "excerpt": "中新网成都11月30日电 (单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省蜀道保护条例》。这是四川首次以省级地方性法规形式对蜀道进行系统性保护，形成线性文化遗产法治保护新范式。该条例将于2027年3月1日起施行。",
+      "date": "2026-11-30T14:49:07.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/11-30/10740337.shtml",
+      "image": ""
+    },
+    {
+      "id": "深化闽台金融合作学术研讨会-在厦门举行-e7d59510dd12",
+      "language": "zh",
+      "title": "“深化闽台金融合作学术研讨会”在厦门举行",
+      "excerpt": "中新网厦门11月30日电 (吴冠标 吴家馨 肖威)11月30日，由华侨大学主办的“深化闽台金融合作学术研讨会”在该校厦门校区举行。",
+      "date": "2026-11-30T14:48:35.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740336.shtml",
+      "image": ""
+    },
+    {
+      "id": "广西打造平陆运河经济带-加速对接东盟产供链-5f2c2b112322",
+      "language": "zh",
+      "title": "广西打造平陆运河经济带 加速对接东盟产供链",
+      "excerpt": "中新社南宁11月30日电 (陈秋霞 黄艳梅)广西壮族自治区发展和改革委员会主任白松涛11月30日在新闻发布会上介绍，截至11月29日，平陆运河通行总体平稳，通航货运量达327万吨。广西将高水平打造平陆运河经济带，加快培育运河特色产业，创建国际一流运河物流服务品牌。",
+      "date": "2026-11-30T14:45:31.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740342.shtml",
+      "image": ""
+    },
+    {
+      "id": "海内外动力冲浪板选手齐聚深圳-展开海上竞速-54a98a4fb1fb",
+      "language": "zh",
+      "title": "海内外动力冲浪板选手齐聚深圳 展开海上竞速",
+      "excerpt": "中新网深圳11月30日电 (记者 王坚)为期三天的2026年UIM动力冲浪板世界锦标赛总决赛暨逸景冲浪中国大奖赛29日在深圳落下赛幕。来自全球18个国家和地区的选手齐聚深圳大梅沙海域，共同献上一场速度、技巧与勇气交织的水上竞速大赛，为本年度UIM动力冲浪板赛季画上句点。",
+      "date": "2026-11-30T14:43:11.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/ty/2026/11-30/10740335.shtml",
+      "image": ""
+    },
+    {
+      "id": "南非约翰内斯堡-田间采收忙-ff85d08b03a1",
+      "language": "zh",
+      "title": "南非约翰内斯堡：田间采收忙",
+      "excerpt": "",
+      "date": "2026-11-30T14:42:44.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212148.shtml",
+      "image": ""
+    },
+    {
+      "id": "同江边检开通绿色通道-救助跨境急症务工人员-b07a15dbc099",
+      "language": "zh",
+      "title": "同江边检开通绿色通道 救助跨境急症务工人员",
+      "excerpt": "中新网哈尔滨11月30日电 (韩雪 李宁)11月30日，黑龙江出入境边防检查总站同江出入境边防检查站为一名在俄罗斯务工、疑似突发脑梗的中国务工人员开通紧急救助绿色通道，压缩通关耗时，为患者救治争取了时间。",
+      "date": "2026-11-30T14:42:01.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740334.shtml",
+      "image": ""
+    },
+    {
+      "id": "四川立法保护三星堆-金沙遗址-强调-让文物活起来-41a7e7eae119",
+      "language": "zh",
+      "title": "四川立法保护三星堆—金沙遗址 强调“让文物活起来”",
+      "excerpt": "中新网成都11月30日电(单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省三星堆—金沙遗址保护条例》。此前，该条例于四川省第十四届人大常委会第三十次会议审议通过，并将于12月1日起施行。",
+      "date": "2026-11-30T14:41:07.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/11-30/10740333.shtml",
+      "image": ""
+    },
+    {
+      "id": "祁连山下-好光景-牧民-护绿-生金-f38994c10288",
+      "language": "zh",
+      "title": "祁连山下“好光景”：牧民“护绿、生金”",
+      "excerpt": "中新网西宁11月30日电 题：祁连山下“好光景”：牧民“护绿、生金”",
+      "date": "2026-11-30T14:40:27.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740332.shtml",
+      "image": ""
+    },
+    {
+      "id": "openai-says-apple-is-trying-to-crush-its-hard-4c348f00339e",
+      "language": "en",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "excerpt": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "date": "2026-11-30T14:40:03.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-500x500.jpg"
+    },
+    {
+      "id": "广西将高质量推进城市更新-推动闲置资产盘活利用-09b9813b4daa",
+      "language": "zh",
+      "title": "广西将高质量推进城市更新 推动闲置资产盘活利用",
+      "excerpt": "中新网南宁11月30日电 (黄诗谊 林浩)11月30日，广西壮族自治区住房和城乡建设厅介绍，近日，广西壮族自治区人民政府印发《广西城市更新“十五五”规划》(以下简称《规划》)，围绕培育新动能、营造高品质生活空间、绿色低碳转型、增强安全韧性、传承八桂文化、提升治理能力等六大领域系统部署重点任务。",
+      "date": "2026-11-30T14:39:43.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740331.shtml",
+      "image": ""
+    },
+    {
+      "id": "第60届菲律宾国际义卖会在马尼拉举行-3ffbaad2e246",
+      "language": "zh",
+      "title": "第60届菲律宾国际义卖会在马尼拉举行",
+      "excerpt": "中新网马尼拉11月30日电 第60届菲律宾国际义卖会29日在马尼拉大都会塔吉格市举行，来自42个国家和地区的驻菲使节参加活动。菲律宾外长、国际义卖基金会(IBF)主席拉扎罗等出席。中国驻菲律宾大使井泉及夫人、使馆女外交官代表参加活动。",
+      "date": "2026-11-30T14:32:14.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740329.shtml",
+      "image": ""
+    },
+    {
+      "id": "银川推出40余项冬季文旅活动-邀游客乐享塞上暖冬-98b1a09b0b65",
+      "language": "zh",
+      "title": "银川推出40余项冬季文旅活动 邀游客乐享塞上暖冬",
+      "excerpt": "中新网银川11月30日电 (记者 李佩珊)11月30日，“冬日有约·畅游银川”2026-2027银川市冬季文旅活动媒体通气会在银川“城市之眼”人文会客厅举行。银川市文化旅游广电局携手银川文旅集团及多家核心景区集中对外推介冬季文旅大餐，围绕活动安排、惠民福利、服务保障等内容进行通报，诚邀各地游客走进银川，感受塞上暖冬独特魅力。",
+      "date": "2026-11-30T14:30:06.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740326.shtml",
+      "image": ""
+    },
+    {
+      "id": "ukraine-curbing-of-news-reports-on-russian-st-c9c7c6e5f09c",
+      "language": "en",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "excerpt": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "date": "2026-11-30T14:28:39.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "广西有色金属及关键金属产业绿色转型迈入快车道-26b2be764a22",
+      "language": "zh",
+      "title": "广西有色金属及关键金属产业绿色转型迈入快车道",
+      "excerpt": "中新网南宁11月30日电 (陈秋霞 蒋雪林 王伟臣)广西壮族自治区第十三次党代会近日在南宁举行。会议披露，广西创新设立并高标准建设南丹关键金属高质量发展综合试验区(简称南丹试验区)，有色金属及关键金属产业绿色转型迈入快车道。",
+      "date": "2026-11-30T14:25:48.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740321.shtml",
+      "image": ""
+    },
+    {
+      "id": "this-startup-uses-ai-to-predict-building-and--5b43472e4ef2",
+      "language": "en",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "excerpt": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "date": "2026-11-30T14:23:06.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "image": ""
+    },
+    {
+      "id": "金饰克价涨破1100元-业内人士提醒-e20825f6c5e7",
+      "language": "zh",
+      "title": "金饰克价涨破1100元！业内人士提醒→",
+      "excerpt": "11月30日，国内金饰价格重新站上1100元/克关口。国内主流品牌足金饰品价格较上个交易日普遍上调约10元/克，集中报价在1103元/克附近。金饰克价此前经历一轮大幅回调，从年初高点1700元/克以上一度跌至千元附近，本次反弹后较11月中旬低点有所修复。",
+      "date": "2026-11-30T14:14:29.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
+      "image": ""
+    },
+    {
+      "id": "next-gen-cpu-startup-nuvacore-hits-2-2b-valua-47b335b0ec6b",
+      "language": "en",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "excerpt": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "date": "2026-11-30T14:11:43.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "image": ""
+    },
+    {
+      "id": "google-to-roll-out-sms-verification-to-resolv-5fa8242d4e5c",
+      "language": "en",
+      "title": "Google to roll out SMS verification to resolve automated account locks",
+      "excerpt": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
+      "date": "2026-11-30T14:07:49.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+      "image": ""
+    },
+    {
+      "id": "墨西哥发生6-8级地震-0c2b1bd41efa",
+      "language": "zh",
+      "title": "墨西哥发生6.8级地震",
+      "excerpt": "新华社墨西哥城11月30日电 据美国地质调查局地震信息网消息，11月30日，墨西哥恰帕斯州胡利安·格拉哈莱斯西南8公里处发生6.8级地震。",
+      "date": "2026-11-30T13:59:12.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740312.shtml",
+      "image": ""
+    },
+    {
+      "id": "民生调查局-警惕-你的关注-点赞和收藏正在被交易-f92908d3a0df",
+      "language": "zh",
+      "title": "民生调查局 | 警惕！你的关注、点赞和收藏正在被交易",
+      "excerpt": "编者按： 这里是民生调查局，见人所未见，调查民生之变。关注你想关注的、你没关注的，调查你想看的、未看到的。 中新网11月30日电 (钟兴真)“10万粉丝，极品母婴号，实名解除，无任何违规。”在号商的黑话里，一个个拥有大量粉丝的账号，成了明码标价的商品。",
+      "date": "2026-11-30T13:55:12.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740310.shtml",
+      "image": ""
+    },
+    {
+      "id": "2026贸易与发展报告-全球贸易呈-选择性碎片化-趋势-fe906c93381e",
+      "language": "zh",
+      "title": "《2026贸易与发展报告》：全球贸易呈“选择性碎片化”趋势",
+      "excerpt": "中新网北京11月30日电(李若晗)30日，联合国贸易和发展会议《2026贸易与发展报告：发展的地缘经济学》北京发布会于商务部国际贸易经济合作研究院举行。报告指出，地缘经济学正在重塑世界经济运行逻辑，全球化并未倒退，而是呈现碎片化趋势，并深刻改变发展中国家的贸易机遇。与会专家认为，全球南方新兴经济体有机会成为区域合作的支点，应通过南南合作和区域经济一体化增强在全球经济中的影响力。",
+      "date": "2026-11-30T13:51:06.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740309.shtml",
+      "image": ""
+    },
+    {
+      "id": "低税率下-海南自贸港这两项税收涨幅超20-d37149c79eba",
+      "language": "zh",
+      "title": "低税率下，海南自贸港这两项税收涨幅超20%",
+      "excerpt": "中新网海口11月30日电 (记者 王晓斌)海南自贸港实行以“双15%”所得税优惠为核心的低税率政策，会给地方税收造成压力吗？在11月30日举行的“走进海南自由贸易港”中外记者见面会上，海南省财政厅副厅长张雪透露的一组数据显示，2026年1-10月，海南企业所得税、个人所得税收入分别增长22.7%、26.4%，自贸港初步形成了“减税不降收、减负促增长”的良性发展格局。",
+      "date": "2026-11-30T13:49:38.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740294.shtml",
+      "image": ""
+    },
+    {
+      "id": "amazon-launches-ai-native-docs-sheets-and-sli-6855631a00d3",
+      "language": "en",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "excerpt": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "date": "2026-11-30T13:47:50.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "image": ""
+    },
+    {
+      "id": "报告-中央企业研发投入已连续四年突破万亿元-098176bdb6c6",
+      "language": "zh",
+      "title": "报告：中央企业研发投入已连续四年突破万亿元",
+      "excerpt": "中新网北京11月30日电(记者 宋宇晟 陈子健)《中央企业高质量发展报告(2026)》30日在北京发布。报告指出，中央企业生产经营稳中提质，科技创新效能加快提升，产业布局结构向新向优。",
+      "date": "2026-11-30T13:46:54.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740306.shtml",
+      "image": ""
+    },
+    {
+      "id": "北京出台工作方案促旅行服务出口和入境消费-b6a1575ce172",
+      "language": "zh",
+      "title": "北京出台工作方案促旅行服务出口和入境消费",
+      "excerpt": "中新社北京11月30日电 (记者 吕少威)《北京市促进旅行服务出口 扩大入境消费工作方案》(下称方案)11月30日发布，以扩大旅行服务出口、激发入境消费活力为主线，围绕文化旅游、商务会展、体育赛事、医疗健康等重点领域提出工作举措。",
+      "date": "2026-11-30T13:46:10.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740307.shtml",
+      "image": ""
+    },
+    {
+      "id": "bill-ackman-sees-a-bull-run-to-end-2026-5b7e1b401a03",
+      "language": "en",
+      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "excerpt": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+      "date": "2026-11-30T13:39:19.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+      "image": ""
+    },
+    {
+      "id": "韩媒-韩国邮局网站遭黑客攻击-超73万用户信息被泄露-21afa5317937",
+      "language": "zh",
+      "title": "韩媒：韩国邮局网站遭黑客攻击 超73万用户信息被泄露",
+      "excerpt": "中新网11月30日电 据韩联社报道，当地时间30日，韩国科学技术信息通信部邮政事业本部表示，邮局网站遭受黑客攻击，导致73万余名用户的个人信息被泄露。",
+      "date": "2026-11-30T13:37:11.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740305.shtml",
+      "image": ""
+    },
+    {
+      "id": "中国-新疆-中亚中心药房助国内医药企业-走出去-eb6f280f34f7",
+      "language": "zh",
+      "title": "中国（新疆）—中亚中心药房助国内医药企业“走出去”",
+      "excerpt": "中新网乌鲁木齐11月30日电 (记者 苟继鹏)截至目前，中国(新疆)—中亚中心药房综合服务平台已入驻企业600余家，累计助力国内药企实现出口销售额1.6亿元。",
+      "date": "2026-11-30T13:16:46.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740276.shtml",
+      "image": ""
+    },
+    {
+      "id": "中国对部分腿式机器人相关物项实施出口管制-bc8c621035a3",
+      "language": "zh",
+      "title": "中国对部分腿式机器人相关物项实施出口管制",
+      "excerpt": "中新社北京11月30日电 中国商务部、中国海关总署11月30日联合发布公告，对部分腿式机器人相关物项实施出口管制。",
+      "date": "2026-11-30T13:15:58.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740293.shtml",
+      "image": ""
+    },
+    {
+      "id": "medicare-open-enrollment-ends-dec-7-what-to-c-298ca40a4941",
+      "language": "en",
+      "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
+      "excerpt": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
+      "date": "2026-11-30T13:15:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
+      "image": ""
+    },
+    {
+      "id": "瑞梅铁路广东段平远站站区综合信号楼顺利封顶-14428f11d959",
+      "language": "zh",
+      "title": "瑞梅铁路广东段平远站站区综合信号楼顺利封顶",
+      "excerpt": "中新网广州11月30日电 (郭军 赵一丹)11月30日，由国铁广州局深圳工程建设指挥部负责建设、中铁三局电务公司承建的新建瑞金至梅州铁路(以下简称“瑞梅铁路”)广东段平远站站区综合信号楼顺利封顶，标志着瑞梅铁路四电工程正式由土建施工转入设备安装与调试阶段，为后续联调联试、全线按期开通奠定坚实基础。",
+      "date": "2026-11-30T13:10:32.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740261.shtml",
+      "image": ""
+    },
+    {
+      "id": "广州南沙站项目迎来新进展-首块承轨层板浇筑完成-cc33cceeff78",
+      "language": "zh",
+      "title": "广州南沙站项目迎来新进展 首块承轨层板浇筑完成",
+      "excerpt": "中新网广州11月30日电 (郭军 胡蕊 杨伟坚)据国铁广州局30日通报，由厦深铁路广东有限公司建设管理，中铁建工集团承建的深江铁路广州南沙站项目近日迎来新进展，首块承轨层板混凝土浇筑顺利完成，这标志着站房主体施工从下部结构转入承轨层以上施工新阶段。",
+      "date": "2026-11-30T13:09:56.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740260.shtml",
+      "image": ""
+    },
+    {
+      "id": "第九届中国企业论坛在京举办-84f791e88588",
+      "language": "zh",
+      "title": "第九届中国企业论坛在京举办",
+      "excerpt": "中新网北京11月30日电 (陶思阅)第九届中国企业论坛30日在北京举办。活动期间，国务院国资委研究中心党委书记魏驰昊发布《中央企业高质量发展报告(2026)》，反映中央企业聚焦增强核心功能、提升核心竞争力等方面的成果。",
+      "date": "2026-11-30T13:07:58.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740254.shtml",
+      "image": ""
+    },
+    {
+      "id": "调查显示日本2026年超2万种食品涨价-0c289dfc215c",
+      "language": "zh",
+      "title": "调查显示日本2026年超2万种食品涨价",
+      "excerpt": "中新社东京11月30日电 (记者 朱晨曦)日本帝国数据库公司11月30日发布的最新调查结果显示，日本2026年涨价的食品超2万种，涨价食品数量连续两年超过2万种。",
+      "date": "2026-11-30T13:06:16.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740274.shtml",
+      "image": ""
+    },
+    {
+      "id": "水下机器人-波浪能发电等项目亮相-海洋经济双创决赛展科创力量-9a3c554af6b1",
+      "language": "zh",
+      "title": "水下机器人、波浪能发电等项目亮相 海洋经济双创决赛展科创力量",
+      "excerpt": "中新网湛江11月30日电 (记者 王坚)据第十五届中国创新创业大赛(广东赛区)暨第二届“广湛园杯”创新创业大赛(海洋经济团队赛)决赛组委会30日消息，覆盖水下机器人、波浪能发电、深海感知、海洋生物医药、海洋渔业等方向的20个决赛项目近日在经激烈比拼后，最终由东南大学绿材谷新材料，灵鲛科技，华禾万物3个团队获一等奖。",
+      "date": "2026-11-30T12:45:57.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740270.shtml",
+      "image": ""
+    },
+    {
+      "id": "ghana-limits-bank-withdrawals-over-cyber-atta-19ae9714de6e",
+      "language": "en",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "excerpt": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "date": "2026-11-30T12:45:13.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57ce/live/85a76860-ecb6-11f1-a8c7-b773761fc200.jpg"
+    },
+    {
+      "id": "2026年四川省机器人产业发展大会在蓉举行-f1a57c99938f",
+      "language": "zh",
+      "title": "2026年四川省机器人产业发展大会在蓉举行",
+      "excerpt": "中新网成都11月30日电(尧欣雨)30日，2026年四川省机器人产业发展大会在成都市锦江区举行。大会由四川省经济和信息化厅、四川省政府国有资产监督管理委员会、成都市人民政府主办，成都市经济和信息化局、成都市锦江区人民政府承办，以“人机共生·向新向好”为主题，汇聚重点机器人企业、科研院所、金融机构及场景需求方代表等约500人，共探机器人发展新趋势，共谋产业协同新路径。",
+      "date": "2026-11-30T12:45:00.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740269.shtml",
+      "image": ""
+    },
+    {
+      "id": "海南自贸港政策红利持续释放-海关监管服务提质增效-977e6dd86d28",
+      "language": "zh",
+      "title": "海南自贸港政策红利持续释放 海关监管服务提质增效",
+      "excerpt": "中新网海口11月30日电(记者 符宇群)海口海关副关长、新闻发言人陈运武30日在“走进海南自由贸易港”中外记者见面会上介绍，封关运作以来，海口海关以打造“琼关助企”品牌为牵引，以优化监管服务为抓手，全面加快培育外贸新动能，全力推动各项核心政策落地生效，贸易自由化便利化水平持续提升。",
+      "date": "2026-11-30T12:42:48.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740268.shtml",
+      "image": ""
+    },
+    {
+      "id": "合蚌高铁将常态化按时速350公里高标运行-5f9072bcbcda",
+      "language": "zh",
+      "title": "合蚌高铁将常态化按时速350公里高标运行",
+      "excerpt": "中新社北京11月30日电 (记者 刘文文)记者11月30日从中国国家铁路集团有限公司(简称国铁集团)获悉，近期，合肥至蚌埠高速铁路(简称合蚌高铁)安全标准示范线建设工程动态检测拉通试验圆满成功，高速综合检测列车最高试验时速达385公里，各项设备指标表现良好。下一步，经验收评估后，复兴号动车组列车在合蚌高铁可常态化按时速350公里高标运行，沿线城市间时空距离将有效压缩，旅客出行体验进一步提升。",
+      "date": "2026-11-30T12:42:34.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740249.shtml",
+      "image": ""
+    },
+    {
+      "id": "30国媒体人士走进海南自贸港-关注封关运作进展成效-479367cf0145",
+      "language": "zh",
+      "title": "30国媒体人士走进海南自贸港 关注封关运作进展成效",
+      "excerpt": "中新网海口11月30日电 (记者 张茜翼)“全岛封关运作即将一年，海南自贸港如何依托自贸港独特政策赋能产业发展？”“封关以来海南在外贸、外资领域取得了哪些新进展？税收优惠政策为自贸港建设带来了哪些变化？”……",
+      "date": "2026-11-30T12:40:18.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740265.shtml",
+      "image": ""
+    },
+    {
+      "id": "前10月中国国有企业利润总额同比增长1-3-a71ee2c298f1",
+      "language": "zh",
+      "title": "前10月中国国有企业利润总额同比增长1.3%",
+      "excerpt": "中新社北京11月30日电 (记者 赵建华)中国财政部11月30日公布的数据显示，今年1至10月，全国国有及国有控股企业(下称：国有企业)营业总收入同比下降3.2%，利润总额同比增长1.3%。",
+      "date": "2026-11-30T12:39:18.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/11-30/10740238.shtml",
+      "image": ""
+    },
+    {
+      "id": "pregnant-inmate-who-took-police-vehicle-recap-40f44c984d68",
+      "language": "en",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "excerpt": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "date": "2026-11-30T12:15:33.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "russian-tourist-killed-in-south-africa-hippo--f804501c545a",
+      "language": "en",
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "excerpt": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+      "date": "2026-11-30T12:09:09.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg"
+    },
+    {
+      "id": "after-15-months-with-grapheneos-i-won-t-go-ba-1c9326978829",
+      "language": "en",
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "excerpt": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "date": "2026-11-30T12:00:18.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PXL_20261103_153645526.PORTRAIT.ORIGINAL-500x500.jpg"
+    },
+    {
+      "id": "why-senegal-s-president-is-threatening-to-dis-280d2ba53590",
+      "language": "en",
+      "title": "Why Senegal's president is threatening to dissolve parliament",
+      "excerpt": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
+      "date": "2026-11-30T11:35:34.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d97/live/9d0e5cd0-ea30-11f1-b33b-b39c81e690e4.jpg"
+    },
+    {
+      "id": "外媒-西班牙首相桑切斯辞去工人社会党总书记职务-f9ef2a5c81a4",
+      "language": "zh",
+      "title": "外媒：西班牙首相桑切斯辞去工人社会党总书记职务",
+      "excerpt": "中新网11月30日电 据法新社最新报道，西班牙首相桑切斯在大选失利后辞去工人社会党总书记职务。",
+      "date": "2026-11-30T10:56:25.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740207.shtml",
+      "image": ""
+    },
+    {
+      "id": "柏林中国文化中心举办2026年结业典礼-2e0a54aa5739",
+      "language": "zh",
+      "title": "柏林中国文化中心举办2026年结业典礼",
+      "excerpt": "中新网柏林11月30日电 柏林中国文化中心2026年结业典礼当地时间29日举行。中心教师、学员及家属欢聚一堂，通过文艺汇报演出、交流分享和互动活动，展示年度教学成果，共叙师生情谊。",
+      "date": "2026-11-30T10:41:32.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740192.shtml",
+      "image": ""
+    },
+    {
+      "id": "more-than-100-aftershocks-so-far-recorded-aft-c0d731c610d1",
+      "language": "en",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "excerpt": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+      "date": "2026-11-30T10:37:42.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ad6/live/264a1350-ecc4-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "three-questions-facing-nvidia-s-jensen-huang--949147937381",
+      "language": "en",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "excerpt": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "date": "2026-11-30T10:17:10.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "韩媒-韩国前总理韩德洙因渎职罪一审被判3年-cf4786405f60",
+      "language": "zh",
+      "title": "韩媒：韩国前总理韩德洙因渎职罪一审被判3年",
+      "excerpt": "中新网11月30日电 据韩联社报道，当地时间11月30日，韩国前国务总理韩德洙涉嫌渎职案一审宣判，韩德洙被判有期徒刑3年。",
+      "date": "2026-11-30T10:15:10.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740182.shtml",
+      "image": ""
+    },
+    {
+      "id": "modi-revives-bill-to-dramatically-redraw-indi-f01f5a94a766",
+      "language": "en",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "excerpt": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "date": "2026-11-30T10:07:27.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg"
+    },
+    {
+      "id": "will-kim-jong-un-s-visit-to-china-set-up-trum-927a5bdb4c9c",
+      "language": "en",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "excerpt": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "date": "2026-11-30T09:12:54.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "印度发生交通事故-致26人死亡12人受伤-4735f8b6c7ea",
+      "language": "zh",
+      "title": "印度发生交通事故 致26人死亡12人受伤",
+      "excerpt": "中新网11月30日电 据《印度时报》报道，当地时间30日，印度中央邦发生一起交通事故，一辆卡车与一辆巴士相撞，随后卡车翻车压上巴士，事故造成26人死亡、12人受伤。",
+      "date": "2026-11-30T08:34:59.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml",
+      "image": ""
+    },
     {
       "id": "工业和信息化部等四部门印发-生物制造产业发展-十五五-规划-c49f776f85d5",
       "language": "zh",
@@ -30,6 +1130,16 @@
       "source_name": "中新网即时新闻",
       "source_url": "https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml",
       "image": ""
+    },
+    {
+      "id": "brazil-legend-neymar-passes-500-career-goals-8f67913a8d01",
+      "language": "en",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "excerpt": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+      "date": "2026-11-30T08:07:46.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg"
     },
     {
       "id": "从指尖到田间-一张-小保单-的乡土抵达-c77a3c8f1657",
@@ -1889,1116 +2999,6 @@
       "date": "2026-11-29T01:06:22.000Z",
       "source_name": "中新网国际新闻",
       "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
-      "image": ""
-    },
-    {
-      "id": "can-kenya-s-rising-political-star-turn-popula-7e859990d8b8",
-      "language": "en",
-      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-      "excerpt": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
-      "date": "2026-11-29T00:58:01.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/175f2800-cd3c-11f1-935f-b9c228680c6f.png"
-    },
-    {
-      "id": "海南自贸港封关近一年-整体运行平稳有序-3c3217748916",
-      "language": "zh",
-      "title": "海南自贸港封关近一年 整体运行平稳有序",
-      "excerpt": "中新网海口11月29日电 (记者 王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻发言人王斌说，自2025年12月18日海南自贸港封关以来，物畅其流、人享其行、流量集聚等成效初显，顺利实现整体运行平稳有序目标。",
-      "date": "2026-11-29T00:45:59.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml",
-      "image": ""
-    },
-    {
-      "id": "新疆有大范围降雪天气-南海海域和东北地区等地有大风-9cdd05b78faf",
-      "language": "zh",
-      "title": "新疆有大范围降雪天气 南海海域和东北地区等地有大风",
-      "excerpt": "中新网11月29日电 据中央气象台网站消息，昨日，新疆北部出现强降雪，内蒙古中部、华北北部及山东、辽宁等地风力较大。预计未来三天，还将有冷空气影响北方地区，新疆北部、内蒙古东部及东北地区等地多雨雪天气，新疆天山山区局地有暴雪或大暴雪，关注对交通、旅游、能源保供、农牧业、人体健康等影响。另外，今天内蒙古及南部海域仍有大风，防范对户外设施、海上航行等的影响。",
-      "date": "2026-11-29T00:33:06.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739474.shtml",
-      "image": ""
-    },
-    {
-      "id": "30岁后悄悄流失-肌肉要趁早攒起来-038940b3011a",
-      "language": "zh",
-      "title": "30岁后悄悄流失 肌肉要趁早攒起来",
-      "excerpt": "101岁的丁奶奶精神头十足",
-      "date": "2026-11-29T00:31:26.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/life/2026/11-29/10739475.shtml",
-      "image": ""
-    },
-    {
-      "id": "我国大部持续偏暖江南多地或暖到破纪录-新疆北部仍多降雪-6672992e00c7",
-      "language": "zh",
-      "title": "我国大部持续偏暖江南多地或暖到破纪录 新疆北部仍多降雪",
-      "excerpt": "中国天气网讯 冷空气频繁来袭，但总体不会改变我国大部偏暖格局，11月底至12月初江南多地最高气温会冲上25℃，长沙、武汉等地或暖到破纪录。同时，北方多地也将暖意融融，但昼夜温差较大，华北等地早晚时段寒意十足，需注意保暖。未来三天，新疆北部多降雪天气，当地不少地方已有较深积雪，公众外出需谨防道路湿滑。",
-      "date": "2026-11-29T00:18:51.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-29/10739473.shtml",
-      "image": ""
-    },
-    {
-      "id": "大熊猫-冉冉-抵达比利时开启旅外新生活-bf7f426dd732",
-      "language": "zh",
-      "title": "大熊猫“冉冉”抵达比利时开启旅外新生活",
-      "excerpt": "中新社比利时布吕热莱特11月28日电 (记者 德永健)来自中国四川的成年雌性大熊猫“冉冉”28日抵达比利时，正式开启旅外新生活。",
-      "date": "2026-11-29T00:16:43.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739472.shtml",
-      "image": ""
-    },
-    {
-      "id": "watch-flight-aborts-landing-at-lax-due-to-ear-d65d3fd3e455",
-      "language": "en",
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "excerpt": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-      "date": "2026-11-29T00:15:37.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b80/live/6ecbe860-eb89-11f1-a059-171d3f7979fd.jpg"
-    },
-    {
-      "id": "reform-or-tearing-up-a-promise-the-row-over-t-540ef57313c7",
-      "language": "en",
-      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-      "excerpt": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
-      "date": "2026-11-29T00:01:11.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d5/live/5747d2b0-ea64-11f1-ad88-915444d789fa.jpg"
-    },
-    {
-      "id": "they-just-kept-killing-ex-president-s-murder--3e3eb4501096",
-      "language": "en",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "excerpt": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "date": "2026-11-28T23:14:55.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
-    },
-    {
-      "id": "11月29日新闻早报-eb73e0808d2d",
-      "language": "zh",
-      "title": "11月29日新闻早报",
-      "excerpt": "",
-      "date": "2026-11-28T22:49:26.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/iframe/2026/11-29/10739471.shtml",
-      "image": ""
-    },
-    {
-      "id": "埃森科特回应-轮值总理-提议-邀内塔尼亚胡面谈-b761f6d051bc",
-      "language": "zh",
-      "title": "埃森科特回应“轮值总理”提议 邀内塔尼亚胡面谈",
-      "excerpt": "当地时间11月28日晚，获以色列总统授权组阁的正直党领导人埃森科特回应看守政府总理内塔尼亚胡的轮值提议，邀请内塔尼亚胡及其团队于当晚会面，就内塔尼亚胡此前未回应的问题进行谈判。",
-      "date": "2026-11-28T22:38:28.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739470.shtml",
-      "image": ""
-    },
-    {
-      "id": "纽约举行感恩节大游行-100个大型充气装置创纪录-6e51c34b025e",
-      "language": "zh",
-      "title": "纽约举行感恩节大游行 100个大型充气装置创纪录",
-      "excerpt": "中新社纽约11月28日电 (记者 王帆)因恶劣天气延期的第100届梅西百货感恩节大游行28日在美国纽约曼哈顿举行。今年的游行规模创下历史纪录，涉及100个大型充气装置、28辆花车、31组小丑队伍以及多支行进乐队和表演团体。",
-      "date": "2026-11-28T22:38:04.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739469.shtml",
-      "image": ""
-    },
-    {
-      "id": "wcba-山西队再胜上海队-以不败战绩领跑联赛-65baba95bf41",
-      "language": "zh",
-      "title": "WCBA：山西队再胜上海队 以不败战绩领跑联赛",
-      "excerpt": "中新社太原11月28日电 (记者 胡健)2026-2027赛季中国女子篮球联赛(WCBA)常规赛第六轮，山西竹叶青酒女篮在主场以80比58大胜上海浦发银行女篮，将开季连胜场次扩大到六场，是本赛季唯一未尝败绩的球队。",
-      "date": "2026-11-28T22:37:50.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/11-29/10739468.shtml",
-      "image": ""
-    },
-    {
-      "id": "iran-reportedly-used-starlink-in-military-ope-e9aeb9b51e2c",
-      "language": "en",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "date": "2026-11-28T22:28:01.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "image": ""
-    },
-    {
-      "id": "trump-backed-world-liberty-financial-blames-b-7ad1634159ff",
-      "language": "en",
-      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-      "excerpt": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-      "date": "2026-11-28T21:25:53.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-      "image": ""
-    },
-    {
-      "id": "costa-rica-bars-un-special-rapporteur-from-en-4b58b1108ce0",
-      "language": "en",
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "excerpt": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "date": "2026-11-28T20:57:51.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png"
-    },
-    {
-      "id": "anthropic-denies-that-claude-is-trained-to-sa-61ee60a9181a",
-      "language": "en",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "date": "2026-11-28T20:45:00.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "image": ""
-    },
-    {
-      "id": "macy-s-thanksgiving-day-parade-returns-for-10-9f74dc15fd75",
-      "language": "en",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "excerpt": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "date": "2026-11-28T19:54:16.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
-    },
-    {
-      "id": "argentina-s-bid-to-stop-falklands-oil-drillin-7642d2da0cab",
-      "language": "en",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "excerpt": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "date": "2026-11-28T18:01:05.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-      "id": "openai-s-new-countersuit-accuses-apple-of-unl-c4b167f7f806",
-      "language": "en",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "date": "2026-11-28T17:46:47.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "image": ""
-    },
-    {
-      "id": "dozens-killed-in-myanmar-military-strikes-on--f4acbbbda738",
-      "language": "en",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "excerpt": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "date": "2026-11-28T16:53:20.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
-    },
-    {
-      "id": "this-new-sports-app-is-designed-specifically--cbbf6c49de6b",
-      "language": "en",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "excerpt": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "date": "2026-11-28T16:43:39.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "image": ""
-    },
-    {
-      "id": "2027国考今日开考-345万人报名过审-报录比97-1-76bc771b6441",
-      "language": "zh",
-      "title": "2027国考今日开考：345万人报名过审，报录比97：1",
-      "excerpt": "中新网北京11月29日电(记者 李京统)中央机关及其直属机构2027年度考试录用公务员公共科目笔试今日举行。",
-      "date": "2026-11-28T16:29:54.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-29/10739467.shtml",
-      "image": ""
-    },
-    {
-      "id": "美方被曝正施压以色列落实加沙停火协议-7cb9a08c5496",
-      "language": "zh",
-      "title": "美方被曝正施压以色列落实加沙停火协议",
-      "excerpt": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚胡施压，督促其落实加沙停火协议。",
-      "date": "2026-11-28T16:28:16.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
-      "image": ""
-    },
-    {
-      "id": "英国海上贸易行动办公室-武装人员已离开也门近海被劫持货船-c43dee55b1e2",
-      "language": "zh",
-      "title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
-      "excerpt": "当地时间28日，英国海上贸易行动办公室称，登上也门近海一艘货船的武装人员已离开该船。货船正驶往下一个停靠港，船员安全。",
-      "date": "2026-11-28T15:58:22.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国队晋级2027年世界棒球12强赛正赛-7f2b87ee4442",
-      "language": "zh",
-      "title": "中国队晋级2027年世界棒球12强赛正赛",
-      "excerpt": "中新社中山11月28日电 (记者 张璐)2027年世界棒球12强赛资格赛(中山赛区)(简称“中山资格赛”)28日在广东中山国际棒垒球中心收官。中国队以1:4不敌尼加拉瓜队，以中山资格赛第二名的成绩晋级2027年世界棒球12强赛正赛。",
-      "date": "2026-11-28T15:47:03.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
-      "image": ""
-    },
-    {
-      "id": "he-fought-the-education-department-and-won-ba-38f857f16efb",
-      "language": "en",
-      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-      "excerpt": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-      "date": "2026-11-28T14:34:57.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-      "image": ""
-    },
-    {
-      "id": "the-iran-war-could-shatter-rising-expectation-ff17b6cbc2c3",
-      "language": "en",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "excerpt": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-      "date": "2026-11-28T14:34:51.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "image": ""
-    },
-    {
-      "id": "水利部-强化防范应对极端性水旱灾害-c81e5af740ff",
-      "language": "zh",
-      "title": "水利部：强化防范应对极端性水旱灾害",
-      "excerpt": "记者从水利部了解到，受超强厄尔尼诺影响，当前和今后一个时期，水旱灾害防御面临的气候条件将极为不利。目前，黄河上游内蒙古河段已出现首凌，预计12月上中旬出现首封，都较常年同期偏晚。气温波动变化更容易形成冰塞、冰坝，增加黄河凌汛风险。初步研判，长江流域、太湖流域、松花江流域也存在发生流域性洪水的风险，其他流域也会发生不同程度的洪水。水利部动态滚动研判，强化对极端性洪水、干旱、旱涝急转等的防范应对。",
-      "date": "2026-11-28T14:34:43.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739463.shtml",
-      "image": ""
-    },
-    {
-      "id": "香港举行2026年度勋衔颁授典礼-3人获颁大紫荆勋章-5f675f2af5fe",
-      "language": "zh",
-      "title": "香港举行2026年度勋衔颁授典礼 3人获颁大紫荆勋章",
-      "excerpt": "中新社香港11月28日电 香港特区2026年度勋衔颁授典礼28日起一连两日在香港礼宾府宴会厅举行。香港特区行政长官李家超在首日为出席典礼的302名受勋人士颁授勋衔及奖状。",
-      "date": "2026-11-28T14:17:40.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739451.shtml",
-      "image": ""
-    },
-    {
-      "id": "国际乒联成都混团世界杯签表出炉-b2f8aa467aa2",
-      "language": "zh",
-      "title": "国际乒联成都混团世界杯签表出炉",
-      "excerpt": "中新社成都11月28日电 (王利文)2026年成都国际乒联混合团体世界杯(成都混团世界杯)签表28日出炉：中国队、韩国队、法国队、中国香港队、印度队、巴西队、瑞典队、新加坡队、克罗地亚队、英国队同组；日本队、德国队、中国台北队、埃及队、罗马尼亚队、俄罗斯队、澳大利亚队、美国队、波兰队、斯洛伐克队同组。",
-      "date": "2026-11-28T14:17:36.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
-      "image": ""
-    },
-    {
-      "id": "2027澳网亚太区外卡赛收官-施晗斩获女单正赛外卡-a2a514f97fee",
-      "language": "zh",
-      "title": "2027澳网亚太区外卡赛收官 施晗斩获女单正赛外卡",
-      "excerpt": "中新社成都11月28日电 (王利文)2027澳大利亚网球公开赛亚太区外卡赛(下称“澳网亚太区外卡赛”)28日在四川国际网球中心落幕。头号种子、中国球员施晗夺得女单冠军，收获2027年澳大利亚网球公开赛女单正赛外卡，这也是她职业生涯首次获得大满贯正赛资格。",
-      "date": "2026-11-28T14:17:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/11-28/10739453.shtml",
-      "image": ""
-    },
-    {
-      "id": "福州海丝文旅合作再拓新圈-d61b99436b93",
-      "language": "zh",
-      "title": "福州海丝文旅合作再拓新圈",
-      "excerpt": "中新社福州11月28日电 (记者 闫旭)2026年海上丝绸之路国际文化旅游节28日在福州开幕，来自45个国家和地区的国际机构代表、驻华使领馆官员、国际友城代表、旅行商、艺术团体等约520名嘉宾齐聚福州。",
-      "date": "2026-11-28T14:17:08.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739454.shtml",
-      "image": ""
-    },
-    {
-      "id": "u-s-denies-iran-claims-over-uss-abraham-linco-2e4bbe60d3d4",
-      "language": "en",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "excerpt": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-      "date": "2026-11-28T14:06:43.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "image": ""
-    },
-    {
-      "id": "从-临居-到-邻居-旅居云南-有了新内涵-eb80bd2ba5ff",
-      "language": "zh",
-      "title": "从“临居”到“邻居”：“旅居云南”有了新内涵",
-      "excerpt": "中新网昆明11月28日电 (记者 缪超 陈静)初冬的云南，暖阳洒满群山。正在昆明召开的云南省第十二次党代会，解锁了云岭大地团结和睦幸福新图景。",
-      "date": "2026-11-28T14:05:56.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739450.shtml",
-      "image": ""
-    },
-    {
-      "id": "如何-树-立美丽云南新形象-cea84d2d900f",
-      "language": "zh",
-      "title": "如何“树”立美丽云南新形象",
-      "excerpt": "中新网昆明11月28日电 (记者 陈静 缪超)“在善洲林场的日日夜夜，风吹树响，满目青翠，那就是‘绿色低碳的美丽云南’的具体模样。”云南省党代表、杨善洲干部学院副主任周波说。他18岁就跟着杨善洲上大亮山种树，一种就是20年。",
-      "date": "2026-11-28T14:05:46.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739449.shtml",
-      "image": ""
-    },
-    {
-      "id": "美国媒体人-中国电动汽车何以领跑全球-b0ad9d6d8e08",
-      "language": "zh",
-      "title": "美国媒体人：中国电动汽车何以领跑全球？",
-      "excerpt": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
-      "date": "2026-11-28T14:01:09.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
-      "image": ""
-    },
-    {
-      "id": "ai-data-center-boom-strains-construction-labo-03951bb4964b",
-      "language": "en",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "excerpt": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-      "date": "2026-11-28T14:00:01.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "image": ""
-    },
-    {
-      "id": "sakana-ai-s-ceo-says-its-homegrown-models-are-86dc88a31c8f",
-      "language": "en",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "date": "2026-11-28T14:00:00.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "image": ""
-    },
-    {
-      "id": "日本长崎篡改-南京大屠杀-展陈表述引发不满-8a36340bae43",
-      "language": "zh",
-      "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
-      "excerpt": "据日本方面消息，日本长崎市27日召开长崎原子弹爆炸资料馆运营审议会，公布了展陈解说文本方案，其中，竟然将有关南京大屠杀的解说文案改为所谓“杀害大量平民和俘虏的南京事件”。",
-      "date": "2026-11-28T13:57:05.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
-      "image": ""
-    },
-    {
-      "id": "billions-on-the-line-for-berkshire-utility-as-a93aed2492c0",
-      "language": "en",
-      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "excerpt": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-      "date": "2026-11-28T13:46:46.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "image": ""
-    },
-    {
-      "id": "俄罗斯堪察加半岛发生6-8级地震-震源深度200公里-511c248c31c5",
-      "language": "zh",
-      "title": "俄罗斯堪察加半岛发生6.8级地震 震源深度200公里",
-      "excerpt": "中国地震台网正式测定：11月28日21时15分，在俄罗斯堪察加半岛(北纬53.75度，东经158.20度)发生6.8级地震，震源深度200公里。",
-      "date": "2026-11-28T13:46:27.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml",
-      "image": ""
-    },
-    {
-      "id": "深圳首趟集拼跨境电商海铁联运班列开行-db2a19eab9f7",
-      "language": "zh",
-      "title": "深圳首趟集拼跨境电商海铁联运班列开行",
-      "excerpt": "中新网深圳11月28日电 (郭军 刘霁慧)一趟满载55个标准集装箱日用百货的集拼跨境电商班列27日从深圳平湖南铁路物流枢纽鸣笛驶出，经平盐铁路抵达盐田港装船，出口至美国、英国、加拿大和越南。",
-      "date": "2026-11-28T13:40:08.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ydyl/2026/11-28/10739445.shtml",
-      "image": ""
-    },
-    {
-      "id": "中企承建圭亚那新麦肯锡-维斯马大桥通车-39654c8eb591",
-      "language": "zh",
-      "title": "中企承建圭亚那新麦肯锡-维斯马大桥通车",
-      "excerpt": "中新网圭亚那林登11月28日电 (张浩 周树林)由中国铁建承建的圭亚那林登新麦肯锡-维斯马大桥日前正式建成通车。圭亚那总统穆罕默德·阿里、中国驻圭亚那大使杨扬共同出席通车仪式。",
-      "date": "2026-11-28T13:35:34.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739425.shtml",
-      "image": ""
-    },
-    {
-      "id": "内蒙古边关民警用坚守筑牢祖国北疆钢铁长城-8b95cbe0e412",
-      "language": "zh",
-      "title": "内蒙古边关民警用坚守筑牢祖国北疆钢铁长城",
-      "excerpt": "中新网兴安盟11月28日电 题：内蒙古边关民警用坚守筑牢祖国北疆钢铁长城",
-      "date": "2026-11-28T13:35:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739444.shtml",
-      "image": ""
-    },
-    {
-      "id": "大湾区粤韵唱新声-让非遗-活-在当下-af4a9c070e92",
-      "language": "zh",
-      "title": "大湾区粤韵唱新声 让非遗“活”在当下",
-      "excerpt": "中新网广州11月28日电 (记者 孙秋霞)为深化穗港澳粤剧粤曲交流，推动岭南粤剧非遗活态传承，2026年“岭南粤剧周”系列活动之广福台惠民展演精品节目汇演于28日在广州粤剧艺术博物馆举行。",
-      "date": "2026-11-28T13:30:36.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/dwq/2026/11-28/10739443.shtml",
-      "image": ""
-    },
-    {
-      "id": "2026年中国-东盟城市网球赛在广西南宁开赛-48d02808edf3",
-      "language": "zh",
-      "title": "2026年中国—东盟城市网球赛在广西南宁开赛",
-      "excerpt": "中新网南宁11月28日电(记者 黄艳梅)2026年中国—东盟城市网球赛28日在广西南宁开赛。来自中国、泰国、越南、文莱等国家的网球选手同场竞技、以球会友。",
-      "date": "2026-11-28T13:30:30.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/aseaninfo/2026/11-28/10739442.shtml",
-      "image": ""
-    },
-    {
-      "id": "高交会观察-ai技术成果迭代升级-加速场景落地-542b533898c2",
-      "language": "zh",
-      "title": "高交会观察：AI技术成果迭代升级 加速场景落地",
-      "excerpt": "中新网深圳11月28日电 (记者 程景伟 索有为)第二十八届中国国际高新技术成果交易会28日在深圳闭幕。记者从本届高交会采访发现，AI技术成果持续迭代升级，从概念演示走向工业制造、民生服务、低空出行等真实场景，也吸引海内外客商到场对接合作。",
-      "date": "2026-11-28T13:28:08.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml",
-      "image": ""
-    },
-    {
-      "id": "福建首条直飞非洲客运航线在厦门开通-8392bfba4856",
-      "language": "zh",
-      "title": "福建首条直飞非洲客运航线在厦门开通",
-      "excerpt": "中新社厦门11月28日电 (吴冠标)厦门航空MF807航班28日从厦门高崎国际机场起飞，搭载200余名旅客飞往埃塞俄比亚首都亚的斯亚贝巴。这标志着福建首条直飞非洲的定期客运航线正式开通。",
-      "date": "2026-11-28T13:07:53.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739416.shtml",
-      "image": ""
-    },
-    {
-      "id": "阿富汗东部一学校附近发生爆炸致10死110伤-d0235cc13cf9",
-      "language": "zh",
-      "title": "阿富汗东部一学校附近发生爆炸致10死110伤",
-      "excerpt": "中新社北京11月28日电 喀布尔消息：当地时间28日，阿富汗东部库纳尔省一所中学附近发生爆炸，造成至少10人死亡、110余人受伤。",
-      "date": "2026-11-28T13:02:38.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
-      "image": ""
-    },
-    {
-      "id": "the-doctor-the-patient-and-the-smartwatch-wha-1a4c4f3b08cb",
-      "language": "en",
-      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "excerpt": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-      "date": "2026-11-28T13:00:02.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "image": ""
-    },
-    {
-      "id": "第五届赣南脐橙国际博览会签订脐橙销售合同11-48万吨-93034ea3daa8",
-      "language": "zh",
-      "title": "第五届赣南脐橙国际博览会签订脐橙销售合同11.48万吨",
-      "excerpt": "中新网江西寻乌11月28日电 (记者 刘力鑫)28日，第五届赣南脐橙国际博览会(以下简称“博览会”)在江西赣州寻乌县开幕，28家果品销售企业现场签订脐橙销售合同11.48万吨，其中国外销售合约3000吨。",
-      "date": "2026-11-28T12:44:29.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
-      "image": ""
-    },
-    {
-      "id": "三个维度透视前10个月规上工业利润走势-3b6d4e84a001",
-      "language": "zh",
-      "title": "三个维度透视前10个月规上工业利润走势",
-      "excerpt": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润同比增长16.0%，较1至9月份加快0.5个百分点，今年以来继续保持两位数增长。",
-      "date": "2026-11-28T12:34:29.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml",
-      "image": ""
-    },
-    {
-      "id": "宁夏同心农特产品-走出去-系列活动收官-累计意向签约2-7亿元-b859d104d18b",
-      "language": "zh",
-      "title": "宁夏同心农特产品“走出去”系列活动收官 累计意向签约2.7亿元",
-      "excerpt": "中新网银川11月28日电 (记者 于晶)11月28日，记者从宁夏同心县获悉，以“丝路相通·同心同行”为主题的宁夏同心旱塬牛肉品牌推介暨农特产品展销会，已于11月24日至28日先后在云南昆明、四川成都举办。至此，同心县2026年农特产品“走出去”系列活动落下帷幕，同心县累计达成意向采购项目87个，意向签约金额2.7亿元。",
-      "date": "2026-11-28T12:33:27.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739384.shtml",
-      "image": ""
-    },
-    {
-      "id": "从-包袱-到抢手资源-退役风机-拆-出新生-6598821e5681",
-      "language": "zh",
-      "title": "从“包袱”到抢手资源 退役风机“拆”出新生",
-      "excerpt": "11月，商务部、国家发展改革委等九部门联合印发意见，明确发展退役光伏、废旧风机设备回收拆解。几十米甚至上百米高的风机，仅叶片就用了大量玻纤复合材料，体量巨大、材质特殊。这些庞然大物怎么从高空拆下来？拆下来的部件又去了哪里？",
-      "date": "2026-11-28T12:23:28.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739379.shtml",
-      "image": ""
-    },
-    {
-      "id": "冰雪旅游全域升温燃动冬日文旅-冷资源-释放-热活力-催生-热消费-0ec819c3db46",
-      "language": "zh",
-      "title": "冰雪旅游全域升温燃动冬日文旅 “冷资源”释放“热活力”催生“热消费”",
-      "excerpt": "央视网消息：随着气温降低，吉林2026—2027新雪季已经全面启幕，各大滑雪场陆续开板。",
-      "date": "2026-11-28T12:11:57.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739376.shtml",
-      "image": ""
-    },
-    {
-      "id": "企业利润-晴雨表-一幅动能转换-透视图-经济时评-9397ee31329a",
-      "language": "zh",
-      "title": "企业利润“晴雨表”，一幅动能转换“透视图”（经济时评）",
-      "excerpt": "随着“个子”越长越高、“体格”越发健硕，高技术制造业必将为经济发展注入更多源源不断的新动能。",
-      "date": "2026-11-28T12:08:33.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739370.shtml",
-      "image": ""
-    },
-    {
-      "id": "2026-kindle-paperwhite-review-page-turn-butto-abea36543caa",
-      "language": "en",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "excerpt": "Kindles are getting costlier faster than they're getting better.",
-      "date": "2026-11-28T12:00:20.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-500x500.jpeg"
-    },
-    {
-      "id": "中国科技第一展-落幕-人工智能扎根产业-全球客商觅合作新机-28b6ae4b6018",
-      "language": "zh",
-      "title": "“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机",
-      "excerpt": "中新社深圳11月28日电 题：“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机",
-      "date": "2026-11-28T11:58:15.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739365.shtml",
-      "image": ""
-    },
-    {
-      "id": "阿富汗一中学附近爆炸致10死110伤-疑涉及人为疏忽-c672661260a5",
-      "language": "zh",
-      "title": "阿富汗一中学附近爆炸致10死110伤 疑涉及人为疏忽",
-      "excerpt": "中新网11月28日电 据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。",
-      "date": "2026-11-28T11:57:21.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739368.shtml",
-      "image": ""
-    },
-    {
-      "id": "openai-counter-sues-apple-over-alleged-theft--3953d8b93f75",
-      "language": "en",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "excerpt": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "date": "2026-11-28T11:35:34.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
-    },
-    {
-      "id": "2026中关村量子大会举办-发布多项重大成果与应用场景-307c4277d225",
-      "language": "zh",
-      "title": "2026中关村量子大会举办 发布多项重大成果与应用场景",
-      "excerpt": "中新网北京11月28日电 (记者 陈杭)以“量智聚能 算启新元”为主题的2026中关村量子大会26日至27日在北京市海淀区举办。大会集中发布量子信息领域北京市重点实验室、2026量子科技重大成果和量子科技应用场景，同步举行首届“QUAFU(夸父)杯”量子计算真机挑战赛决赛，推动量子技术从实验室成果向产业化落地跃迁。",
-      "date": "2026-11-28T11:28:41.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739354.shtml",
-      "image": ""
-    },
-    {
-      "id": "安徽太和板面-煮-出200亿元产业-6112e9f2d4c1",
-      "language": "zh",
-      "title": "安徽太和板面“煮”出200亿元产业",
-      "excerpt": "中新网阜阳11月28日电 (记者 张强)11月28日，安徽省阜阳市太和县举办“万人品板面”活动，吸引超10万名当地市民及海内外游客参加。",
-      "date": "2026-11-28T11:28:35.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739355.shtml",
-      "image": ""
-    },
-    {
-      "id": "第二代17-5万立方米lng运输船-海谐-轮在辽宁大连命名交付-824c6c3ed98f",
-      "language": "zh",
-      "title": "第二代17.5万立方米LNG运输船“海谐”轮在辽宁大连命名交付",
-      "excerpt": "中新网大连11月28日电 (记者 杨毅)由中船大连造船联合中船贸易为招商轮船建造的第二代17.5万立方米LNG运输船“海谐”轮，28日在辽宁大连命名交付。",
-      "date": "2026-11-28T11:25:21.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739352.shtml",
-      "image": ""
-    },
-    {
-      "id": "宁夏青年梦工厂项目启动发布会在银川举行-420642a3160b",
-      "language": "zh",
-      "title": "宁夏青年梦工厂项目启动发布会在银川举行",
-      "excerpt": "中新网银川11月28日电 (记者 于晶)11月28日，宁夏青年梦工厂项目启动发布会在银川举行。现场，“宁夏电影梦工厂暨大学生就业孵化中心”“宁夏电影梦工厂——AI主旋律漫剧项目”同步启动。",
-      "date": "2026-11-28T11:25:17.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739351.shtml",
-      "image": ""
-    },
-    {
-      "id": "文创科技50-榜单发布-专家解读ai如何赋能文创应用-8d4526f82244",
-      "language": "zh",
-      "title": "“文创科技50”榜单发布 专家解读AI如何赋能文创应用",
-      "excerpt": "中新网北京11月28日电 (记者 张素)27日发布的“文创科技50”榜单显示，在人工智能(AI)技术大幅降低文化内容生产门槛的背景下，文创企业的核心竞争力已不再局限于单一技术壁垒，更落脚于对产业实体空间运营与用户体验的深度探索。",
-      "date": "2026-11-28T11:22:15.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739349.shtml",
-      "image": ""
-    },
-    {
-      "id": "南果北种-多点开花-新疆兵团智慧大棚催热戈壁-热带经济-d804e3b41dac",
-      "language": "zh",
-      "title": "“南果北种”多点开花 新疆兵团智慧大棚催热戈壁“热带经济”",
-      "excerpt": "中新网乌鲁木齐11月28日电 (史玉江)初冬时节，新疆生产建设兵团(下称“兵团”)多地的温室大棚里却是一派“南国风光”。借助智慧大棚突破气候壁垒，兵团正让曾经“橘生淮北则为枳”的困局，变成“南果北种满园春”的现实。",
-      "date": "2026-11-28T10:36:58.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739325.shtml",
-      "image": ""
-    },
-    {
-      "id": "seven-students-killed-and-nearly-100-injured--7479e0f80cfc",
-      "language": "en",
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-      "excerpt": "A spokesman for Afhganistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "date": "2026-11-28T10:14:37.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png"
-    },
-    {
-      "id": "文化新纪行-新疆千年桑皮纸-潮-起来-ce0493312bd2",
-      "language": "zh",
-      "title": "（文化新纪行）新疆千年桑皮纸“潮”起来",
-      "excerpt": "中新社新疆墨玉11月28日电 题：新疆千年桑皮纸“潮”起来",
-      "date": "2026-11-28T10:11:43.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-28/10739318.shtml",
-      "image": ""
-    },
-    {
-      "id": "网络文化综艺-非遗之城-守护季-研讨会举行-a12d073171e0",
-      "language": "zh",
-      "title": "网络文化综艺《非遗之城·守护季》研讨会举行",
-      "excerpt": "中新网北京11月28日电 (记者 高凯)由国家广播电视总局网络视听节目管理司指导、中国电视艺术委员会主办的网络文化综艺《非遗之城·守护季》研讨会日前在京举行。",
-      "date": "2026-11-28T10:05:07.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cul/2026/11-28/10739317.shtml",
-      "image": ""
-    },
-    {
-      "id": "杭州制造借势ai渐绘新图景-5b536ecca981",
-      "language": "zh",
-      "title": "杭州制造借势AI渐绘新图景",
-      "excerpt": "中新网杭州11月28日电(记者 王逸飞)当不少人还在讨论AI如何走出概念，在杭州的制造一线，技术已经悄然改写传统生产逻辑。",
-      "date": "2026-11-28T10:00:02.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739312.shtml",
-      "image": ""
-    },
-    {
-      "id": "黑龙江大庆-深挖数据要素潜力-赋能资源型城市转型-b3f7bfe4b153",
-      "language": "zh",
-      "title": "黑龙江大庆：深挖数据要素潜力 赋能资源型城市转型",
-      "excerpt": "中新网大庆11月28日电 题： 黑龙江大庆：深挖数据要素潜力 赋能资源型城市转型",
-      "date": "2026-11-28T09:59:24.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739314.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国艺术研究院第四届学术提名发布-涵盖戏曲-音乐-美术-红学和舞蹈-4d03e289f39a",
-      "language": "zh",
-      "title": "中国艺术研究院第四届学术提名发布 涵盖戏曲、音乐、美术、红学和舞蹈",
-      "excerpt": "中新网北京11月28日电 (记者 应妮)中国艺术研究院第四届学术提名活动发布仪式27日在京举办。本届学术提名活动共发布张庚戏曲学术提名、杨荫浏音乐学术提名、王朝闻美术学术提名、冯其庸红学学术提名、吴晓邦舞蹈学术提名5个子项，共计35项学术提名。",
-      "date": "2026-11-28T09:59:22.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cul/2026/11-28/10739313.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国aes100发动机完成国产可持续航空燃料首次飞行试验-88de3f20bbe3",
-      "language": "zh",
-      "title": "中国AES100发动机完成国产可持续航空燃料首次飞行试验",
-      "excerpt": "中新网北京11月28日电 (记者 孙自法)记者11月28日从中国航空发动机集团(中国航发)获悉，作为中国第一型自主创新研制的1000千瓦级先进民用涡轴发动机，AES100发动机双发配装镧影R6000倾转旋翼机，近日在四川什邡圆满完成采用国产可持续航空燃料(SAF)的首次飞行试验。",
-      "date": "2026-11-28T09:56:06.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739310.shtml",
-      "image": ""
-    },
-    {
-      "id": "跨越山海谋共赢-琼陕搭建协同发展新桥梁-b4b60e7d21b3",
-      "language": "zh",
-      "title": "跨越山海谋共赢 琼陕搭建协同发展新桥梁",
-      "excerpt": "中新网西安11月28日电 (记者 李一璠)“今天，我们跨越山海从南海之滨来到秦岭之麓，希望以本场发布会为桥梁，搭建琼陕交流合作新平台，凝聚协同发展的新共识，推动自由贸易港与西部大开发两大战略协同联动发展。”海南省委常委、宣传部部长王斌28日在陕西西安表示。",
-      "date": "2026-11-28T09:55:40.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739311.shtml",
-      "image": ""
-    },
-    {
-      "id": "迷魂药-申报成其他食品-海关查获国家管制药品超百粒-41dceb6b4919",
-      "language": "zh",
-      "title": "“迷魂药”申报成其他食品 海关查获国家管制药品超百粒",
-      "excerpt": "进出境时，物品主动申报不是形式流程，而是必须遵守的法定规则。如果未经许可，私自邮寄管制精神药品进境，将被追究法律责任。前不久，大连邮局海关在进境邮寄渠道查获一批国家管制类精神药品。",
-      "date": "2026-11-28T09:43:00.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-28/10739308.shtml",
-      "image": ""
-    },
-    {
-      "id": "3名航天员将携-神秘礼物-返回地球-3cb17f26ad9c",
-      "language": "zh",
-      "title": "3名航天员将携“神秘礼物”返回地球",
-      "excerpt": "据中国载人航天工程办公室消息，北京时间2026年11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。",
-      "date": "2026-11-28T09:40:09.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/11-28/10739307.shtml",
-      "image": ""
-    },
-    {
-      "id": "东西问-兰花奖丨勒克莱齐奥-中国这片土地-我只揭开了小小一角-a541de670c70",
-      "language": "zh",
-      "title": "东西问·兰花奖丨勒克莱齐奥：中国这片土地，我只揭开了小小一角",
-      "excerpt": "作者 李嘉茵 娜孜叶尔克",
-      "date": "2026-11-28T09:13:26.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/dxw/2026/11-28/10739305.shtml",
-      "image": ""
-    },
-    {
-      "id": "第四届中泰治国理政经验互学互鉴高端对话会在曼谷举行-6be62230391e",
-      "language": "zh",
-      "title": "第四届中泰治国理政经验互学互鉴高端对话会在曼谷举行",
-      "excerpt": "中新网曼谷11月28日电(梁峻祥 王茜 李映民)第四届中泰治国理政经验互学互鉴高端对话会27日在曼谷举行。中国外文局副局长于运全，泰国交通部副部长桑佩·汶亚玛尼，泰国国会下议院法院事务、独立机构、检察机关、国有企业、公共机构及基金委员会委员兼顾问阿卡拉德·翁皮塔洛，中国驻泰国大使馆参赞侯佩，亚太智库主任威伦·披差翁帕迪等嘉宾出席并致辞。来自中泰各界代表及青年代表100余人参加活动。",
-      "date": "2026-11-28T09:12:56.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739234.shtml",
-      "image": ""
-    },
-    {
-      "id": "前10月中国社会物流总额312-4万亿元-同比增长4-8-76942f19aa05",
-      "language": "zh",
-      "title": "前10月中国社会物流总额312.4万亿元 同比增长4.8%",
-      "excerpt": "中新社北京11月28日电 (记者 阮煜琳)中国物流与采购联合会28日发布数据显示，1—10月，全国社会物流总额312.4万亿元(人民币，下同)，同比增长4.8%。中国物流运行延续稳中有进、质效提升的发展态势。",
-      "date": "2026-11-28T09:10:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739294.shtml",
-      "image": ""
-    },
-    {
-      "id": "俄罗斯电影艺术交流周在福州启幕-三项合作签约-d56e3f2dc67c",
-      "language": "zh",
-      "title": "俄罗斯电影艺术交流周在福州启幕 三项合作签约",
-      "excerpt": "中新社福州11月28日电 (叶秋云)作为2026年海上丝绸之路国际文化旅游节的重要活动，俄罗斯电影艺术交流周28日在福州启幕。启动仪式上，三项中俄电影合作项目签约落地。",
-      "date": "2026-11-28T09:08:40.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cul/2026/11-28/10739292.shtml",
-      "image": ""
-    },
-    {
-      "id": "全球-高手-共争锋-2026上海中心高塔竞速挑战赛开赛-ade976f6e78f",
-      "language": "zh",
-      "title": "全球“高手”共争锋 2026上海中心高塔竞速挑战赛开赛",
-      "excerpt": "中新社上海11月28日电 (记者 郑莹莹)2026上海中心高塔竞速挑战赛28日在上海中心大厦开赛，吸引来自全球28个国家和地区的3000名选手参加。",
-      "date": "2026-11-28T09:08:04.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/11-28/10739290.shtml",
-      "image": ""
-    },
-    {
-      "id": "绿围脖-更厚-沙产业生金-环塔克拉玛干沙漠绿色阻沙防护带锁边合龙两周年观察-61ba9727d4ac",
-      "language": "zh",
-      "title": "“绿围脖”更厚 沙产业生金——环塔克拉玛干沙漠绿色阻沙防护带锁边合龙两周年观察",
-      "excerpt": "石榴云/新疆日报记者 曹华",
-      "date": "2026-11-28T09:06:30.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-28/10739306.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国aes100发动机完成国产可持续航空燃料首次飞行试验-00ccb40100a9",
-      "language": "zh",
-      "title": "中国AES100发动机完成国产可持续航空燃料首次飞行试验",
-      "excerpt": "中新社北京11月28日电 (记者 孙自法)记者28日从中国航空发动机集团(中国航发)获悉，作为中国第一型自主创新研制的1000千瓦级先进民用涡轴发动机，AES100发动机双发配装镧影R6000倾转旋翼机，近日在四川什邡圆满完成采用国产可持续航空燃料(SAF)的首次飞行试验。",
-      "date": "2026-11-28T09:03:17.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739289.shtml",
-      "image": ""
-    },
-    {
-      "id": "通车二十年-它是一条生态天路-cea91abecebd",
-      "language": "zh",
-      "title": "通车二十年——它是一条生态天路",
-      "excerpt": "【与自然对话】",
-      "date": "2026-11-28T09:02:35.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-28/10739303.shtml",
-      "image": ""
-    },
-    {
-      "id": "日本多方呼吁坚持-无核三原则-绝不能重蹈历史覆辙-2e17d7cdd038",
-      "language": "zh",
-      "title": "日本多方呼吁坚持“无核三原则”：绝不能重蹈历史覆辙",
-      "excerpt": "中新网11月28日电 综合报道，日本政府谋求调整核政策等扩军动向持续引发担忧。日媒指出，“无核三原则”绝非一句口号，日本政府应当坚持这一基本国策。另一方面，日本多方批评高市政府推进“再军事化”，警告政府绝不能再次走上错误的道路。",
-      "date": "2026-11-28T09:02:11.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739304.shtml",
-      "image": ""
-    },
-    {
-      "id": "日本长崎核爆资料馆启动把南京大屠杀改称-南京事件-ba451847ef06",
-      "language": "zh",
-      "title": "日本长崎核爆资料馆启动把南京大屠杀改称“南京事件”",
-      "excerpt": "据日本方面27日消息，日本长崎市当天召开长崎核爆资料馆运营审议会会议，公布更新版展陈资料，将有关南京大屠杀的展陈解说文案改为“南京事件”。",
-      "date": "2026-11-28T08:57:43.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739301.shtml",
-      "image": ""
-    },
-    {
-      "id": "与产业深度融合-江西省第二届高层次人才创新创业大赛举行-46b83b88f0eb",
-      "language": "zh",
-      "title": "与产业深度融合 江西省第二届高层次人才创新创业大赛举行",
-      "excerpt": "中新网南昌11月28日电 (记者 李韵涵)28日，江西省第二届高层次人才创新创业大赛颁奖仪式在南昌举行，本次大赛共评选出一等奖18名、二等奖36名、三等奖90名。",
-      "date": "2026-11-28T08:57:23.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/11-28/10739285.shtml",
-      "image": ""
-    },
-    {
-      "id": "透过三张外商-创业清单-看中外合作新机遇-750825f9a924",
-      "language": "zh",
-      "title": "透过三张外商 “创业清单” 看中外合作新机遇",
-      "excerpt": "第二十八届中国国际高新技术成果交易会正在举办。来高交会，外国客商都想买些什么？在13号场馆的采购和投融资对接区，记者发现，一些外国客商和创业者的清单里，不只有科技产品，还有研发资源、技术伙伴和投资机会。接下来，透过三张“创业清单”，来看高交会上的中外合作新机遇。",
-      "date": "2026-11-28T08:26:25.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739277.shtml",
-      "image": ""
-    },
-    {
-      "id": "走进中国乡村-河北景县打造-橡塑产业大脑-数字化赋能产业集群升级-ae6d2cdf2b38",
-      "language": "zh",
-      "title": "（走进中国乡村）河北景县打造“橡塑产业大脑” 数字化赋能产业集群升级",
-      "excerpt": "中新社河北衡水11月28日电 (张会杰 谌诗雨)地处冀鲁交界的河北省衡水市景县，是全国闻名的橡塑管业基地，现有相关企业3000余家。近年来，面对中小制造企业数字化转型成本高、研发能力弱、供应链分散等共性难题，当地探索打造“景县橡塑产业大脑”，为中小企业提供数字化改造方案及工业设计、原料集采等全链条服务。",
-      "date": "2026-11-28T08:17:21.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739263.shtml",
-      "image": ""
-    },
-    {
-      "id": "浙江桐乡-毛衫小镇竞速-出海元年-a140299e0128",
-      "language": "zh",
-      "title": "浙江桐乡：毛衫小镇竞速“出海元年”",
-      "excerpt": "中新网嘉兴11月28日电(孙杨洋)眼下，浙江桐乡濮院镇进入一年中最热闹的毛衫销售旺季。上万间门店客流如织，韩语、英语不时飘入耳畔，海外客商的身影，在这座江南小镇越来越常见。",
-      "date": "2026-11-28T07:51:30.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739247.shtml",
-      "image": ""
-    },
-    {
-      "id": "小城-智-变-浙江县域如何长出-ai森林-605fe41d06fc",
-      "language": "zh",
-      "title": "小城“智”变：浙江县域如何长出“AI森林”？",
-      "excerpt": "中新网杭州11月28日电(傅飞扬)初冬时节，浙江嘉兴桐乡乌镇的白墙黛瓦间，流淌出独属于江南水乡的静谧。随着2026年世界互联网大会乌镇峰会闭幕，全球宾朋暂别这座千年古镇。而在桐乡的企业家队伍中，“乌镇七子”的说法仍在持续升温。",
-      "date": "2026-11-28T07:44:53.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739245.shtml",
-      "image": ""
-    },
-    {
-      "id": "每周经济观察-399元羽绒服卖断货-是消费降级吗-0568f2139451",
-      "language": "zh",
-      "title": "【每周经济观察】“399元羽绒服卖断货”是消费降级吗",
-      "excerpt": "没想到一件价值399元的羽绒服，竟成了观察当下中国消费风向的窗口。",
-      "date": "2026-11-28T07:31:44.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739239.shtml",
-      "image": ""
-    },
-    {
-      "id": "australian-wrestler-bronson-reed-dies-aged-38-43587a9eefb3",
-      "language": "en",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "excerpt": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "date": "2026-11-28T07:31:14.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
-    },
-    {
-      "id": "城尾乡头-搬不走的好产业-7eb99d68a871",
-      "language": "zh",
-      "title": "城尾乡头，搬不走的好产业",
-      "excerpt": "阳光洒在湖北仙桃市张沟镇先锋村连片池塘上，一排排长满水草的网箱浮在水面。55岁的鳝农刘泽选撑着小船，俯身收网、分拣。",
-      "date": "2026-11-28T07:04:41.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739220.shtml",
-      "image": ""
-    },
-    {
-      "id": "冬菜上市-蔬-写乡村新-途-景-科技支撑成为蔬菜产业提质增效-新引擎-0019332d8896",
-      "language": "zh",
-      "title": "冬菜上市“蔬”写乡村新“途”景 科技支撑成为蔬菜产业提质增效“新引擎”",
-      "excerpt": "央视网消息：入冬以来，四川成都彭州市82万亩冬春蔬菜陆续成熟，开启冬季“菜篮子”保供工作。作为当地种植规模最大、保供能力最强的特色单品，彭州莴笋今年种植面积约14万亩，依托“菜-稻-菜”水旱轮作模式，11月起陆续上市，12月中旬至次年2月进入产销高峰。下面，我们跟随记者一起去现场看看。",
-      "date": "2026-11-28T06:57:59.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739219.shtml",
-      "image": ""
-    },
-    {
-      "id": "two-staff-killed-in-israeli-strike-on-gaza-me-f3d70f2740f2",
-      "language": "en",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "excerpt": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "date": "2026-11-28T06:52:05.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg"
-    },
-    {
-      "id": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话-4143563a702a",
-      "language": "zh",
-      "title": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话",
-      "excerpt": "中新网北京11月28日电 (记者 马帅莎)据中国载人航天工程办公室消息，11月28日，巴基斯坦总理穆罕默德·夏巴兹·谢里夫和巴基斯坦国防军司令兼陆军参谋长赛义德·阿西姆·穆尼尔元帅，在巴基斯坦太空与高层大气研究委员会总部，与在中国空间站执行神舟二十四号载人飞行任务的巴基斯坦航天员穆罕默德·齐尚·阿里进行了天地通话。(完)",
-      "date": "2026-11-28T06:06:22.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739211.shtml",
-      "image": ""
-    },
-    {
-      "id": "africa-s-richest-man-is-taking-his-mega-refin-1f41b65b5392",
-      "language": "en",
-      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
-      "excerpt": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
-      "date": "2026-11-28T06:00:01.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
-      "image": ""
-    },
-    {
-      "id": "saudi-arabia-shifts-vision-2030-spending-amid-5d508163cf4d",
-      "language": "en",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "excerpt": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "date": "2026-11-28T06:00:01.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "image": ""
-    },
-    {
-      "id": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话-ae7122c8d32f",
-      "language": "zh",
-      "title": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话",
-      "excerpt": "巴基斯坦总理和国防军司令兼陆军参谋长同正在中国空间站执行任务的巴方航天员天地通话。",
-      "date": "2026-11-28T05:56:39.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739210.shtml",
-      "image": ""
-    },
-    {
-      "id": "地上收订单-天上等2028-特斯拉-飞车-秀给谁看-44f8b7f66db7",
-      "language": "zh",
-      "title": "地上收订单，天上等2028，特斯拉“飞车”秀给谁看？",
-      "excerpt": "中新网北京11月28日电(记者 查志远 实习生 黄依璇)11月14号，特斯拉Cybercab正式向德州奥斯汀受邀个人用户开放订购，售价29990美元，订阅费299美元/月，首批交付预计12月启动。巴克莱随后维持“增持”评级、目标价450美元，认为Robotaxi业务正迎来扩张拐点。资本对地面智能汽车商业化落地的追捧，恰好为一个月前那场“飞车”展示提供了参照系。",
-      "date": "2026-11-28T04:55:32.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739201.shtml",
-      "image": ""
-    },
-    {
-      "id": "英国试图打开-脱欧-后的贸易枷锁-bde87aff8ed8",
-      "language": "zh",
-      "title": "英国试图打开“脱欧”后的贸易枷锁",
-      "excerpt": "英国开始给牛肉上锁了。",
-      "date": "2026-11-28T04:52:56.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739200.shtml",
-      "image": ""
-    },
-    {
-      "id": "从光伏板到塑料瓶-海外采购商在苏州寻找循环经济新方案-dec0915f0e4a",
-      "language": "zh",
-      "title": "从光伏板到塑料瓶：海外采购商在苏州寻找循环经济新方案",
-      "excerpt": "中新网苏州11月28日电 题：从光伏板到塑料瓶：海外采购商在苏州寻找循环经济新方案",
-      "date": "2026-11-28T04:52:50.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739186.shtml",
-      "image": ""
-    },
-    {
-      "id": "赤壁青砖茶亮相武汉茶博会-千年茶香畅销-一带一路-32f1c878841b",
-      "language": "zh",
-      "title": "赤壁青砖茶亮相武汉茶博会 千年茶香畅销“一带一路”",
-      "excerpt": "中新网武汉11月28日电 (胡传林 童金健 但唐静)2026咸宁赤壁青砖茶展销大会暨第34届中国武汉茶业博览交易会27日在武汉启幕。本次活动跳出产地办展传统模式，依托武汉华中商贸枢纽区位优势、密集客商资源与庞大消费市场，集中展示赤壁青砖茶产业发展成果。",
-      "date": "2026-11-28T04:52:48.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739204.shtml",
-      "image": ""
-    },
-    {
-      "id": "2026成都国际大健康消费博览会举行-川企携地方物产寻商机-3ff40df19840",
-      "language": "zh",
-      "title": "2026成都国际大健康消费博览会举行 川企携地方物产寻商机",
-      "excerpt": "中新网成都11月28日电(单鹏)由四川国际商会等主办的2026年成都国际大健康消费博览会27日至29日在成都举行。本次活动以“科技赋能健康，消费助推产业”为主题，集展览展示、招商推介、资源聚合、对话合作于一体，旨在搭建四川大健康产业建圈强链、促进大健康消费国际合作的重要平台。",
-      "date": "2026-11-28T04:50:40.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739184.shtml",
-      "image": ""
-    },
-    {
-      "id": "广西浦北陈皮产业溯源平台启用-d1515591afbf",
-      "language": "zh",
-      "title": "广西浦北陈皮产业溯源平台启用",
-      "excerpt": "中新网广西钦州11月28日电(翟李强 李未泯)广西钦州浦北陈皮产业溯源平台27日正式启用，首批16家认证企业出炉。溯源体系的建成，为浦北陈皮从果园到仓储、从加工到销售的全链条质量管控与责任追溯提供了数字支撑。",
-      "date": "2026-11-28T04:46:53.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739192.shtml",
-      "image": ""
-    },
-    {
-      "id": "厦门湖里多维度发力推动消费市场提质扩容-9fa070607446",
-      "language": "zh",
-      "title": "厦门湖里多维度发力推动消费市场提质扩容",
-      "excerpt": "中新网厦门11月28日电 (吴冠标)“激发消费新活力 赋能湖里新发展”湖里区消费场景提升新闻发布会27日在福建厦门举办。",
-      "date": "2026-11-28T04:46:19.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/11-28/10739191.shtml",
-      "image": ""
-    },
-    {
-      "id": "eight-killed-in-peruvian-military-helicopter--0b2a52c951b9",
-      "language": "en",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "excerpt": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "date": "2026-11-28T04:19:16.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg"
-    },
-    {
-      "id": "turkish-officials-destroyed-pro-opposition-tv-58b7ceb1a510",
-      "language": "en",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "excerpt": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "date": "2026-11-28T04:13:45.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg"
-    },
-    {
-      "id": "菲律宾气象局-超强厄尔尼诺影响滞后-2027年初或达高峰-dc2dc02967d0",
-      "language": "zh",
-      "title": "菲律宾气象局：超强厄尔尼诺影响滞后 2027年初或达高峰",
-      "excerpt": "中新网马尼拉11月28日电 菲律宾大气地球物理天文局27日表示，超强厄尔尼诺现象的影响可能存在滞后，预计2027年2月至3月菲律宾大部分地区降雨量远低于正常水平，干旱及水资源短缺风险或进一步加剧。",
-      "date": "2026-11-28T03:04:28.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/11-28/10739149.shtml",
       "image": ""
     }
   ]
