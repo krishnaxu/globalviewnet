@@ -1,69 +1,5 @@
 [
   {
-    "filename": "culture-10.jpg",
-    "title": "File:Camille Pissarro - The Factory at Pontoise - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_The_Factory_at_Pontoise_-_Google_Art_Project.jpg",
-    "author": "Camille Pissarro",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-11.jpg",
-    "title": "File:El Greco (Domenikos Theotokopoulos) - Laocoön - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:El_Greco_(Domenikos_Theotokopoulos)_-_Laoco%C3%B6n_-_Google_Art_Project.jpg",
-    "author": "El Greco",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-12.jpg",
-    "title": "File:Gustav Klimt - Hope, II - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Hope,_II_-_Google_Art_Project.jpg",
-    "author": "Gustav Klimt",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-13.jpg",
-    "title": "File:Albert Bierstadt - Among the Sierra Nevada, California - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Among_the_Sierra_Nevada,_California_-_Google_Art_Project.jpg",
-    "author": "Albert Bierstadt",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-14.jpg",
-    "title": "File:Camille Pissarro - Boulevard Montmartre, Spring - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_Spring_-_Google_Art_Project.jpg",
-    "author": "Camille Pissarro",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-15.jpg",
-    "title": "File:Architectural Panel - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Architectural_Panel_-_Google_Art_Project.jpg",
-    "author": "Unknown  – artist",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-16.jpg",
-    "title": "File:Gustav Klimt - Death and Life - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg",
-    "author": "Gustav Klimt",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "culture-17.jpg",
-    "title": "File:Auguste Renoir - A Girl with a Watering Can - Google Art Project.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_A_Girl_with_a_Watering_Can_-_Google_Art_Project.jpg",
-    "author": "Pierre-Auguste Renoir",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
     "filename": "culture-18.jpg",
     "title": "File:Agnolo Bronzino - A Young Woman and Her Little Boy - Google Art Project.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Agnolo_Bronzino_-_A_Young_Woman_and_Her_Little_Boy_-_Google_Art_Project.jpg",
@@ -318,5 +254,69 @@
     "author": "Tess Markina",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "filename": "culture-50.jpg",
+    "title": "File:Gustav Klimt - Beech Grove I - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Beech_Grove_I_-_Google_Art_Project.jpg",
+    "author": "Gustav Klimt",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-51.jpg",
+    "title": "File:Bernardo Bellotto - Architectural Caprice with a Palace - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bernardo_Bellotto_-_Architectural_Caprice_with_a_Palace_-_Google_Art_Project.jpg",
+    "author": "Bernardo Bellotto",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-52.jpg",
+    "title": "File:Edouard Manet - Luncheon on the Grass - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+    "author": "Édouard Manet",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-53.jpg",
+    "title": "File:Edouard Manet - The Balcony - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg",
+    "author": "Édouard Manet",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-54.jpg",
+    "title": "File:Auguste Renoir - Large Nude - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Large_Nude_-_Google_Art_Project.jpg",
+    "author": "Pierre-Auguste Renoir",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-55.jpg",
+    "title": "File:Fedele Fischetti - Design for an Illustration- \"Architecture\" - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fedele_Fischetti_-_Design_for_an_Illustration-_%22Architecture%22_-_Google_Art_Project.jpg",
+    "author": "Fedele Fischetti (1734 - 1789) Details on Google Art Project",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-56.jpg",
+    "title": "File:Albert Bierstadt - A Storm in the Rocky Mountains, Mt. Rosalie - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_A_Storm_in_the_Rocky_Mountains,_Mt._Rosalie_-_Google_Art_Project.jpg",
+    "author": "Albert Bierstadt",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "culture-57.jpg",
+    "title": "File:Gerhard Munthe - Åsmund in the King's Hall - NG.M.00907 - National Museum of Art, Architecture and Design.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerhard_Munthe_-_%C3%85smund_in_the_King%27s_Hall_-_NG.M.00907_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "author": "Gerhard Munthe",
+    "license": "Public domain",
+    "licenseUrl": ""
   }
 ]

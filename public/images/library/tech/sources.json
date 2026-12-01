@@ -1,61 +1,5 @@
 [
   {
-    "filename": "tech-5.jpg",
-    "title": "File:Applications of artificial intelligence in voice recognition systems in micro-computers. (IA applicationsofar00calc).pdf",
-    "source": "https://commons.wikimedia.org/wiki/File:Applications_of_artificial_intelligence_in_voice_recognition_systems_in_micro-computers._(IA_applicationsofar00calc).pdf",
-    "author": "Calcaterra, Frank Sal.",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "tech-6.jpg",
-    "title": "File:Artificial intelligence and foreign policy decision-making (IA artificialintell00berk).pdf",
-    "source": "https://commons.wikimedia.org/wiki/File:Artificial_intelligence_and_foreign_policy_decision-making_(IA_artificialintell00berk).pdf",
-    "author": "Berkoff, Russ H.",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "tech-7.jpg",
-    "title": "File:ARTIFICIAL INTELLIGENCE (AI) STRATEGY AND DESIGN FOR MARINE CORPS INTELLIGENCE (IA artificialintell1094562806).pdf",
-    "source": "https://commons.wikimedia.org/wiki/File:ARTIFICIAL_INTELLIGENCE_(AI)_STRATEGY_AND_DESIGN_FOR_MARINE_CORPS_INTELLIGENCE_(IA_artificialintell1094562806).pdf",
-    "author": "Rodney, Christopher A.\nAkbarut, Yusef",
-    "license": "Public domain",
-    "licenseUrl": ""
-  },
-  {
-    "filename": "tech-8.png",
-    "title": "File:08-dogms.opus",
-    "source": "https://commons.wikimedia.org/wiki/File:08-dogms.opus",
-    "author": "Complex Numbers",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  {
-    "filename": "tech-9.png",
-    "title": "File:Complex-numbers--2032.opus",
-    "source": "https://commons.wikimedia.org/wiki/File:Complex-numbers--2032.opus",
-    "author": "Complex Numbers",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  {
-    "filename": "tech-10.png",
-    "title": "File:Complex-numbers--2032.flac",
-    "source": "https://commons.wikimedia.org/wiki/File:Complex-numbers--2032.flac",
-    "author": "Complex Numbers",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  {
-    "filename": "tech-11.jpg",
-    "title": "File:AI and Human Nature.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:AI_and_Human_Nature.jpg",
-    "author": "Elekes Andor",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  {
     "filename": "tech-12.jpg",
     "title": "File:AI and Human Nature (3).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:AI_and_Human_Nature_(3).jpg",
@@ -318,5 +262,61 @@
     "author": "Executive Office of the President",
     "license": "Public domain",
     "licenseUrl": ""
+  },
+  {
+    "filename": "tech-45.jpg",
+    "title": "File:Davos 2016 - The State of Artificial Intelligence.webm",
+    "source": "https://commons.wikimedia.org/wiki/File:Davos_2016_-_The_State_of_Artificial_Intelligence.webm",
+    "author": "World Economic Forum",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "filename": "tech-46.png",
+    "title": "File:Anatomy-1751201 1280.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Anatomy-1751201_1280.png",
+    "author": "GDJ",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "filename": "tech-47.jpg",
+    "title": "File:Congressional Research Service Report R45178 - Artificial Intelligence and National.pdf",
+    "source": "https://commons.wikimedia.org/wiki/File:Congressional_Research_Service_Report_R45178_-_Artificial_Intelligence_and_National.pdf",
+    "author": "Kelley M. Sayler",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "tech-48.jpg",
+    "title": "File:Adam (1).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Adam_(1).jpg",
+    "author": "Dhaval machhar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "filename": "tech-49.png",
+    "title": "File:AI relation to Generative Models subset, venn diagram.png",
+    "source": "https://commons.wikimedia.org/wiki/File:AI_relation_to_Generative_Models_subset,_venn_diagram.png",
+    "author": "The Original Benny C",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "filename": "tech-50.jpg",
+    "title": "File:Blueprint-for-an-AI-Bill-of-Rights.pdf",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueprint-for-an-AI-Bill-of-Rights.pdf",
+    "author": "White House Office of Science and Technology Policy",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  {
+    "filename": "tech-51.png",
+    "title": "File:AI benchmark results compared to humans.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:AI_benchmark_results_compared_to_humans.svg",
+    "author": "Alenoach",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
   }
 ]
