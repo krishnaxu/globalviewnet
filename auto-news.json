@@ -1,6 +1,176 @@
 {
-  "generated_at": "2026-12-18T18:52:52.579Z",
+  "generated_at": "2026-12-18T22:46:13.033Z",
   "items": [
+    {
+      "id": "prediction-market-odds-of-lutnick-leaving-com-3aaa7630a023",
+      "language": "en",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "excerpt": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "date": "2026-12-18T22:43:03.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "image": ""
+    },
+    {
+      "id": "sequoia-s-returns-hold-up-most-of-its-peers-d-d8616a9e6f8c",
+      "language": "en",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "excerpt": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "date": "2026-12-18T22:30:13.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "image": ""
+    },
+    {
+      "id": "eff-calls-on-google-to-let-everyone-turn-off--5600f3c41c06",
+      "language": "en",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "date": "2026-12-18T22:19:44.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "image": ""
+    },
+    {
+      "id": "anthropic-soars-12-to-close-above-2-trillion--f0ace911b2db",
+      "language": "en",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "excerpt": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "date": "2026-12-18T22:13:40.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "image": ""
+    },
+    {
+      "id": "mom-sues-google-says-gemini-urged-teen-daught-fe4cbae8cf99",
+      "language": "en",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "excerpt": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "date": "2026-12-18T21:59:31.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-500x500.jpg"
+    },
+    {
+      "id": "chile-firefighters-and-forestry-workers-get-l-79ec5dcd8c9b",
+      "language": "en",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "excerpt": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "date": "2026-12-18T21:18:24.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
+    },
+    {
+      "id": "here-s-the-roadmap-for-starship-s-first-fligh-2e4fa935b285",
+      "language": "en",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "excerpt": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "date": "2026-12-18T21:06:44.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-500x500.jpg"
+    },
+    {
+      "id": "state-department-takes-systems-offline-amid-c-712927d025db",
+      "language": "en",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "excerpt": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "date": "2026-12-18T20:48:59.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-500x500.jpg"
+    },
+    {
+      "id": "anthropic-wants-to-pace-ai-development-wall-s-f7a0e2eee2b3",
+      "language": "en",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "date": "2026-12-18T20:48:26.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "image": ""
+    },
+    {
+      "id": "rihanna-says-her-spirit-just-fell-out-of-my-b-ce4f5c93d251",
+      "language": "en",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "excerpt": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "date": "2026-12-18T20:23:54.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+    },
+    {
+      "id": "microsoft-accelerates-post-quantum-cryptograp-ac9610821573",
+      "language": "en",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "excerpt": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "date": "2026-12-18T19:58:58.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "image": ""
+    },
+    {
+      "id": "un-peacekeepers-to-phase-out-lebanon-withdraw-112950f81060",
+      "language": "en",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "excerpt": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "date": "2026-12-18T19:57:35.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
+    },
+    {
+      "id": "chinese-chef-liang-jie-cai-who-was-killed-in--2c631a0759f5",
+      "language": "en",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "excerpt": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "date": "2026-12-18T19:55:02.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
+    },
+    {
+      "id": "foxfire-is-the-key-to-this-wooden-necklace-s--a61e93944664",
+      "language": "en",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "excerpt": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "date": "2026-12-18T19:40:03.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-500x500.jpg"
+    },
+    {
+      "id": "another-hot-ipo-is-fast-tracked-into-the-nasd-db293e7b2178",
+      "language": "en",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "date": "2026-12-18T19:31:31.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "image": ""
+    },
+    {
+      "id": "techcrunch-s-2027-event-calendar-features-aus-badbccc82843",
+      "language": "en",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "excerpt": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "date": "2026-12-18T19:29:10.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "image": ""
+    },
+    {
+      "id": "amazon-signs-deal-with-rival-zipline-to-boost-7108c3241460",
+      "language": "en",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "excerpt": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "date": "2026-12-18T19:25:48.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "image": ""
+    },
     {
       "id": "dozens-of-ice-critics-may-be-unmasked-as-judg-8938ba185c47",
       "language": "en",
@@ -2829,176 +2999,6 @@
       "date": "2026-12-17T14:44:01.000Z",
       "source_name": "中新网即时新闻",
       "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750722.shtml",
-      "image": ""
-    },
-    {
-      "id": "seven-missing-after-fire-breaks-out-on-tanker-936728991a66",
-      "language": "en",
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "excerpt": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "date": "2026-12-17T14:42:20.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7882/live/15c92730-fa09-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "new-york-city-council-votes-on-delivery-bill--430b3490341a",
-      "language": "en",
-      "title": "New York City Council votes on delivery bill Amazon has fought for months",
-      "excerpt": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-      "date": "2026-12-17T14:39:23.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "image": ""
-    },
-    {
-      "id": "spotify-now-lets-users-upload-and-stream-thei-09816edc7dc9",
-      "language": "en",
-      "title": "Spotify now lets users upload and stream their own audio across devices",
-      "excerpt": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
-      "date": "2026-12-17T14:39:21.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-      "image": ""
-    },
-    {
-      "id": "lutnick-testifies-on-megaspeed-delay-as-senat-e8802cddc072",
-      "language": "en",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "date": "2026-12-17T14:30:22.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "image": ""
-    },
-    {
-      "id": "jpmorgan-s-bankers-for-the-ultra-rich-are-get-547d28676a28",
-      "language": "en",
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "excerpt": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-      "date": "2026-12-17T14:30:01.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "image": ""
-    },
-    {
-      "id": "spacex-shares-could-reach-trump-accounts-tues-ec70ac966938",
-      "language": "en",
-      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-      "excerpt": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
-      "date": "2026-12-17T14:25:44.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
-      "image": ""
-    },
-    {
-      "id": "the-vip-events-topping-the-calendar-for-the-u-917e0d26c778",
-      "language": "en",
-      "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-      "excerpt": "CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.",
-      "date": "2026-12-17T14:11:33.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
-      "image": ""
-    },
-    {
-      "id": "hands-on-with-microsoft-s-faster-lighter-rust-eb0c327905af",
-      "language": "en",
-      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "excerpt": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "date": "2026-12-17T14:10:45.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-500x500.jpg"
-    },
-    {
-      "id": "2030年世界杯名额分配方案确定-中国队-抢票-难度几何-8dc2ff6810e1",
-      "language": "zh",
-      "title": "2030年世界杯名额分配方案确定 中国队“抢票”难度几何？",
-      "excerpt": "中新网北京12月17日电(刘梦青)当地时间16日，国际足联理事会在卡塔尔多哈举行会议，确认2030年世界杯决赛圈依旧维持48队参赛规模，46个直通席位分配与2026年世界杯保持一致。",
-      "date": "2026-12-17T14:06:45.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/12-17/10750720.shtml",
-      "image": ""
-    },
-    {
-      "id": "proptech-funding-falls-in-2026-but-constructi-f3be0c02de16",
-      "language": "en",
-      "title": "Proptech funding falls in 2026, but construction is a clear winner",
-      "excerpt": "Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.",
-      "date": "2026-12-17T14:04:29.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
-      "image": ""
-    },
-    {
-      "id": "tiktok-fined-1-9bn-and-told-to-stop-addictive-1f48d1b77886",
-      "language": "en",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "date": "2026-12-17T14:03:48.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "今年入境杭州外国人超49万人次-创历史新高-2b29fef1a470",
-      "language": "zh",
-      "title": "今年入境杭州外国人超49万人次 创历史新高",
-      "excerpt": "中新社杭州12月17日电 (钱晨菲)杭州出入境边防检查站(以下简称“杭州边检”)17日发布消息称，截至当天18时许，杭州口岸今年出入境人员数量突破500万人次。",
-      "date": "2026-12-17T14:03:35.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750715.shtml",
-      "image": ""
-    },
-    {
-      "id": "杭州2026年入境过夜游客突破200万人次-62f374613c75",
-      "language": "zh",
-      "title": "杭州2026年入境过夜游客突破200万人次",
-      "excerpt": "中新网杭州12月17日电(林波)12月17日，杭州市文化广电旅游局在杭州河坊街举办欢迎仪式，迎接2026年第200万名入境过夜游客。",
-      "date": "2026-12-17T14:02:51.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750718.shtml",
-      "image": ""
-    },
-    {
-      "id": "北京朝阳以特色文旅场景吸引年轻客群-奥塔等将焕新亮相-5f388944a8eb",
-      "language": "zh",
-      "title": "北京朝阳以特色文旅场景吸引年轻客群 奥塔等将焕新亮相",
-      "excerpt": "中新网北京12月17日电 (记者 杜燕)北京市朝阳区将围绕时尚、潮流、活力、国际化的区域资源禀赋，持续以特色文旅场景吸引年轻客群，以客群结构优化助推消费升级，以消费升级引领商业更新、企业聚集和产业升级，不断推动活力青年友好城区和国际消费中心城市建设。据悉，未来五年，朝阳区将进一步推动“五大片区”规划建设，坚持空间运营、内容运营、产品运营协调联动，更好推动文商旅体展融合发展和区域经济社会高质量发展。",
-      "date": "2026-12-17T14:02:20.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750714.shtml",
-      "image": ""
-    },
-    {
-      "id": "淮河历史图谱-出版-收录已知最早淮河全程地图-e2cd82886acd",
-      "language": "zh",
-      "title": "《淮河历史图谱》出版 收录已知最早淮河全程地图",
-      "excerpt": "中新网南京12月17日电 (记者 徐珊珊)17日，江苏省人民政府在南京召开新闻发布会，介绍近日出版的《淮河历史图谱》。这部作品以淮河全线为编纂线索，选编自历代文献的淮河河道图、沿河风物图、治淮工程图，系统反映淮河全域历史风貌。",
-      "date": "2026-12-17T14:01:50.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-17/10750717.shtml",
-      "image": ""
-    },
-    {
-      "id": "全国大学生滑雪联赛-华北赛区-在河北举办-3b0c607ab0b7",
-      "language": "zh",
-      "title": "全国大学生滑雪联赛（华北赛区）在河北举办",
-      "excerpt": "中新网承德12月17日电 (曹旭帆 王严)14日至15日，学体联2026-2027年全国大学生滑雪联赛(华北赛区)在河北滦平金山岭银河滑雪场举办。来自全国27所高校的304名滑雪运动员参赛，角逐全国总决赛资格，也拉开了滦平冬季文旅的序幕。",
-      "date": "2026-12-17T14:00:48.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ty/2026/12-17/10750713.shtml",
-      "image": ""
-    },
-    {
-      "id": "德国专家-中国倡议为全球经济治理改革注入新动力-58ee8ca3d158",
-      "language": "zh",
-      "title": "德国专家：中国倡议为全球经济治理改革注入新动力",
-      "excerpt": "德国联邦经济发展和对外贸易协会主席米夏埃尔·舒曼日前接受新华社记者采访时表示，中国积极倡导以发展为导向的国际经济合作，推动发展中国家的诉求和利益得到更多关注，为改革全球经济治理体系、构建更加包容的国际秩序提供了重要理念。",
-      "date": "2026-12-17T14:00:10.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-17/10750700.shtml",
       "image": ""
     }
   ]
