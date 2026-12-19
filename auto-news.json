@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-19T18:23:54.008Z",
+  "generated_at": "2026-12-19T22:06:30.966Z",
   "items": [
+    {
+      "id": "review-with-dune-part-iii-we-have-a-sci-fi-tr-0c3f8b373146",
+      "language": "en",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "excerpt": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "date": "2026-12-19T21:46:30.000Z",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-500x500.jpg"
+    },
+    {
+      "id": "kathy-hochul-s-veto-looks-like-good-news-for--65fe5a468b57",
+      "language": "en",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "excerpt": "NYC passed a separate ban on December 12.",
+      "date": "2026-12-19T21:26:42.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "image": ""
+    },
+    {
+      "id": "faa-whistleblower-says-ai-rollout-is-leaving--eea2e5520836",
+      "language": "en",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "date": "2026-12-19T20:43:28.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image": ""
+    },
+    {
+      "id": "first-lady-melania-trump-calls-anti-trump-rep-231f0c25082d",
+      "language": "en",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "excerpt": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "date": "2026-12-19T20:38:17.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+    },
+    {
+      "id": "is-anthropic-restricting-ai-research-for-safe-dee0a60b2519",
+      "language": "en",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "date": "2026-12-19T20:05:57.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "image": ""
+    },
+    {
+      "id": "top-democrat-outraged-by-us-plan-to-ship-6bn--863b5ae581e8",
+      "language": "en",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "excerpt": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "date": "2026-12-19T19:12:38.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+    },
+    {
+      "id": "anglo-american-copper-mine-in-chile-ordered-t-2e74b245d747",
+      "language": "en",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "excerpt": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "date": "2026-12-19T19:07:20.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
+    },
     {
       "id": "from-market-rout-to-rally-how-we-navigated-wa-5ba3aa347a19",
       "language": "en",
@@ -2929,76 +2999,6 @@
       "date": "2026-12-18T12:10:24.000Z",
       "source_name": "CNBC Top News",
       "source_url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "image": ""
-    },
-    {
-      "id": "airlines-bet-on-the-rich-like-never-before-to-de8a3cb84b84",
-      "language": "en",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-      "date": "2026-12-18T12:00:01.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "image": ""
-    },
-    {
-      "id": "rocket-report-europe-reuse-plans-keep-flailin-e297fc9192f6",
-      "language": "en",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "excerpt": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "date": "2026-12-18T12:00:01.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-500x500.jpg"
-    },
-    {
-      "id": "at-least-14-migrants-dead-as-dinghy-hits-rock-3367a3b49017",
-      "language": "en",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "excerpt": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "date": "2026-12-18T11:57:00.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg"
-    },
-    {
-      "id": "elizabeth-holmes-asks-to-be-freed-from-prison-b522a6c7d673",
-      "language": "en",
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-      "excerpt": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-      "date": "2026-12-18T10:34:01.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "image": ""
-    },
-    {
-      "id": "军国主义-独轮车-注定翻车-新漫评-fc3f1e7e5e77",
-      "language": "zh",
-      "title": "军国主义“独轮车”，注定翻车｜新漫评",
-      "excerpt": "12月18日，日本政府通过内阁决议，正式确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。高市早苗政府打着所谓“强化防卫”的旗号，大肆渲染安全威胁，实则一步步突破战后和平体制，掏空“专守防卫”原则，为日本军事扩张开辟道路。",
-      "date": "2026-12-18T10:11:14.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10751146.shtml",
-      "image": ""
-    },
-    {
-      "id": "纽约地铁两名青少年涉持刀抢劫被起诉-特朗普称纽约-芝加哥和洛杉矶面临-犯罪浪潮-052cfca43335",
-      "language": "zh",
-      "title": "纽约地铁两名青少年涉持刀抢劫被起诉 特朗普称纽约、芝加哥和洛杉矶面临“犯罪浪潮”",
-      "excerpt": "中新网12月18日电 当地时间17日，美国总统特朗普在社交媒体上发文称，纽约、芝加哥和洛杉矶正经历一场“大规模的犯罪浪潮”。",
-      "date": "2026-12-18T09:42:04.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10751165.shtml",
-      "image": ""
-    },
-    {
-      "id": "日本-再军事化-历史镜鉴-进击的-专守防卫-e0c2a8a8bcda",
-      "language": "zh",
-      "title": "日本“再军事化”历史镜鉴：进击的“专守防卫”",
-      "excerpt": "视频丨日本“再军事化”历史镜鉴：进击的“专守防卫”",
-      "date": "2026-12-18T09:02:52.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-18/10751081.shtml",
       "image": ""
     }
   ]
