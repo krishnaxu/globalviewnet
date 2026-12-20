@@ -1,6 +1,406 @@
 {
-  "generated_at": "2026-12-20T12:30:22.589Z",
+  "generated_at": "2026-12-20T17:45:05.825Z",
   "items": [
+    {
+      "id": "senate-approves-chip-export-control-bills-ami-9ffed2451df9",
+      "language": "en",
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "excerpt": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "date": "2026-12-20T17:39:54.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "image": ""
+    },
+    {
+      "id": "timothée-chalamet-closes-snl-with-a-plea-for--3856b089fcb2",
+      "language": "en",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "date": "2026-12-20T17:26:34.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "image": ""
+    },
+    {
+      "id": "techcrunch-mobility-from-a-beer-run-to-a-driv-e8ac5fbf5a7f",
+      "language": "en",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "date": "2026-12-20T17:05:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "image": ""
+    },
+    {
+      "id": "hezbollah-supporters-protest-in-beirut-amid-s-89a53e119fa4",
+      "language": "en",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "excerpt": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "date": "2026-12-20T16:23:27.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "a16z-s-martin-casado-has-been-so-successful-i-e31198c1f048",
+      "language": "en",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "date": "2026-12-20T16:10:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "image": ""
+    },
+    {
+      "id": "tens-of-thousands-of-hezbollah-supporters-sta-399748b67a3c",
+      "language": "en",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "excerpt": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "date": "2026-12-20T15:59:49.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "fresh-strikes-on-putin-s-crimean-bridge-halt--c6dcc5527712",
+      "language": "en",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "date": "2026-12-20T15:50:30.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
+    },
+    {
+      "id": "甘肃会宁震区搭建完成2200套板房-f4e88b50bb1d",
+      "language": "zh",
+      "title": "甘肃会宁震区搭建完成2200套板房",
+      "excerpt": "记者从会宁“12·14”地震抗震救灾前方指挥部了解到，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。所建板房可以满足紧急转移人员入住。所有安置点水电暖厕到位，管理到位，物资分发到位，干部包点到位。",
+      "date": "2026-12-20T15:23:59.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+      "image": ""
+    },
+    {
+      "id": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫-10cc0f4ae78b",
+      "language": "zh",
+      "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+      "excerpt": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+      "date": "2026-12-20T14:59:15.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+      "image": ""
+    },
+    {
+      "id": "王毅会见乌兹别克斯坦外长赛义多夫-5f1757b02e27",
+      "language": "zh",
+      "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+      "excerpt": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
+      "date": "2026-12-20T14:58:57.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+      "image": ""
+    },
+    {
+      "id": "王毅会见哈萨克斯坦外长特列乌别尔季-253042b75afb",
+      "language": "zh",
+      "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+      "excerpt": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
+      "date": "2026-12-20T14:58:33.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+      "image": ""
+    },
+    {
+      "id": "内地对澳门送电量突破870亿千瓦时-05cff599977c",
+      "language": "zh",
+      "title": "内地对澳门送电量突破870亿千瓦时",
+      "excerpt": "中新社广州12月20日电 (王华 沈甸)中国南方电网广东电网公司20日消息，截至目前，内地对澳门供电量累计超870亿千瓦时，今年送电量较1999年增长约29倍。",
+      "date": "2026-12-20T14:55:07.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+      "image": ""
+    },
+    {
+      "id": "澳门青年范定的甬城-球事-c4238997e795",
+      "language": "zh",
+      "title": "澳门青年范定的甬城“球事”",
+      "excerpt": "中新社浙江宁波12月20日电 题：澳门青年范定的甬城“球事”",
+      "date": "2026-12-20T14:54:19.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+      "image": ""
+    },
+    {
+      "id": "dec-31-is-the-deadline-to-sign-up-for-a-bigge-e7274614fbcc",
+      "language": "en",
+      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+      "excerpt": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+      "date": "2026-12-20T14:30:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+      "image": ""
+    },
+    {
+      "id": "nearly-half-of-u-s-workers-couldn-t-cover-3-m-242f6d9b2ba0",
+      "language": "en",
+      "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+      "excerpt": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
+      "date": "2026-12-20T14:00:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+      "image": ""
+    },
+    {
+      "id": "全球首条搭载无fmm-vip-技术第8-6代amoled生产线点亮-9564e97a6a85",
+      "language": "zh",
+      "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+      "excerpt": "中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。",
+      "date": "2026-12-20T13:37:54.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+      "image": ""
+    },
+    {
+      "id": "霾-字当选2026年马来西亚年度汉字-ea87ede36daf",
+      "language": "zh",
+      "title": "“霾”字当选2026年马来西亚年度汉字",
+      "excerpt": "中新网吉隆坡12月20日电 (记者 刘育英)2026年马来西亚年度汉字20日正式揭晓，“霾”字以24%的得票率从十大候选字中脱颖而出，成为最能代表马来西亚民众过去一年共同记忆与社会关切的年度汉字。",
+      "date": "2026-12-20T13:35:50.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+      "image": ""
+    },
+    {
+      "id": "语言资源保护项目-響應-计划丛书湖南湘潭首发-329fb274d0cb",
+      "language": "zh",
+      "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
+      "excerpt": "中新网湘潭12月20日电 (徐志雄 向润源)由联合国教科文组织“语言文化形象大使”汪涵出资，湘潭大学教授陈山青、陈立中共同主持的“響應”计划丛书，20日在湘潭大学文学与新闻学院办学50周年高质量发展大会上首发。",
+      "date": "2026-12-20T13:35:34.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+      "image": ""
+    },
+    {
+      "id": "iran-backed-houthis-strike-jeddah-gas-company-439455aa732b",
+      "language": "en",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "excerpt": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "date": "2026-12-20T13:26:34.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "image": ""
+    },
+    {
+      "id": "从-工业牙齿-到-工业味精-湖南-硬核之链-迈向价值链上游-bf8daeab295a",
+      "language": "zh",
+      "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
+      "excerpt": "中新网长沙12月20日电 (冯军)在长沙，厚0.089毫米的钛箔被广泛应用于折叠屏和精密电子器件；在株洲，直径仅0.15毫米的微钻用棒材是制作PCB电路板的核心材料；在怀化，高纯三氧化二锑成为光伏与半导体中不可或缺的关键材料。",
+      "date": "2026-12-20T13:23:39.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+      "image": ""
+    },
+    {
+      "id": "浙江56条水上客运航线因大风停航-141个涉水工程停工-1c35ccedf835",
+      "language": "zh",
+      "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
+      "excerpt": "中新网杭州12月20日电(王逸飞 丁鹏 郏丽霞)20日，雨雪和大风降温天气继续影响浙江。据浙江海事部门消息，截至当日18时，浙江有56条水上客运航线因大风停航，141个涉水工程停工。",
+      "date": "2026-12-20T13:18:29.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+      "image": ""
+    },
+    {
+      "id": "中国科学院院士叶志镇-长三角半导体集群呈-一超多强-格局-3f7504c1ff5b",
+      "language": "zh",
+      "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
+      "excerpt": "大会开幕式现场。大会主办方供图 中新网绍兴12月20日电(记者 王逸飞)20日，聚焦集成电路产业创新发展的第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院院长叶志镇作主旨演讲时表示，依托上游校企集聚、下游制造密集、校企同域协同迭代等优势，当前长三角半导体产业集群已经形成“一超多强”格局。",
+      "date": "2026-12-20T13:17:57.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+      "image": ""
+    },
+    {
+      "id": "中国红外望远镜半分钟内响应伽马暴-填补北天近红外快速观测空白-694c6147fddf",
+      "language": "zh",
+      "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
+      "excerpt": "中新社西宁12月20日电 (记者 孙睿)中山大学80厘米红外望远镜科研团队20日向中新社记者表示，位于青海冷湖赛什腾山的中山大学80厘米红外望远镜，12月18日收到中法天文卫星发来的伽马暴GRB261218D警报后，15秒内开始获取近红外数据；12月16日，它收到中国天关卫星EP261216a警报后约20秒开始观测。团队分别在近红外J、K波段捕捉到两次伽马暴余辉，验证了望远镜常态化快速响应能力。",
+      "date": "2026-12-20T13:14:21.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
+      "image": ""
+    },
+    {
+      "id": "第八届dream-the-world国际儿童艺术展在巴黎举行-b13a7b9865e9",
+      "language": "zh",
+      "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
+      "excerpt": "中新网巴黎12月20日电 由欧洲艺术家协会主办的第八届Dream The World国际儿童艺术展18日至19日在法国巴黎卢浮宫卡鲁塞尔厅举行。据主办方介绍，本届展览展出400余幅艺术作品，80余组家庭参与现场演出及艺术共创环节。",
+      "date": "2026-12-20T13:12:33.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+      "image": ""
+    },
+    {
+      "id": "为生命继航-北京铁路民警成功捐献造血干细胞-ccf19708dccc",
+      "language": "zh",
+      "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
+      "excerpt": "中新网北京12月20日电 (艾诺一 刘凯)12月18日，北京铁路公安处北京西站派出所民警刘宇隆收到了一封特殊的感谢信：“是您的善良和伟大再次给予我儿子新的生命，让我们一家人有了希望。”",
+      "date": "2026-12-20T13:12:01.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
+      "image": ""
+    },
+    {
+      "id": "maldives-says-it-has-documents-showing-histor-c688ef8cffa7",
+      "language": "en",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "excerpt": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "date": "2026-12-20T13:11:23.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "莲成一家-巡演音乐会走进横琴-擦亮琴澳文化交流品牌-a843ad7f17a6",
+      "language": "zh",
+      "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+      "excerpt": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。",
+      "date": "2026-12-20T13:10:18.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+      "image": ""
+    },
+    {
+      "id": "广西三江-雪后初霁风光美-da58315310c8",
+      "language": "zh",
+      "title": "广西三江：雪后初霁风光美",
+      "excerpt": "图为当地雾凇景观。龚普康 摄 图为当地雾凇景观。龚普康 摄 图为当地雾凇景观。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为当地雪景。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为当地雾凇景观。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为当地雪景。龚普康 摄 图为当地雪景。龚普康 摄 图为广西三江侗族自治县独峒镇大塘坳水库雪景。龚普康 摄 图为当地雪景。龚普康 摄 图为当地雾凇景观。龚普康 摄",
+      "date": "2026-12-20T13:10:08.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/tp/2026/12-20/10752111.shtml",
+      "image": ""
+    },
+    {
+      "id": "飞虎队昆明空战大捷85周年-中美民间人士共话友谊赓续-009e42b675e6",
+      "language": "zh",
+      "title": "飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续",
+      "excerpt": "中新网昆明12月20日电 (罗婕)20日，云南省飞虎队研究会在昆明市举办纪念飞虎队昆明空战大捷85周年活动，中美民间友好人士、云南省文史专家、抗战老兵及后人等共聚一堂，重温飞虎队浴血援华的历史，共话历史记忆的传承与民间友谊的赓续。",
+      "date": "2026-12-20T13:07:56.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
+      "image": ""
+    },
+    {
+      "id": "聚焦保护-传承与创新-文化遗产数智创新研讨会-举办-b76aff8d8997",
+      "language": "zh",
+      "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
+      "excerpt": "中新网北京12月20日电 (记者 高凯)由清华大学美术学院、清华大学艺术博物馆、文物出版社主办的“文化遗产数智创新研讨会”日前在清华大学艺术博物馆举办。",
+      "date": "2026-12-20T13:04:54.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+      "image": ""
+    },
+    {
+      "id": "i-m-a-psychologist-who-studies-couples-people-b214548f3fc5",
+      "language": "en",
+      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+      "excerpt": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+      "date": "2026-12-20T13:04:02.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+      "image": ""
+    },
+    {
+      "id": "南海救助局救起8名遇险渔民-1f76ee3b1523",
+      "language": "zh",
+      "title": "南海救助局救起8名遇险渔民",
+      "excerpt": "中新网广州12月20日电(郭军 康乐)12月20日凌晨，交通运输部南海救助局空中救助力量紧急出动，在珠海市高栏港以南约20海里的海域执行夜间救助任务，救助进水失电渔船上的8名遇险渔民。",
+      "date": "2026-12-20T13:00:34.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
+      "image": ""
+    },
+    {
+      "id": "韩文秀-地方政府隐性债务于2028年底之前清零-06b5324fa866",
+      "language": "zh",
+      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
+      "excerpt": "中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
+      "date": "2026-12-20T13:00:30.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
+      "image": ""
+    },
+    {
+      "id": "beware-ai-toys-this-holiday-season-they-could-76e6fb9df540",
+      "language": "en",
+      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "excerpt": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+      "date": "2026-12-20T13:00:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "image": ""
+    },
+    {
+      "id": "running-shoes-are-booming-wall-street-isn-t-s-0fd3b57f29a2",
+      "language": "en",
+      "title": "Running shoes are booming. Wall Street isn't sold",
+      "excerpt": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+      "date": "2026-12-20T13:00:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "image": ""
+    },
+    {
+      "id": "浙江构建-耐心资本-支持企业科创-省级基金规模超3500亿元-cdba2bd83ad0",
+      "language": "zh",
+      "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
+      "excerpt": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
+      "date": "2026-12-20T12:58:44.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+      "image": ""
+    },
+    {
+      "id": "dividend-investing-trounced-the-s-p-500-this--a57d2cc766d2",
+      "language": "en",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "excerpt": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+      "date": "2026-12-20T12:45:45.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "image": ""
+    },
+    {
+      "id": "95后-扎堆奔赴深圳背后-年轻人算清了三笔账-ffa3dbabbf9a",
+      "language": "zh",
+      "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
+      "excerpt": "年轻人正在扎堆涌向深圳。",
+      "date": "2026-12-20T12:42:07.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
+      "image": ""
+    },
+    {
+      "id": "new-berkshire-buys-push-its-delta-stake-above-c78aec9d3d58",
+      "language": "en",
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "excerpt": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+      "date": "2026-12-20T12:30:21.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "image": ""
+    },
+    {
+      "id": "走进中国乡村-一颗冰糖橙连山海-湖南永兴拓宽-甜蜜-销路-49dfc95a01c7",
+      "language": "zh",
+      "title": "（走进中国乡村）一颗冰糖橙连山海 湖南永兴拓宽“甜蜜”销路",
+      "excerpt": "中新社湖南郴州12月20日电 题：一颗冰糖橙连山海 湖南永兴拓宽“甜蜜”销路",
+      "date": "2026-12-20T12:29:16.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752090.shtml",
+      "image": ""
+    },
     {
       "id": "经济观察-向新而行-中国民营经济打开增长新空间-f5d837f28dbb",
       "language": "zh",
@@ -2599,406 +2999,6 @@
       "date": "2026-12-19T00:54:51.000Z",
       "source_name": "中新网财经新闻",
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
-      "image": ""
-    },
-    {
-      "id": "封关一年-中外学者建言海南自贸港提速开放-533ea126a856",
-      "language": "zh",
-      "title": "封关一年，中外学者建言海南自贸港提速开放",
-      "excerpt": "中新网海口12月19日电 (记者 王子谦)12月18日，海南自贸港全岛封关运作满一年。一年来，海南从“搭建制度框架”迈入“优化制度、落地见效”新阶段。立足新起点，多位学者建言海南如何提速制度型开放，加快吸引全球优质要素集聚，更好为中国高水平开放探路。",
-      "date": "2026-12-19T00:49:31.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
-      "image": ""
-    },
-    {
-      "id": "朝鲜劳动党第九届中央委员会第三次扩大全会召开-金正恩主持-b54cbdfd4158",
-      "language": "zh",
-      "title": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持",
-      "excerpt": "中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。",
-      "date": "2026-12-19T00:46:39.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-19/10751463.shtml",
-      "image": ""
-    },
-    {
-      "id": "剧宿-火了-住酒店还能当演员-ef830206cc3f",
-      "language": "zh",
-      "title": "“剧宿”火了！住酒店还能当演员？",
-      "excerpt": "29年前，电影《甲方乙方》讲述了几名普通人不惜花重金，在“好梦一日游”公司帮助下圆一天角色扮演梦的故事。如今，一种名为“剧宿”的沉浸式文旅新业态在年轻消费群体中迅速走红。",
-      "date": "2026-12-19T00:34:38.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml",
-      "image": ""
-    },
-    {
-      "id": "i-feel-like-a-beggar-the-financial-burden-can-50b3a0211ab5",
-      "language": "en",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "excerpt": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "date": "2026-12-19T00:28:59.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "emotional-testimony-and-an-apology-inside-lui-46caf4f167d9",
-      "language": "en",
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "date": "2026-12-19T00:16:22.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "us-soldier-found-guilty-of-wire-fraud-in-400--da1a2bfb0891",
-      "language": "en",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "excerpt": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "date": "2026-12-19T00:12:39.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
-    },
-    {
-      "id": "a-little-boy-s-thank-you-letter-takes-this-in-57d123a7e115",
-      "language": "en",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "excerpt": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "date": "2026-12-19T00:01:55.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "luigi-mangione-sentenced-to-more-than-35-year-aec9b3356666",
-      "language": "en",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "excerpt": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "date": "2026-12-18T23:54:54.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
-    },
-    {
-      "id": "a16z-star-martin-casado-on-why-we-shouldn-t-f-d28fc1877bc1",
-      "language": "en",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "date": "2026-12-18T23:43:27.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "image": ""
-    },
-    {
-      "id": "u-s-soldier-convicted-of-wire-fraud-in-polyma-14a28ccb8bc8",
-      "language": "en",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "excerpt": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "date": "2026-12-18T23:35:23.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "image": ""
-    },
-    {
-      "id": "菲律宾前副总统莎拉-尚未考虑2028年总统选举-ae71cc140c4e",
-      "language": "zh",
-      "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
-      "excerpt": "中新社马尼拉12月19日电 (记者 周璟)菲律宾前副总统莎拉·杜特尔特18日表示，已接受参议院弹劾法庭的裁决，目前尚未考虑2028年总统选举，杜特尔特家族也尚未讨论届时的参选人选。",
-      "date": "2026-12-18T23:28:22.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
-      "image": ""
-    },
-    {
-      "id": "美参议院通过约1-4万亿美元农业法案-dd3469e0d642",
-      "language": "zh",
-      "title": "美参议院通过约1.4万亿美元农业法案",
-      "excerpt": "中新社华盛顿12月18日电 (记者 沙晗汀)美国国会参议院当地时间18日通过一项总计约1.4万亿美元农业法案。该法案此前已在众议院获得通过。",
-      "date": "2026-12-18T23:27:56.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
-      "image": ""
-    },
-    {
-      "id": "欧盟追加340万欧元援助应对非洲埃博拉疫情-afc0620f71f0",
-      "language": "zh",
-      "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
-      "excerpt": "中新社布鲁塞尔12月18日电 (记者 德永健)欧盟18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。",
-      "date": "2026-12-18T23:27:12.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
-      "image": ""
-    },
-    {
-      "id": "chemists-turn-carbon-dioxide-from-the-air-int-5a4aabd9d1c0",
-      "language": "en",
-      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-      "excerpt": "During recycling, the carbon dioxide gets captured into a mineral.",
-      "date": "2026-12-18T23:23:02.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-500x500.jpg"
-    },
-    {
-      "id": "jim-cramer-s-guide-to-investing-two-lessons-e-64a0c756e522",
-      "language": "en",
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "excerpt": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-      "date": "2026-12-18T23:14:06.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "image": ""
-    },
-    {
-      "id": "俄外交部-日本开展新一轮军事化-将全面评估其新版安保文件-bfe3f9aebf00",
-      "language": "zh",
-      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
-      "excerpt": "中新社莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。",
-      "date": "2026-12-18T23:04:51.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
-      "image": ""
-    },
-    {
-      "id": "our-activist-friend-got-10-more-years-in-jail-c2124e05d806",
-      "language": "en",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "excerpt": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "date": "2026-12-18T23:01:59.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg"
-    },
-    {
-      "id": "首艘-首次-首台-本周多领域硬核成果上新-25e96e73b678",
-      "language": "zh",
-      "title": "首艘、首次、首台！本周多领域硬核成果上新",
-      "excerpt": "本周",
-      "date": "2026-12-18T22:55:40.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
-      "image": ""
-    },
-    {
-      "id": "pbs-station-learned-important-lessons-after-l-a24cd2b82a00",
-      "language": "en",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "excerpt": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "date": "2026-12-18T22:55:08.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-500x500.jpg"
-    },
-    {
-      "id": "prediction-market-odds-of-lutnick-leaving-com-3aaa7630a023",
-      "language": "en",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "excerpt": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "date": "2026-12-18T22:43:03.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "image": ""
-    },
-    {
-      "id": "sequoia-s-returns-hold-up-most-of-its-peers-d-d8616a9e6f8c",
-      "language": "en",
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "excerpt": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-      "date": "2026-12-18T22:30:13.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "image": ""
-    },
-    {
-      "id": "eff-calls-on-google-to-let-everyone-turn-off--5600f3c41c06",
-      "language": "en",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "date": "2026-12-18T22:19:44.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "image": ""
-    },
-    {
-      "id": "anthropic-soars-12-to-close-above-2-trillion--f0ace911b2db",
-      "language": "en",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "excerpt": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "date": "2026-12-18T22:13:40.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "image": ""
-    },
-    {
-      "id": "mom-sues-google-says-gemini-urged-teen-daught-fe4cbae8cf99",
-      "language": "en",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "excerpt": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "date": "2026-12-18T21:59:31.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-500x500.jpg"
-    },
-    {
-      "id": "chile-firefighters-and-forestry-workers-get-l-79ec5dcd8c9b",
-      "language": "en",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "excerpt": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "date": "2026-12-18T21:18:24.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png"
-    },
-    {
-      "id": "here-s-the-roadmap-for-starship-s-first-fligh-2e4fa935b285",
-      "language": "en",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "excerpt": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "date": "2026-12-18T21:06:44.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-500x500.jpg"
-    },
-    {
-      "id": "state-department-takes-systems-offline-amid-c-712927d025db",
-      "language": "en",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "excerpt": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "date": "2026-12-18T20:48:59.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-500x500.jpg"
-    },
-    {
-      "id": "anthropic-wants-to-pace-ai-development-wall-s-f7a0e2eee2b3",
-      "language": "en",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "date": "2026-12-18T20:48:26.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "image": ""
-    },
-    {
-      "id": "rihanna-says-her-spirit-just-fell-out-of-my-b-ce4f5c93d251",
-      "language": "en",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "excerpt": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "date": "2026-12-18T20:23:54.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
-    },
-    {
-      "id": "microsoft-accelerates-post-quantum-cryptograp-ac9610821573",
-      "language": "en",
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "excerpt": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-      "date": "2026-12-18T19:58:58.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "image": ""
-    },
-    {
-      "id": "un-peacekeepers-to-phase-out-lebanon-withdraw-112950f81060",
-      "language": "en",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "excerpt": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "date": "2026-12-18T19:57:35.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg"
-    },
-    {
-      "id": "chinese-chef-liang-jie-cai-who-was-killed-in--2c631a0759f5",
-      "language": "en",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "excerpt": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "date": "2026-12-18T19:55:02.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
-      "id": "foxfire-is-the-key-to-this-wooden-necklace-s--a61e93944664",
-      "language": "en",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "excerpt": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "date": "2026-12-18T19:40:03.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-500x500.jpg"
-    },
-    {
-      "id": "another-hot-ipo-is-fast-tracked-into-the-nasd-db293e7b2178",
-      "language": "en",
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "date": "2026-12-18T19:31:31.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "image": ""
-    },
-    {
-      "id": "techcrunch-s-2027-event-calendar-features-aus-badbccc82843",
-      "language": "en",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "excerpt": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "date": "2026-12-18T19:29:10.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "image": ""
-    },
-    {
-      "id": "amazon-signs-deal-with-rival-zipline-to-boost-7108c3241460",
-      "language": "en",
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-      "excerpt": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-      "date": "2026-12-18T19:25:48.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "image": ""
-    },
-    {
-      "id": "dozens-of-ice-critics-may-be-unmasked-as-judg-8938ba185c47",
-      "language": "en",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "excerpt": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "date": "2026-12-18T18:41:54.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-500x500-1797616219.jpg"
-    },
-    {
-      "id": "commerce-blacklists-megaspeed-indonesia-dozen-a54a419eb1e5",
-      "language": "en",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "excerpt": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-      "date": "2026-12-18T18:38:32.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "image": ""
-    },
-    {
-      "id": "chocolate-beer-and-auto-parts-once-fueled-thi-aa11cd67b12e",
-      "language": "en",
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "excerpt": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-      "date": "2026-12-18T18:25:00.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "image": ""
-    },
-    {
-      "id": "bank-stocks-appear-to-be-pricing-in-a-recessi-31a22293ad61",
-      "language": "en",
-      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "excerpt": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-      "date": "2026-12-18T18:15:23.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
       "image": ""
     }
   ]
