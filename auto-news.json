@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-20T17:45:05.825Z",
+  "generated_at": "2026-12-20T21:35:09.001Z",
   "items": [
+    {
+      "id": "spacex-aborts-test-flight-of-starship-largest-769392e8b60e",
+      "language": "en",
+      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "excerpt": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "date": "2026-12-20T21:30:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "image": ""
+    },
+    {
+      "id": "us-senate-passes-new-chip-export-controls-4792c1bb8f4a",
+      "language": "en",
+      "title": "US Senate passes new chip export controls",
+      "excerpt": "The House could take up the bill on Monday.",
+      "date": "2026-12-20T21:05:06.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "image": ""
+    },
+    {
+      "id": "anthropic-to-block-claude-from-being-used-to--cc6ba3c13bfe",
+      "language": "en",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "excerpt": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "date": "2026-12-20T19:30:58.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "image": ""
+    },
+    {
+      "id": "the-underrated-pleasures-of-an-internet-radio-5be485cc004f",
+      "language": "en",
+      "title": "The underrated pleasures of an internet radio",
+      "excerpt": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "date": "2026-12-20T18:34:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "image": ""
+    },
+    {
+      "id": "3-big-things-we-re-watching-in-the-holiday-sh-1d6bece14da5",
+      "language": "en",
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "excerpt": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "date": "2026-12-20T18:18:35.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "image": ""
+    },
+    {
+      "id": "dunesday-shattered-domestic-box-office-record-a93adbc4d44a",
+      "language": "en",
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "excerpt": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "date": "2026-12-20T18:18:29.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "image": ""
+    },
     {
       "id": "senate-approves-chip-export-control-bills-ami-9ffed2451df9",
       "language": "en",
@@ -29,6 +89,16 @@
       "date": "2026-12-20T17:05:00.000Z",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "image": ""
+    },
+    {
+      "id": "i-retired-at-40-and-felt-like-i-lost-my-ident-277e7815b701",
+      "language": "en",
+      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+      "excerpt": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+      "date": "2026-12-20T16:30:02.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
       "image": ""
     },
     {
@@ -2929,76 +2999,6 @@
       "date": "2026-12-19T01:18:15.000Z",
       "source_name": "中新网即时新闻",
       "source_url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml",
-      "image": ""
-    },
-    {
-      "id": "尊界v800事件-调查结果发布-总台记者独家采访检验机构-b7fb161c3e78",
-      "language": "zh",
-      "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
-      "excerpt": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。",
-      "date": "2026-12-19T01:14:57.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
-      "image": ""
-    },
-    {
-      "id": "i-make-unsettling-spiky-outfits-out-of-the-to-157c8fc19b5a",
-      "language": "en",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "excerpt": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "date": "2026-12-19T01:13:58.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45c6/live/b0dffca0-f95d-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "id": "what-colossal-didn-t-say-about-its-dire-wolve-3dc5165d151c",
-      "language": "en",
-      "title": "What Colossal didn’t say about its dire wolves",
-      "excerpt": "The dire wolf story is coming apart.",
-      "date": "2026-12-19T01:10:18.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-      "image": ""
-    },
-    {
-      "id": "印尼日惹崇德三语国民学校孔子课堂揭牌-f4e041105a5b",
-      "language": "zh",
-      "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
-      "excerpt": "中新网雅加达12月18日电 (李志全 魏之强)12月17日，三一一大学孔子学院下设日惹崇德三语国民学校孔子课堂揭牌仪式在印度尼西亚日惹特区举行。该孔子课堂是印尼第二家、日惹特区目前唯一一家孔子课堂。",
-      "date": "2026-12-19T01:10:12.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/hr/2026/12-19/10751470.shtml",
-      "image": ""
-    },
-    {
-      "id": "尊界v800汽车制动踏板总成支架断裂问题调查情况公布-c2451779931f",
-      "language": "zh",
-      "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-      "excerpt": "新华社北京12月19日电 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。",
-      "date": "2026-12-19T01:00:42.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
-      "image": ""
-    },
-    {
-      "id": "拖鞋也引入ai了-全国每10双棉拖就有8双产自慈溪-探访中国拖鞋之乡-5cdb362bb955",
-      "language": "zh",
-      "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
-      "excerpt": "什么是当代年轻人的松弛感？",
-      "date": "2026-12-19T00:58:32.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml",
-      "image": ""
-    },
-    {
-      "id": "西藏政银联合发布-非遗振兴贷-现场首次授信金额达1-2亿元-caef7b421506",
-      "language": "zh",
-      "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
-      "excerpt": "中新网拉萨12月19日电 (卢鑫)18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)。",
-      "date": "2026-12-19T00:54:51.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
       "image": ""
     }
   ]
