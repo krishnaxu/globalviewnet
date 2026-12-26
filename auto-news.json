@@ -1,6 +1,406 @@
 {
-  "generated_at": "2026-12-26T09:55:34.677Z",
+  "generated_at": "2026-12-26T16:22:35.651Z",
   "items": [
+    {
+      "id": "unrest-grows-in-bangladesh-border-town-ahead--458577b4eab5",
+      "language": "en",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "excerpt": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "date": "2026-12-26T16:14:23.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg"
+    },
+    {
+      "id": "年底敬自己-a460b559858c",
+      "language": "zh",
+      "title": "年底敬自己",
+      "excerpt": "中新网12月27日电 2026年即将结束，敬认真走过这一年的自己。敬奔波日常，敬情绪起伏，也敬藏在烟火里的细碎欢喜。接纳所有不期而遇，来年继续从容向前。",
+      "date": "2026-12-26T16:07:30.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+      "image": ""
+    },
+    {
+      "id": "2026热梗考试你能过第二关吗-3fd7060be387",
+      "language": "zh",
+      "title": "2026热梗考试你能过第二关吗",
+      "excerpt": "中新网12月27日电 网络瞬息万变，热梗留存瞬间。这一年，从萝卜纸巾猫到不烧心，从爱你老己到闪身步，上网冲浪人集合，看看你能猜出几个！",
+      "date": "2026-12-26T16:00:06.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
+      "image": ""
+    },
+    {
+      "id": "the-17-top-automotive-transportation-space-an-5ba86e302597",
+      "language": "en",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "date": "2026-12-26T16:00:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "image": ""
+    },
+    {
+      "id": "cba常规赛-山西队终结青岛队四连胜-077b5bab86d5",
+      "language": "zh",
+      "title": "CBA常规赛：山西队终结青岛队四连胜",
+      "excerpt": "中新社太原12月26日电 (记者 胡健)12月26日晚，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮比赛中，山西汾酒队在主场以105比95战胜青岛崂山啤酒队，收获两连胜的同时终结对手四连胜。",
+      "date": "2026-12-26T15:14:39.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
+      "image": ""
+    },
+    {
+      "id": "安徽铜陵-12-25-事故系检修时转炉喷爆致人员死亡-79380c7766ee",
+      "language": "zh",
+      "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "excerpt": "记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。",
+      "date": "2026-12-26T15:12:17.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+      "image": ""
+    },
+    {
+      "id": "the-18-top-ag-food-energy-and-clean-tech-star-c03fc58929f7",
+      "language": "en",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "date": "2026-12-26T15:00:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "image": ""
+    },
+    {
+      "id": "中国智能穿戴消费升温-前11月ai眼镜网上零售额同比增83-3-7a93987605d5",
+      "language": "zh",
+      "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+      "excerpt": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
+      "date": "2026-12-26T14:35:58.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+      "image": ""
+    },
+    {
+      "id": "仓颉输入法发明人朱邦复离世-享年89岁-d0f826d41728",
+      "language": "zh",
+      "title": "仓颉输入法发明人朱邦复离世 享年89岁",
+      "excerpt": "中新社台北12月26日电 综合台湾媒体26日报道，仓颉输入法发明人朱邦复25日凌晨离世，享年89岁。",
+      "date": "2026-12-26T14:34:10.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
+      "image": ""
+    },
+    {
+      "id": "decide-this-for-me-should-we-ditch-nyc-with-o-57750651b152",
+      "language": "en",
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "excerpt": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
+      "date": "2026-12-26T14:06:01.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "image": ""
+    },
+    {
+      "id": "期待金砖-中国年-好戏连台-c136f0e7eb0c",
+      "language": "zh",
+      "title": "期待金砖“中国年”好戏连台",
+      "excerpt": "近日，印度已正式将金砖国家轮值主席国席位移交中国。“大金砖”将在2027年中国接任之年开启第三个“金色十年”。外界普遍认为，中国担任金砖东道主，金砖合作注定将迎来务实与创新齐头并进的一年。",
+      "date": "2026-12-26T14:03:10.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
+      "image": ""
+    },
+    {
+      "id": "海外博主看中国-中国农业无人机还能这么用-3d1e57e51701",
+      "language": "zh",
+      "title": "海外博主看中国｜中国农业无人机还能这么用？",
+      "excerpt": "近日，一位美国的海外博主(Eastern Core)关注到，中国农业无人机展现出了不一样的“本领”：它们不仅能喷洒农药，还能为果园授粉、投放害虫天敌，甚至帮助农民运输水果。从田间地头到高山果园，农业无人机正在解锁更多应用场景，为中国农业生产提供新的助力。",
+      "date": "2026-12-26T13:58:10.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
+      "image": ""
+    },
+    {
+      "id": "buffett-s-children-remain-in-control-at-berks-8625f1c67801",
+      "language": "en",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "excerpt": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "date": "2026-12-26T13:52:10.000Z",
+      "source_name": "CNBC Top News",
+      "source_url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "image": ""
+    },
+    {
+      "id": "日本舆论反对防卫预算增加-担忧影响经济民生-f17c81c46109",
+      "language": "zh",
+      "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
+      "excerpt": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？",
+      "date": "2026-12-26T13:51:32.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+      "image": ""
+    },
+    {
+      "id": "finland-accuses-russia-of-new-airspace-violat-41a07f670976",
+      "language": "en",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "excerpt": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "date": "2026-12-26T13:50:26.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+    },
+    {
+      "id": "世界发展越快-越需长远眼光-546ad71c38d7",
+      "language": "zh",
+      "title": "世界发展越快，越需长远眼光",
+      "excerpt": "七十多年来，中国通过一个个接续推进的五年规划，为国家发展擘画蓝图。如今，这一长期坚持的发展实践正引起西方国家领导人的关注。",
+      "date": "2026-12-26T13:43:17.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
+      "image": ""
+    },
+    {
+      "id": "好评中国-超3亿人次以旧换新-从百姓生活的-含新量-看经济的-含金量-aed5181da2da",
+      "language": "zh",
+      "title": "【好评中国】超3亿人次以旧换新，从百姓生活的“含新量”看经济的“含金量”",
+      "excerpt": "岁末年终，翻一翻自家的消费账本，或许就能发现这一年日子里的新变化。换一台节能空调，添一件智能厨电，开上一辆新能源汽车……千家万户的换新账本，汇成了一份亮眼的中国经济成绩单。2026年以来，消费品以旧换新带动相关商品销售超2.4万亿元，惠及超3亿人次。从一家一户生活品质的提升中，我们看到了中国经济向新发展的澎湃动能。",
+      "date": "2026-12-26T13:37:51.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/ll/2026/12-26/10755409.shtml",
+      "image": ""
+    },
+    {
+      "id": "好评中国丨数瞰新发展-三组数字读懂一个流动的中国-47c5ea003201",
+      "language": "zh",
+      "title": "好评中国丨数瞰新发展：三组数字读懂一个流动的中国",
+      "excerpt": "12月21日，今年第2000亿件快件从杭州一家工厂发出，由顺丰承运，去往内蒙古。就在这几天，交通运输部、国家邮政局、中国物品编码中心接连公布三组数字：2026年全年交通固定资产投资预计3.4万亿元；快递年业务量首次突破2000亿件；消费品品种累计超过2.6亿款。通道、包裹、货架，连起来是一条流动的链子。链子有多长，数字里写着；那头有没有人，数字里没写。",
+      "date": "2026-12-26T13:32:46.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
+      "image": ""
+    },
+    {
+      "id": "中国成功发射遥感五十六号04-09星-7285d10ec49b",
+      "language": "zh",
+      "title": "中国成功发射遥感五十六号04-09星",
+      "excerpt": "中新社北京12月26日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+      "date": "2026-12-26T13:29:24.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
+      "image": ""
+    },
+    {
+      "id": "全国大众冰雪季主会场首次在广东启动-6ef38925cb9a",
+      "language": "zh",
+      "title": "全国大众冰雪季主会场首次在广东启动",
+      "excerpt": "中新社深圳12月26日电 (记者 索有为)以“冰雪耀湾区 一起向未来”为主题的第十三届全国大众冰雪季主会场启动仪式26日在深圳市前海冰雪世界举行，这是全国大众冰雪季主会场首次在广东启动。",
+      "date": "2026-12-26T13:25:48.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
+      "image": ""
+    },
+    {
+      "id": "英媒-全球舆论朝对中国有利方向转变-459c57bd45fa",
+      "language": "zh",
+      "title": "英媒：全球舆论朝对中国有利方向转变",
+      "excerpt": "英国《经济学人》周刊网站11月18日刊登题为《全球舆论朝对中国有利的方向转变》的文章，作者是弗雷德·陈。主要内容如下：",
+      "date": "2026-12-26T13:13:09.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
+      "image": ""
+    },
+    {
+      "id": "支持好地配好房-明年房地产市场有哪些新趋势-最新解读-876c6c94b330",
+      "language": "zh",
+      "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+      "excerpt": "住房城乡建设部昨天表示，2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”，企业建设“好房子”；完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条；规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
+      "date": "2026-12-26T13:10:57.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+      "image": ""
+    },
+    {
+      "id": "67所高校学生在京竞技-人工智能-创新大赛-促校企协同创新-9729b042aea3",
+      "language": "zh",
+      "title": "67所高校学生在京竞技“人工智能+”创新大赛 促校企协同创新",
+      "excerpt": "中新网北京12月26日电 (记者 陈杭)以“智领新质 共创未来”为主题的第二届北京市大学生“人工智能+”创新大赛总决赛26日在北京举行。本届大赛按照“高校预选推荐—企业分赛场实战选拔—北京市线下决赛”三段式赛制。决赛设置特等奖、最受欢迎奖、最佳解决方案奖等特色奖项，并将评选优秀组织奖和优秀指导教师奖。",
+      "date": "2026-12-26T13:07:05.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml",
+      "image": ""
+    },
+    {
+      "id": "百余名专家学者齐聚云南腾冲-共话国家安全与边疆治理-f8b7c156dd02",
+      "language": "zh",
+      "title": "百余名专家学者齐聚云南腾冲 共话国家安全与边疆治理",
+      "excerpt": "中新网云南腾冲12月26日电 (时文枝)国家安全与边疆治理学术研讨会26日在云南省腾冲市召开。百余名国内高校、科研机构的专家学者齐聚“极边第一城”，立足西南边疆区位特点与治理实际，围绕国家安全与边疆治理领域重大理论与实践问题展开研讨。",
+      "date": "2026-12-26T13:07:03.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
+      "image": ""
+    },
+    {
+      "id": "云南富源致6人死亡交通事故调查报告公布-两车分别超载与超员-7c2fe25ea080",
+      "language": "zh",
+      "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+      "excerpt": "中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7·11”较大道路交通事故调查报告》(以下简称报告)。",
+      "date": "2026-12-26T13:03:22.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
+      "image": ""
+    },
+    {
+      "id": "一张雪票串联多元业态-山东济南释放冰雪全链条消费潜力-c6085efe6e8b",
+      "language": "zh",
+      "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
+      "excerpt": "中新网济南12月26日电 (记者 孙婷婷)山东济南立足“千泉之城”独特禀赋，以泉水文化为内核，统筹串联冰雪场地、温泉资源、特色美食、古城街区等冬季文旅要素，发展“冰雪+”融合业态，以一张雪票串联多元业态，释放冰雪全链条消费潜力，推动“冷资源”变成“热消费”，让市民游客在冰雪体验中品读泉城冬韵。",
+      "date": "2026-12-26T13:02:50.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
+      "image": ""
+    },
+    {
+      "id": "众智园在北京启动-将建设国家众智人工智能产业园-cf123d9648bc",
+      "language": "zh",
+      "title": "众智园在北京启动 将建设国家众智人工智能产业园",
+      "excerpt": "中新网北京12月26日电 (记者 陈杭)记者26日从北京市海淀区获悉，位于该区的众智园正式启动，向着建设国家众智人工智能产业园的目标迈出坚实一步。",
+      "date": "2026-12-26T13:01:46.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
+      "image": ""
+    },
+    {
+      "id": "前三季度广东完成城市更新项目投资3256亿元-50d75c55dfc0",
+      "language": "zh",
+      "title": "前三季度广东完成城市更新项目投资3256亿元",
+      "excerpt": "中新网广州12月26日电 (记者 郭军)2026广东城市更新高质量发展大会暨观摩交流活动25日在广州召开。记者从会上获悉，今年前三季度，广东省推进城市更新项目3789个，完成投资3256亿元。",
+      "date": "2026-12-26T12:55:20.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml",
+      "image": ""
+    },
+    {
+      "id": "俄罗斯国防部-俄发射-联盟-2-1b-运载火箭-5d66899e57c0",
+      "language": "zh",
+      "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
+      "excerpt": "中新网12月26日电 据俄罗斯卫星通讯社26日报道，俄罗斯国防部表示，俄空天军从普列谢茨克航天发射场成功发射一枚“联盟-2.1b”运载火箭。",
+      "date": "2026-12-26T12:43:31.000Z",
+      "source_name": "中新网国际新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
+      "image": ""
+    },
+    {
+      "id": "2026湖北省二手商品寻宝活动在襄阳举行-d90295f011a5",
+      "language": "zh",
+      "title": "2026湖北省二手商品寻宝活动在襄阳举行",
+      "excerpt": "中新网襄阳12月26日电 (张倩龙 秦晓溦 刘胜兰)“江湖寻宝·好物共享”2026湖北省二手商品寻宝活动26日在湖北襄阳举行，搭建湖北省二手商品展示交易、流通服务和消费体验平台，推动二手商品流通规范化、品牌化、场景化，以文商旅融合方式激发消费活力。",
+      "date": "2026-12-26T12:38:09.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755367.shtml",
+      "image": ""
+    },
+    {
+      "id": "国家创业投资引导基金京津冀基金在津签约-6只子基金落地总规模49亿元-934c41449c0e",
+      "language": "zh",
+      "title": "国家创业投资引导基金京津冀基金在津签约 6只子基金落地总规模49亿元",
+      "excerpt": "中新网天津12月26日电 (孙翼飞)国家创业投资引导基金京津冀基金天津专场签约暨科创对接活动26日在天开高教科创园举行，约200位嘉宾参会。活动现场，京津冀基金与天津子基金管理机构签约，中金资本联合泰达科投、朝希资本、中信建投资本、中信私募等机构签约落地子基金。",
+      "date": "2026-12-26T12:37:33.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
+      "image": ""
+    },
+    {
+      "id": "全球储能竞速-中国企业优势何在-117b4b16146c",
+      "language": "zh",
+      "title": "全球储能竞速，中国企业优势何在？",
+      "excerpt": "中新网上海12月26日电(记者 缪璐)“储能正在从能源体系的‘配套选项’变为全球主要经济体竞相布局的‘战略必选项’。中国已形成制造与供应链的显著优势，但下一步的关键是要在技术研发、良性竞争和全球合作中把优势转化为长期领先。”近日，在上海举办的“智汇金桥”储能产业对话会上，上海第二工业大学能源与材料学院副院长许剑光接受中新网记者采访时说。",
+      "date": "2026-12-26T12:35:47.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+      "image": ""
+    },
+    {
+      "id": "广州论坛发布五项成果-研判2027全球政经形势-ece4180f6c4f",
+      "language": "zh",
+      "title": "广州论坛发布五项成果 研判2027全球政经形势",
+      "excerpt": "中新网广州12月26日电 (记者 王坚)以“创新驱动新质赋能，开放协作共建湾区”为主题的广州论坛2026年年会25日在广州开幕。论坛现场举行年度研究成果发布会，集中发布五份研究报告，涵盖全球政经形势预测、医疗旅游发展、游艇产业政策、湾区经济学构建及科技金融服务等议题。",
+      "date": "2026-12-26T12:02:37.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+      "image": ""
+    },
+    {
+      "id": "聚焦智能穿戴产业-江西南昌拓展科技消费新空间-ab71a68dfc51",
+      "language": "zh",
+      "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
+      "excerpt": "中新网南昌12月26日电 (卢梦梦)2026中国(南昌)智能穿戴产业对接活动26日在江西省南昌市红谷滩区举办。为促进智能穿戴产业链上下游交流合作，活动现场，主办方围绕智能穿戴产业协同、科技创新与消费应用三大方向组织专场对接，助力南昌智能穿戴产业高质量发展。",
+      "date": "2026-12-26T11:33:49.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+      "image": ""
+    },
+    {
+      "id": "赛场设在产业链上-黑龙江机器人赛场上演-真刀真枪-02a81d75fce3",
+      "language": "zh",
+      "title": "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪”",
+      "excerpt": "中新网哈尔滨12月26日电 (赵凯)机械臂精准轨迹、语音交互毫秒响应、仿生表情细微控制……26日，第十三届TRCC全国机器人创意设计大赛黑龙江省赛在哈尔滨太敬智谷智能制造产业园开赛。17所高校、101支队伍、339名选手同台竞技，把创新成果带到产业一线检验。",
+      "date": "2026-12-26T11:32:01.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755345.shtml",
+      "image": ""
+    },
+    {
+      "id": "国网黑龙江电力3项500千伏工程集中投运-畅通东北清洁电力外送大通道-012548d5ef2d",
+      "language": "zh",
+      "title": "国网黑龙江电力3项500千伏工程集中投运 畅通东北清洁电力外送大通道",
+      "excerpt": "中新网哈尔滨12月26日电 (解琳琳 何炳华)25日23时45分，随着最后一项调度指令执行完毕，500千伏万源变电站顺利并网投运。标志着黑龙江“十五五”期间首座500千伏新能源汇集站正式投运。",
+      "date": "2026-12-26T11:31:37.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755340.shtml",
+      "image": ""
+    },
+    {
+      "id": "云南省级重大项目年度计划投资完成率超100-3e99bf7e1b84",
+      "language": "zh",
+      "title": "云南省级重大项目年度计划投资完成率超100%",
+      "excerpt": "中新网昆明12月26日电 (时文枝)云南省发展和改革委员会日前发布消息称，今年1至11月，该省2026年1866个省级重大项目入库纳统率达82.32%，入库项目年度计划投资完成率为100.01%，对全省投资的支撑率达40.04%。其中，“重中之重”项目年度计划投资完成率为104.75%，民营企业投资项目年度计划投资完成率达99.67%。",
+      "date": "2026-12-26T10:25:09.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
+      "image": ""
+    },
+    {
+      "id": "票根经济-带热全域消费-江苏盱眙滑雪场开板-d16e2f4a8595",
+      "language": "zh",
+      "title": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
+      "excerpt": "中新网南京12月26日电 (冯楠 徐素素)江苏首个设在主城区的户外滑雪场——盱眙县第一山滑雪场25日正式开板。以“一张票根游遍盱眙”为纽带，盱眙同步发布元旦文旅系列活动，推动冰雪“冷资源”释放消费“热效应”。",
+      "date": "2026-12-26T10:23:38.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+      "image": ""
+    },
+    {
+      "id": "走进中国乡村-一人公司-进村-安徽-00后-村庄长出创客新生态-a3b269ba1fff",
+      "language": "zh",
+      "title": "（走进中国乡村）“一人公司”进村 安徽“00后”村庄长出创客新生态",
+      "excerpt": "中新社安徽芜湖12月26日电 题：“一人公司”进村 安徽“00后”村庄长出创客新生态",
+      "date": "2026-12-26T10:22:30.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+      "image": ""
+    },
+    {
+      "id": "中国华南地区最长公路隧道建成通车-7d49aad415c3",
+      "language": "zh",
+      "title": "中国华南地区最长公路隧道建成通车",
+      "excerpt": "中新网海南白沙12月26日电 (记者 王子谦)海南什运至白沙高速公路鹦哥岭隧道及连接线26日建成通车。其中鹦哥岭隧道左线长8282米、右线长8260米，双洞合计16542米，是目前中国华南地区已建成通车的最长公路隧道。",
+      "date": "2026-12-26T10:19:00.000Z",
+      "source_name": "中新网财经新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-26/10755324.shtml",
+      "image": ""
+    },
     {
       "id": "香港教育大学交流团参访-世界第一高桥-d51a534521e6",
       "language": "zh",
@@ -652,6 +1052,16 @@
       "image": ""
     },
     {
+      "id": "love-is-blind-south-africa-fuels-debate-over--7ae4a142137a",
+      "language": "en",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "excerpt": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "date": "2026-12-26T00:02:20.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png"
+    },
+    {
       "id": "a-look-back-at-the-european-unicorns-of-2026-64893b38136b",
       "language": "en",
       "title": "A look back at the European unicorns of 2026",
@@ -780,6 +1190,16 @@
       "source_name": "中新网即时新闻",
       "source_url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
       "image": ""
+    },
+    {
+      "id": "bruce-willis-wife-calls-for-us-dementia-regis-274d21c865fa",
+      "language": "en",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "excerpt": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "date": "2026-12-25T21:01:04.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg"
     },
     {
       "id": "harry-potter-fans-and-critics-give-their-verd-0fdfdd748c10",
@@ -2579,426 +2999,6 @@
       "date": "2026-12-24T16:03:04.000Z",
       "source_name": "中新网即时新闻",
       "source_url": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
-      "image": ""
-    },
-    {
-      "id": "why-tech-made-us-feel-insane-this-year-7d4a715e87ef",
-      "language": "en",
-      "title": "Why tech made us feel insane this year",
-      "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "date": "2026-12-24T16:01:28.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "image": ""
-    },
-    {
-      "id": "why-talk-of-us-military-action-against-cuba-i-9032cdad9c8c",
-      "language": "en",
-      "title": "Why talk of US military action against Cuba is growing",
-      "excerpt": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "date": "2026-12-24T15:55:15.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "热雪新疆e起来-冰雪丝路向未来丨冰天雪地里的这座博物馆-藏有700多种高寒药材展品-88e400756b5d",
-      "language": "zh",
-      "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
-      "excerpt": "石榴云/新疆日报记者 甘兴华",
-      "date": "2026-12-24T15:40:31.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
-      "image": ""
-    },
-    {
-      "id": "roblox-to-pay-75m-to-settle-texas-child-safet-6e74df99a0d5",
-      "language": "en",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "excerpt": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "date": "2026-12-24T15:40:17.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "image": ""
-    },
-    {
-      "id": "全球-吸引力版图-正在改写-z世代眼中的中国-变了-63fb5dfe0a11",
-      "language": "zh",
-      "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
-      "excerpt": "导读",
-      "date": "2026-12-24T15:37:26.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
-      "image": ""
-    },
-    {
-      "id": "全球媒体聚焦-外媒关注中国人工智能加速普及-创新成果惠及更多民众-18a7b5da6f15",
-      "language": "zh",
-      "title": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众",
-      "excerpt": "中国互联网络信息中心近日发布的第58次《中国互联网络发展状况统计报告》显示，截至2026年9月，我国生成式人工智能用户规模达7.11亿人，普及率达50.6%。",
-      "date": "2026-12-24T15:34:06.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
-      "image": ""
-    },
-    {
-      "id": "at-least-19-people-killed-in-suicide-bombing--b87f615ace2a",
-      "language": "en",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "excerpt": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "date": "2026-12-24T15:31:12.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "中柬考古团队首次携手探寻史前文明-99efb015118e",
-      "language": "zh",
-      "title": "中柬考古团队首次携手探寻史前文明",
-      "excerpt": "中新社金边12月24日电 题：中柬考古团队首次携手探寻史前文明",
-      "date": "2026-12-24T15:30:32.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml",
-      "image": ""
-    },
-    {
-      "id": "好评中国-2026医保账本-装着13-31亿人的踏实与暖意-bccefbd479c1",
-      "language": "zh",
-      "title": "【好评中国】2026医保账本，装着13.31亿人的踏实与暖意",
-      "excerpt": "医保账本，是一本牵系千家万户的民生账。截至2026年11月底，全国基本医保参保人数达13.31亿人，连续两年保持增长，参保率稳定在95%；1至11月，基本医保统筹基金总收入2.81万亿元、总支出2.14万亿元，累计结存4.96万亿元。这些数字连着亿万群众看病就医，是普通人病有所医最坚实的依托，承载着沉甸甸的安稳期盼。",
-      "date": "2026-12-24T15:28:56.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ll/2026/12-24/10754466.shtml",
-      "image": ""
-    },
-    {
-      "id": "好评中国-中安时评-数说2026-从2-6亿款消费品品种看供需双向成就之道-a5c8b50d6717",
-      "language": "zh",
-      "title": "【好评中国】中安时评 | 数说2026：从2.6亿款消费品品种看供需双向成就之道",
-      "excerpt": "一枚商品条码，既是商品进入流通市场的“通行证”，也是感知国内消费脉动的“晴雨表”。截至12月15日，我国消费品品种总量超2.6亿，2026年登记使用商品条码的消费品新增2465.3万款。这一组数据，铺展了消费品供给持续扩容的宏大图景，见证了供给与需求相互促进、良性互动的发展逻辑，彰显了我国超大规模市场的深厚韧性与内生活力。",
-      "date": "2026-12-24T15:26:32.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/ll/2026/12-24/10754465.shtml",
-      "image": ""
-    },
-    {
-      "id": "我是家乡代言人丨一城藏山海-一眼越千年-1b3c9b78933d",
-      "language": "zh",
-      "title": "我是家乡代言人丨一城藏山海 一眼越千年",
-      "excerpt": "当雄关入海，当山海相拥，秦皇岛便在这一幅画卷中徐徐展开。这里有“天下第一关”的巍峨雄浑，也有巨龙入海的壮阔波澜；有秦始皇东临碣石的千古遗风，也有现代建筑的时尚律动。祥云缭绕间，飞鹤与瑞龙共舞；碧波荡漾处，昌黎的葡萄美酒正飘香。来秦皇岛，赴一场跨越千年的山海之约。",
-      "date": "2026-12-24T15:24:08.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10754464.shtml",
-      "image": ""
-    },
-    {
-      "id": "顺着大河流向海-江河尽处是潮头-海南自贸港封关一年看海口-fd3f8a094460",
-      "language": "zh",
-      "title": "顺着大河流向海｜江河尽处是潮头——海南自贸港封关一年看海口",
-      "excerpt": "编者按：南渡江、万泉河、昌化江三大母亲河从热带雨林源头奔涌而出，构筑起海南岛发展的天然骨架。时值“十五五”开局之年，海南自由贸易港全岛封关运作满一年，央广网大型融媒体行进式纪实专题《顺着大河流向海》如约启程。专题秉持“同饮一江水，共赴一片海”的理念，紧扣海南“三极一带一区”开放发展格局，走访沿线12个市县，深入山林村寨、河畔城乡与开放前沿，记录雨林保护、流域治水实践，解码生态价值转化、乡村振兴、产业转型样本，循着江河脉络讲述人与自然和谐共生的故事。",
-      "date": "2026-12-24T15:20:33.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-24/10754463.shtml",
-      "image": ""
-    },
-    {
-      "id": "湾区速评丨从-开门等客-到-按需生产-一匹花布里的制造业破立之道-0da9b3774dc6",
-      "language": "zh",
-      "title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道",
-      "excerpt": "当传统制造业迎面遇上人工智能，谁该给谁“让路”？",
-      "date": "2026-12-24T15:15:49.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml",
-      "image": ""
-    },
-    {
-      "id": "我国成功发射遥感五十一号01-03星-86d0a186b525",
-      "language": "zh",
-      "title": "我国成功发射遥感五十一号01-03星",
-      "excerpt": "中新网北京12月24日电(马帅莎 崔婉莹)北京时间12月24日22时27分，我国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于科学试验、电磁环境探测等领域。",
-      "date": "2026-12-24T15:07:51.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-24/10754461.shtml",
-      "image": ""
-    },
-    {
-      "id": "把内需潜力变为发展势能-这些赛道增长可期-0efeb77fa7cd",
-      "language": "zh",
-      "title": "把内需潜力变为发展势能 这些赛道增长可期",
-      "excerpt": "晶采观察丨把内需潜力变为发展势能 这些赛道增长可期",
-      "date": "2026-12-24T15:04:34.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml",
-      "image": ""
-    },
-    {
-      "id": "a-spacecraft-looked-back-at-earth-to-see-how--57b6119322c9",
-      "language": "en",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
-      "date": "2026-12-24T15:00:23.000Z",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp-500x500.jpeg"
-    },
-    {
-      "id": "popular-to-do-app-things-now-works-with-chatg-ffc4db7543a2",
-      "language": "en",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "date": "2026-12-24T15:00:00.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "image": ""
-    },
-    {
-      "id": "人这一辈子-一定要在冬天看一场-吉林雾凇-074deb3098c0",
-      "language": "zh",
-      "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
-      "excerpt": "冬天的浪漫",
-      "date": "2026-12-24T14:53:28.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
-      "image": ""
-    },
-    {
-      "id": "云南农商银行在昆明揭牌开业-资产规模超1-4万亿元-bf078a474a2b",
-      "language": "zh",
-      "title": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
-      "excerpt": "中新网昆明12月24日电 (时文枝)24日，云南农村商业银行股份有限公司(以下简称云南农商银行)揭牌开业活动在昆明举行。国家金融监督管理总局云南监管局、中国人民银行云南省分行和云南省市场监督管理局分别为该行颁发金融许可证、金融机构代码证和营业执照。",
-      "date": "2026-12-24T14:44:17.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
-      "image": ""
-    },
-    {
-      "id": "冰雪微笑曲线-一片冰雪串起一条链-吉林让-冷资源-奔涌-热动能-0c6121ac3f89",
-      "language": "zh",
-      "title": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”",
-      "excerpt": "这个冬天，吉林冰雪旅游的消费场景不断铺展：林海雪原上，马拉爬犁欢快驶过，雪地摩托穿过树梢；山顶咖啡馆里，游客围炉小憩，凭窗望群山银装素裹。可赏雪、玩雪之外，旅拍、市集、特色餐饮纷纷融入，为冬日旅程平添几分烟火与闲趣。",
-      "date": "2026-12-24T14:34:48.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754452.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国央行行长和证监会主席会谈-讨论完善资本市场稳市机制等议题-2fd4ea95bbb9",
-      "language": "zh",
-      "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-      "excerpt": "中新社北京12月24日电 据中国央行消息，中国央行行长潘功胜与中国证监会主席吴清24日举行会谈。",
-      "date": "2026-12-24T14:24:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-      "image": ""
-    },
-    {
-      "id": "广西首次大规模陆域石英砂勘查收官-保障千亿元硅基新材料产业发展-53cc9bd0b1d6",
-      "language": "zh",
-      "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
-      "excerpt": "中新网南宁12月24日电(黄葛炎 杨光 李宇鑫)广西壮族自治区自然资源厅24日介绍，“广西北海市陆域石英砂矿资源潜力评价及成果集成”项目成果报告，近日在南宁通过专家评审。这标志着由该厅开展的首次成规模、成系统陆域石英砂勘查(2023—2025年)全面收官。勘查三年间累计投入财政资金约3000万元，部署28处勘查区块，探获玻璃用石英砂矿原矿石资源量12.5亿吨。",
-      "date": "2026-12-24T14:24:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
-      "image": ""
-    },
-    {
-      "id": "nasa-shares-image-of-christmas-tree-star-clus-c3485574c9b7",
-      "language": "en",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "excerpt": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "date": "2026-12-24T14:22:48.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
-    },
-    {
-      "id": "广东争取到2028年底能效基准水平以下产能基本清零-9671f4ecadab",
-      "language": "zh",
-      "title": "广东争取到2028年底能效基准水平以下产能基本清零",
-      "excerpt": "中新网广州12月24日电 (记者 程景伟)广东省发展和改革委员会将争取到2028年底推动钢铁、水泥、玻璃、石化、化工、陶瓷、纺织、造纸等重点行业达到现行能效标杆水平的产能比例平均提高20个百分点，煤电行业力争提高15个百分点，数据中心平均电能利用效率降至1.3以下，能效基准水平以下产能基本清零。",
-      "date": "2026-12-24T14:22:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
-      "image": ""
-    },
-    {
-      "id": "四川应急管理-十五五-期间将着眼-防-字做文章-c09100efa26e",
-      "language": "zh",
-      "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
-      "excerpt": "中新网成都12月24日电 (王利文)“安全不是成本，是保命的本钱。”12月24日，四川省人民政府新闻办公室在四川新闻发布厅举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省应急管理“十五五”规划》(下称《规划》)。四川省应急管理厅厅长刘襄渝表示，“十五五”期间，四川将着眼“防”字做文章，推动应急管理从“治已病”向“治未病”转变，把重大风险隐患当成事故来对待，让群众在灾害面前多一分安心、少一分损失。",
-      "date": "2026-12-24T14:21:58.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
-      "image": ""
-    },
-    {
-      "id": "40亿元投资落户-重庆巴南招商工作实现-季季有签约-404c1ecb06ac",
-      "language": "zh",
-      "title": "40亿元投资落户 重庆巴南招商工作实现“季季有签约”",
-      "excerpt": "中新网重庆12月24日电 (记者 钟旖)重庆市巴南区2026年第四季度重点招商项目集中签约活动24日举行，19个重点招商项目集中签约，协议总投资约40亿元。",
-      "date": "2026-12-24T14:21:56.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754415.shtml",
-      "image": ""
-    },
-    {
-      "id": "中欧班列牵手保税仓储-沈阳国际陆港保税物流中心-b-型-通过验收-85240564a2d2",
-      "language": "zh",
-      "title": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
-      "excerpt": "中新网沈阳12月24日电 (记者 赵桂华)智能卡口、隔离围网、监管仓库、查验场地和海关监控指挥中心一应俱全，联合验收组现场逐项核验。12月24日，受海关总署、财政部、国家税务总局、国家外汇管理局授权，联合验收组对沈阳国际陆港保税物流中心(B型)进行全面评审，中心顺利通过验收。",
-      "date": "2026-12-24T14:20:00.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
-      "image": ""
-    },
-    {
-      "id": "广货-优化升级-瞄准美好生活对接市场需求-776f20f65afe",
-      "language": "zh",
-      "title": "“广货”优化升级 瞄准美好生活对接市场需求",
-      "excerpt": "中新社广州12月24日电 (记者 程景伟)广东省副省长王胜24日在省政府举行的新闻发布会上称，凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场，“广货”将立足这一目标生产创造出更多产品。",
-      "date": "2026-12-24T14:19:58.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754413.shtml",
-      "image": ""
-    },
-    {
-      "id": "12-anonymous-executives-predict-the-events-th-5c774b8745ce",
-      "language": "en",
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "excerpt": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "date": "2026-12-24T14:18:35.000Z",
-      "source_name": "CNBC Top News",
-      "source_url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "image": ""
-    },
-    {
-      "id": "绿色转型-新信号-中国电碳融合指数项目启动-d34648c120a7",
-      "language": "zh",
-      "title": "绿色转型“新信号”：中国电碳融合指数项目启动",
-      "excerpt": "中新网广州12月24日电 (记者 王坚)“中国电碳融合指数”项目介23日在广州南沙正式启动。",
-      "date": "2026-12-24T14:17:43.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754443.shtml",
-      "image": ""
-    },
-    {
-      "id": "重庆巴南21个重点项目集中开竣工-总投资超47亿元-a1161b754d70",
-      "language": "zh",
-      "title": "重庆巴南21个重点项目集中开竣工 总投资超47亿元",
-      "excerpt": "中新网重庆12月24日电 (钟旖 解杨明 谢曦)24日，重庆市巴南区2026年第四季度重点项目集中开工暨完工投产活动举行。",
-      "date": "2026-12-24T14:17:29.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754417.shtml",
-      "image": ""
-    },
-    {
-      "id": "以切实举措共同推动中美经贸关系稳定发展-146270697568",
-      "language": "zh",
-      "title": "以切实举措共同推动中美经贸关系稳定发展",
-      "excerpt": "中新网北京12月24日电 2026年12月24日，商务部宣布在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。这一安排符合两国人民共同期待，为中美经贸合作与世界经济注入更多确定性与稳定性，也彰显了中方自2025年以来沉稳经略中美经贸关系的积极成效与战略定力。",
-      "date": "2026-12-24T14:15:39.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754386.shtml",
-      "image": ""
-    },
-    {
-      "id": "从-小散乱-到领跑全省-绥芬河跨境电商实现跨越发展-e0d595d6988c",
-      "language": "zh",
-      "title": "从“小散乱”到领跑全省 绥芬河跨境电商实现跨越发展",
-      "excerpt": "中新网绥芬河12月24日电 (史轶夫 闫佳艺)24日，记者从绥芬河自贸片区电商发展中心获悉，今年1月至11月，绥芬河市跨境电商贸易额达55亿元，同比增长60.7%，占全省34%，持续稳居全省首位。近年来，这座中俄边境口岸城市聚焦“双买双卖”，叠加自贸试验区、跨境电商综试区等政策优势，推动跨境电商从无到有、从小到大，贸易额累计突破140亿元，今年贸易额较2022年增长近10倍。",
-      "date": "2026-12-24T14:14:35.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754419.shtml",
-      "image": ""
-    },
-    {
-      "id": "东北亚绿色船燃供应链联盟成员稳步扩容-持续深化绿色船燃全链条协同-6dbb6f3b0960",
-      "language": "zh",
-      "title": "东北亚绿色船燃供应链联盟成员稳步扩容 持续深化绿色船燃全链条协同",
-      "excerpt": "中新网大连12月24日电 (记者 杨毅) 2026年度东北亚绿色船燃供应链联盟工作会议24日在大连召开。以“凝聚产业发展新合力，共建绿色船燃新生态”为主题，东北亚绿色船燃供应链联盟成员以及港口、航运、铁路、物流、贸易、高校、科研机构、行业协会等行业共计200名代表齐聚一堂，共商产业协同路径、共绘联盟发展蓝图。",
-      "date": "2026-12-24T14:13:29.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754384.shtml",
-      "image": ""
-    },
-    {
-      "id": "北京多区推出系列促消费活动迎新年-c2c69e809dcc",
-      "language": "zh",
-      "title": "北京多区推出系列促消费活动迎新年",
-      "excerpt": "中新网北京12月24日电 (记者 吕少威)记者24日从北京市商务局获悉，北京多区推出系列促消费活动迎新年。",
-      "date": "2026-12-24T14:09:53.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754389.shtml",
-      "image": ""
-    },
-    {
-      "id": "从一片林到一条链-湖南祁阳擦亮-中国油茶之乡-名片-c5de982cb56e",
-      "language": "zh",
-      "title": "从一片林到一条链 湖南祁阳擦亮“中国油茶之乡”名片",
-      "excerpt": "中新网祁阳12月24日电 (唐小晴 何艳飞 伍彬彬)油茶是湖南祁阳的传统特色资源，也是当地乡村振兴的重要支柱产业。近年来，祁阳从种植提质、精深加工、品牌销售到林下文旅全链条发力，推动小油茶发展成为大产业，让“中国油茶之乡”的金字招牌转化为富民名片。",
-      "date": "2026-12-24T14:05:37.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754403.shtml",
-      "image": ""
-    },
-    {
-      "id": "天津加快打造国家种业自主创新策源地-多类优势种源辐射全国-322acef82877",
-      "language": "zh",
-      "title": "天津加快打造国家种业自主创新策源地 多类优势种源辐射全国",
-      "excerpt": "中新网天津12月24日电 (薛淳月)记者从天津市农业农村委23日举办的新闻发布会上获悉，天津锚定“打造国家种业自主创新策源地和重要产业基地”目标推进种业振兴，促进种质资源保护、育种创新攻关和良种繁育基地建设。",
-      "date": "2026-12-24T14:03:45.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754378.shtml",
-      "image": ""
-    },
-    {
-      "id": "我国首部循环金融认定标准在穗发布-b65a6630cd66",
-      "language": "zh",
-      "title": "我国首部循环金融认定标准在穗发布",
-      "excerpt": "中新网广州12月24日电 (记者 王坚)《循环金融指南》(简称《指南》)23日在“2026年广东绿色金融改革创新推进会暨循环金融指南等标准发布会”上正式发布。",
-      "date": "2026-12-24T14:03:05.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754434.shtml",
-      "image": ""
-    },
-    {
-      "id": "成都天府国际空港综合保税区-区港一体化-通关投运-e82af4e456f8",
-      "language": "zh",
-      "title": "成都天府国际空港综合保税区“区港一体化”通关投运",
-      "excerpt": "中新网成都12月24日电(江幽蓓#8197;张卓)24日，成都天府国际空港综合保税区(以下简称“天府综保区”)“区港一体化”通关正式投运。该模式以监管流程再造为核心、以统一信息化底座为支撑，推动综保区与机场口岸由“物理直连”升级为“监管直通”，着力将空间优势和通关便利转化为开放发展优势。",
-      "date": "2026-12-24T14:02:59.000Z",
-      "source_name": "中新网财经新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-24/10754426.shtml",
-      "image": ""
-    },
-    {
-      "id": "马来西亚最高元首要求正副部长留任-巫统重申退出团结政府立场-be593ccc8877",
-      "language": "zh",
-      "title": "马来西亚最高元首要求正副部长留任 巫统重申退出团结政府立场",
-      "excerpt": "中新社吉隆坡12月24日电 (记者 刘育英)马来西亚最高元首易卜拉欣24日要求所有部长和副部长继续留任，以确保联邦政府稳定运行。马来民族统一机构(巫统)随后重申退出团结政府的立场，党内领导人就是否留任出现分歧。",
-      "date": "2026-12-24T13:59:48.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10754436.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国驻乌兹别克斯坦使馆提醒中国公民新年期间加强安全防范-096df2fa4f62",
-      "language": "zh",
-      "title": "中国驻乌兹别克斯坦使馆提醒中国公民新年期间加强安全防范",
-      "excerpt": "中新网阿斯塔纳12月24日电 2027年元旦、春节将至，针对近期安全形势，中国驻乌兹别克斯坦使馆24日提醒假期在乌和来乌中国公民加强安全防范。",
-      "date": "2026-12-24T13:59:22.000Z",
-      "source_name": "中新网国际新闻",
-      "source_url": "https://www.chinanews.com.cn/gj/2026/12-24/10754400.shtml",
-      "image": ""
-    },
-    {
-      "id": "dutch-court-bans-sale-of-meta-pervert-glasses-eee9b0780fa8",
-      "language": "en",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-      "date": "2026-12-24T13:45:26.000Z",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "image": ""
     }
   ]
