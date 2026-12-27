@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-27T14:33:12.106Z",
+  "generated_at": "2026-12-27T19:44:52.414Z",
   "items": [
+    {
+      "id": "google-says-it-s-adding-guardrails-to-prevent-5677e413727c",
+      "language": "en",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "date": "2026-12-27T19:32:22.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "image": ""
+    },
+    {
+      "id": "astronauts-complete-six-hour-spacewalk-to-fix-9fe92311189a",
+      "language": "en",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "date": "2026-12-27T19:07:14.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "record-himalayan-snow-and-rain-raises-threat--f47567dab1f9",
+      "language": "en",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "excerpt": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "date": "2026-12-27T18:18:37.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "vodafone-says-cyberattack-affected-limited-in-453f653d6366",
+      "language": "en",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "date": "2026-12-27T17:18:49.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "image": ""
+    },
+    {
+      "id": "asia-pacific-ends-2026-on-high-cyber-alert-feac6f0f4d6c",
+      "language": "en",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "date": "2026-12-27T17:00:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "image": ""
+    },
+    {
+      "id": "this-is-a-show-of-defiance-crowds-gather-for--536f4fa411ff",
+      "language": "en",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "excerpt": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "date": "2026-12-27T16:40:24.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "喀麦隆首都发生踩踏事件致21死31伤-67389af746e7",
+      "language": "zh",
+      "title": "喀麦隆首都发生踩踏事件致21死31伤",
+      "excerpt": "喀麦隆总理府当地时间27日发布通报说，26日晚，该国首都雅温得一座体育场在一场演唱会开始前发生踩踏事件，造成21人死亡、31人受伤。",
+      "date": "2026-12-27T16:12:57.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
+      "image": ""
+    },
+    {
+      "id": "四川攀枝花市盐边县发生3-1级地震-震源深度9千米-6ce7563f70bf",
+      "language": "zh",
+      "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
+      "excerpt": "中国地震台网正式测定：12月27日23时54分在四川攀枝花市盐边县(北纬27.07度，东经101.36度)发生3.1级地震，震源深度9千米。",
+      "date": "2026-12-27T16:10:41.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
+      "image": ""
+    },
+    {
+      "id": "historic-paris-bhv-department-store-closes-af-d57ee5232459",
+      "language": "en",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "date": "2026-12-27T16:09:39.000Z",
+      "source_name": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+    },
+    {
+      "id": "the-21-top-consumer-edtech-and-social-impact--b6ab64d56fba",
+      "language": "en",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "date": "2026-12-27T16:00:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "image": ""
+    },
+    {
+      "id": "今冬中国北方首船智利进口车厘子抵达天津港-f1dc10f8acc3",
+      "language": "zh",
+      "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+      "excerpt": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
+      "date": "2026-12-27T15:56:04.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "image": ""
+    },
+    {
+      "id": "ai跑得快-影视业不必慌-89ff970da712",
+      "language": "zh",
+      "title": "AI跑得快，影视业不必慌",
+      "excerpt": "近日，美国人工智能公司OpenAI用一条AI自己“拍”的宣传片，发布了新一代旗舰模型GPT-6.3 Astra。随后几天，一批创作者用它制作的影像就出现在网上：《清明上河图》里的人物走街串巷，《流浪地球2》里的太空电梯被复刻，巴塞罗那圣家堂144年的建造过程被压缩成几十秒的视频。用代码也能“拍”片了，这对影视行业影响如何？",
+      "date": "2026-12-27T15:53:00.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+      "image": ""
+    },
+    {
+      "id": "楼道堆物屡禁不止-该如何治理-68382bb978f7",
+      "language": "zh",
+      "title": "楼道堆物屡禁不止 该如何治理？",
+      "excerpt": "楼道堆物在不少小区是屡禁不止的老问题，有人图方便随手堆放，有人觉得习以为常。",
+      "date": "2026-12-27T15:31:35.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-27/10755708.shtml",
+      "image": ""
+    },
+    {
+      "id": "鲫鱼为什么不适合随意放流-一条鲫鱼背后的放生之问-016fcb88ac1f",
+      "language": "zh",
+      "title": "鲫鱼为什么不适合随意放流？一条鲫鱼背后的放生之问",
+      "excerpt": "一条鲫鱼背后的放生之问",
+      "date": "2026-12-27T15:07:43.000Z",
+      "source_name": "中新网即时新闻",
+      "source_url": "https://www.chinanews.com.cn/sh/2026/12-27/10755707.shtml",
+      "image": ""
+    },
+    {
+      "id": "the-38-top-biotech-pharma-health-and-wellness-5a351ea61ba7",
+      "language": "en",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "date": "2026-12-27T15:00:00.000Z",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "image": ""
+    },
     {
       "id": "断崖式降温易导致心梗高发-医生提醒-警惕隐蔽症状-抓住4分钟急救窗口-3776996cf24f",
       "language": "zh",
@@ -2849,156 +2999,6 @@
       "date": "2026-12-25T10:14:03.000Z",
       "source_name": "中新网即时新闻",
       "source_url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754903.shtml",
-      "image": ""
-    },
-    {
-      "id": "北京市通州区政协原党组副书记倪德才接受审查调查-9a4a512ffad7",
-      "language": "zh",
-      "title": "北京市通州区政协原党组副书记倪德才接受审查调查",
-      "excerpt": "中新网12月25日电 据北京市纪委监委消息：北京市通州区政协原党组副书记、副主席倪德才涉嫌严重违纪违法，目前正接受北京市纪委监委纪律审查和监察调查。",
-      "date": "2026-12-25T10:13:59.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-25/10754898.shtml",
-      "image": ""
-    },
-    {
-      "id": "工程建设标准-十五五-规划-印发-加快-好房子-标准体系建设-fb72e6af157c",
-      "language": "zh",
-      "title": "《工程建设标准“十五五”规划》印发 加快“好房子”标准体系建设",
-      "excerpt": "记者今天(25日)从住房城乡建设部获悉，《工程建设标准“十五五”规划》近日印发。",
-      "date": "2026-12-25T10:13:39.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754920.shtml",
-      "image": ""
-    },
-    {
-      "id": "冬奥遗产破季-生长-全链协同释放发展动能-6dcbca968c24",
-      "language": "zh",
-      "title": "冬奥遗产破季“生长” 全链协同释放发展动能",
-      "excerpt": "米兰冰场掌声响起，在速度滑冰男子团体追逐赛的聚光灯下，河北选手李文淏和队友站上领奖台，用一枚铜牌改写了河北冬奥无奖牌的历史。数千公里之外的崇礼山谷，国家跳台滑雪中心“雪如意”伫立在皑皑白雪之间。",
-      "date": "2026-12-25T10:10:23.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754901.shtml",
-      "image": ""
-    },
-    {
-      "id": "以笔为桥聚同心-翰墨飘香润宜春-宜春市-同心筑梦-翰墨宜春-统战文化书画展举办-17241805648f",
-      "language": "zh",
-      "title": "以笔为桥聚同心 翰墨飘香润宜春——宜春市“同心筑梦·翰墨宜春”统战文化书画展举办",
-      "excerpt": "近日，“同心筑梦翰墨宜春”统战文化书画展在宜春美术馆正式开展。市四套班子主要领导来到现场观展，与参展的统战成员代表、文艺爱好者一同驻足品读作品，感受全市统一战线以文凝心、以文聚力的全新气象。",
-      "date": "2026-12-25T10:08:37.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/txy/2026/12-25/10754833.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国工商银行河北分行原副行长李明海接受审查调查-40ea3136b521",
-      "language": "zh",
-      "title": "中国工商银行河北分行原副行长李明海接受审查调查",
-      "excerpt": "中新网12月25日电 据中央纪委国家监委驻中国工商银行纪检监察组、河北省纪委监委消息：中国工商银行河北分行原党委委员、副行长李明海涉嫌严重违纪违法，目前正接受中央纪委国家监委驻中国工商银行纪检监察组纪律审查和河北省监察委员会监察调查。",
-      "date": "2026-12-25T10:08:01.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gn/2026/12-25/10754892.shtml",
-      "image": ""
-    },
-    {
-      "id": "潮涌渤海向海图强-河北打造沿海经济崛起带-da10f7d9f4f2",
-      "language": "zh",
-      "title": "潮涌渤海向海图强 河北打造沿海经济崛起带",
-      "excerpt": "6月23日，晨曦下繁忙的唐山港京唐港区集装箱码头。马英杰 摄 向海而兴，向海图强。河北拥有487公里海岸线，唐山港、黄骅港、秦皇岛港三大港口是津冀世界级港口群的核心组成部分。“十五五”开局之年，河北在规划纲要中明确“建设临港产业强省”，把港产城融合列为沿海发展主线。河北沿海唐山、沧州、秦皇岛3市，港口功能拓展、临港产业升级与创新资源集聚相互促进，为沿海经济崛起带增添“硬核”支撑。",
-      "date": "2026-12-25T10:07:27.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754900.shtml",
-      "image": ""
-    },
-    {
-      "id": "江西井冈山-智能建造赋能长赣高铁建设-f9af9be816a4",
-      "language": "zh",
-      "title": "江西井冈山：智能建造赋能长赣高铁建设",
-      "excerpt": "图为隧道型钢拱架焊接生产线的智能抓取贴板机器人正在作业。中新社记者 刘占昆 摄 图为隧道型钢拱架焊接生产线的多台智能焊接机器人正在同步作业。中新社记者 刘占昆 摄 图为桥梁桩基钢筋笼生产线上的全流程自动化作业现场。中新社记者 刘占昆 摄 图为桥梁桩基钢筋笼生产线上的自动化滚焊作业现场。中新社记者 刘占昆 摄 图为隧道钢筋网片生产流水线上的多头同步焊接工序。中新社记者 刘占昆 摄",
-      "date": "2026-12-25T10:03:07.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/tp/2026/12-25/10754853.shtml",
-      "image": ""
-    },
-    {
-      "id": "支持三币种即时清算-广发银行升级澳门地区跨境支付服务-70f749dd2205",
-      "language": "zh",
-      "title": "支持三币种即时清算 广发银行升级澳门地区跨境支付服务",
-      "excerpt": "12月14日，内地与澳门快速支付系统互联互通合作，“跨境支付通(内地-澳门)”正式上线。广发银行于12月14日正式同步上线“跨境支付通”北向服务及“过数易”三期人民币清算服务，两项业务均实现7×24小时全天候运行，标志着广发银行在跨境及支付服务领域迈出重要一步，进一步完善了大湾区跨境支付服务体系。上线首日系统运行平稳，业务办理顺畅。",
-      "date": "2026-12-25T10:02:59.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
-      "image": ""
-    },
-    {
-      "id": "冷资源带动消费-热效应-江苏盱眙第一山滑雪场开板-061759a4d58b",
-      "language": "zh",
-      "title": "冷资源带动消费 “热效应” 江苏盱眙第一山滑雪场开板",
-      "excerpt": "12月25日，地处淮河之滨的江苏盱眙主城区第一山滑雪场开板，吸引年轻人前来体验滑雪乐趣。与此同时，当地组建盱眙票根联盟商户，以“一张票根游遍盱眙”为纽带，整合文旅、商贸资源，让冰雪“冷资源”加速释放消费“热效应”，带动冬日文旅消费。中新社记者 泱波 摄 12月25日，地处淮河之滨的江苏盱眙主城区第一山滑雪场开板，吸引年轻人前来体验滑雪乐趣。与此同时，当地组建盱眙票根联盟商户，以“一张票根游遍盱眙”为纽带，整合文旅、商贸资源，让冰雪“冷资源”加速释放消费“热效应”，带动冬日文旅消费。中新社记者 泱波 摄 12月25日，地处淮河之滨的江苏盱眙主城区第一山滑雪场开板，吸引年轻人前来体验滑雪乐趣。与此同时，当地组建盱眙票根联盟商户，以“一张票根游遍盱眙”为纽带，整合文旅、商贸资源，让冰雪“冷资源”加速释放消费“热效应”，带动冬日文旅消费。中新社记者 泱波 摄 12月25日，地处淮河之滨的江苏盱眙主城区第一山滑雪场开板，吸引年轻人前来体验滑雪乐趣。与此同时，当地组建盱眙票根联盟商户，以“一张票根游遍盱眙”为纽带，整合文旅、商贸资源，让冰雪“冷资源”加速释放消费“热效应”，带动冬日文旅消费。中新社记者 泱波 摄 12月25日，地处淮河之滨的江苏盱眙主城区第一山滑雪场开板，吸引年轻人前来体验滑雪乐趣。与此同时，当地组建盱眙票根联盟商户，以“一张票根游遍盱眙”为纽带，整合文旅、商贸资源，让冰雪“冷资源”加速释放消费“热效应”，带动冬日文旅消费。中新社记者 泱波 摄",
-      "date": "2026-12-25T10:02:17.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/tp/2026/12-25/10754861.shtml",
-      "image": ""
-    },
-    {
-      "id": "潮汕英歌舞点燃郑州历史文化街区-22b4ba9b212f",
-      "language": "zh",
-      "title": "潮汕英歌舞点燃郑州历史文化街区",
-      "excerpt": "12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 12月25日，河南郑州，广东普宁市安仁青年英歌队在郑州国棉三厂特色历史文化街区进行展演，吸引众多市民和游客驻足观看。中新社记者 范晓恒 摄 ",
-      "date": "2026-12-25T10:01:20.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/tp/2026/12-25/10754866.shtml",
-      "image": ""
-    },
-    {
-      "id": "pope-prays-for-peace-of-christmas-as-ukraine--523362927da6",
-      "language": "en",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "excerpt": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "date": "2026-12-25T09:57:25.000Z",
-      "source_name": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "甘肃民勤-沙地-捂-出软黄金-bf9bc22c7e01",
-      "language": "zh",
-      "title": "甘肃民勤：沙地“捂”出软黄金",
-      "excerpt": "中新网兰州12月25日电 (马爱彬)寒冬时节，甘肃省武威市民勤县蔡旗镇韭黄种植基地暖意融融。农户手持专用镰刀，俯身沿垄采收，一簇簇金黄韭黄从松软土垄间显露出来。",
-      "date": "2026-12-25T09:56:14.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
-      "image": ""
-    },
-    {
-      "id": "台胞捐赠侵华日军史料地图-入藏东宁要塞博物馆-6975df5cee78",
-      "language": "zh",
-      "title": "台胞捐赠侵华日军史料地图 入藏东宁要塞博物馆",
-      "excerpt": "中新网牡丹江12月25日电 (史轶夫 王万鑫)25日，记者从东宁要塞博物馆获悉，台湾同胞吴沛珊将从日本自费征集的《第三师团出动方面支那地图》于近日捐赠给该博物馆，为研究日本侵华历史增添重要实物资料。",
-      "date": "2026-12-25T09:53:38.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-25/10754880.shtml",
-      "image": ""
-    },
-    {
-      "id": "重庆端出年末-产业-年货-大餐-ffbba9b24556",
-      "language": "zh",
-      "title": "重庆端出年末“产业+年货”大餐",
-      "excerpt": "中新网重庆12月25日电 (马佳欣 梁钦卿)25日，2026重庆市食品及农产品加工产业高质量发展大会(以下简称“产业大会”)与第二十三届中国西部(重庆)国际农产品交易会(以下简称“西部农交会”)在重庆国际会议展览中心(南坪)同期启幕。两场活动共同为重庆食品及农产品加工产业高质量发展搭建成果发布、产销对接、品牌推广平台。",
-      "date": "2026-12-25T09:45:55.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
-      "image": ""
-    },
-    {
-      "id": "中国国家算力互联互通科研行业节点工程建设启动-8c69f2786f2c",
-      "language": "zh",
-      "title": "中国国家算力互联互通科研行业节点工程建设启动",
-      "excerpt": "中新社成都12月25日电 (王利文)国家算力互联互通科研行业节点(中国科技云算力互联互通体系枢纽)建设启动会25日在四川成都召开。这是入选中国工信部《算力互联互通行动计划》目前唯一的国家级科研行业节点，标志着中国面向科研领域的全国一体化算力互联互通体系建设正式启动，将搭建科研算力资源跨区域、跨机构、跨架构高效互联的关键枢纽。",
-      "date": "2026-12-25T09:44:21.000Z",
-      "source_name": "中新网即时新闻",
-      "source_url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
       "image": ""
     }
   ]
